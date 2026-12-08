@@ -1,0 +1,380 @@
+#!/usr/bin/env python3
+"""
+Builds the published scene files and catalog.json from the encrypted scenes alone.
+
+Publishing a scene = putting its ready .ddsx file into inbox/ (any file name) and pushing.
+Everything else is read from the scene itself:
+
+    /* @product scene_<id> version=<n> minApp=<versionCode> */
+    /* @store { "name": {...}, "description": {...}, "preview": {...} } */
+
+For each file in inbox/ this script
+  - decrypts it in memory (key from the environment variable STORE_KEY, a repository secret),
+  - moves it to scenes/<id>/<id>-v<n>.ddsx (refuses a changed file under a published version),
+  - renders scenes/<id>/<id>-v<n>-thumb.webp (480x270) and -preview.webp (animated, 640x360),
+and then rewrites catalog.json from the newest version of every scene.
+
+Previews: headless Chromium (WebGL, software renderer) with synthetic music, a 120 bpm beat with
+bass kicks, snare and hi-hats, so every audio input moves (iChannel0 FFT + waveform, iChannel1
+peak hold, iBands / iBandsPeak).
+
+    STORE_KEY=... python3 tools/build.py [--force <id> ...]
+"""
+import argparse
+import base64
+import datetime
+import hashlib
+import io
+import json
+import os
+import re
+import subprocess
+import sys
+
+from PIL import Image, ImageDraw
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+INBOX = os.path.join(ROOT, "inbox")
+SCENES = os.path.join(ROOT, "scenes")
+BG = (22, 23, 26, 255)          # player background (dark theme)
+THUMB = (480, 270)
+PREVIEW = (640, 360)
+CATALOG_FORMAT = 1
+
+
+def decrypt(path):
+    key_b64 = os.environ.get("STORE_KEY")
+    if not key_b64:
+        sys.exit("STORE_KEY is not set")
+    key = base64.b64decode(key_b64)
+    data = base64.b64decode(open(path, "rb").read())
+    return subprocess.run(["openssl", "enc", "-d", "-aes-256-cbc", "-K", key.hex(),
+                           "-iv", hashlib.md5(key).hexdigest()],
+                          input=data, check=True, capture_output=True).stdout.decode("utf-8")
+
+
+def store_data(src, where):
+    """(id, version, minApp, store dict) from the scene's @product and @store blocks."""
+    m = re.search(r"/\*\s*@product\s+scene_([a-z0-9_]+)([^*]*)\*/", src)
+    if not m:
+        sys.exit(f"{where}: no  /* @product scene_<id> version=<n> minApp=<versionCode> */  line")
+    opts = dict(t.split("=", 1) for t in m.group(2).split() if "=" in t)
+    try:
+        ver, min_app = int(opts["version"]), int(opts["minApp"])
+    except (KeyError, ValueError):
+        sys.exit(f"{where}: @product needs version=<n> and minApp=<versionCode>")
+    s = re.search(r"/\*\s*@store\s*(\{.*?\})\s*\*/", src, re.S)
+    if not s:
+        sys.exit(f"{where}: no  /* @store {{...}} */  block")
+    try:
+        store = json.loads(s.group(1))
+    except json.JSONDecodeError as e:
+        sys.exit(f"{where}: @store is not valid JSON ({e})")
+    for k in ("name", "description"):
+        if "en" not in store.get(k, {}):
+            sys.exit(f"{where}: @store needs {k} with at least 'en'")
+    return m.group(1), ver, min_app, store
+
+
+RENDER_JS = r"""
+async ([src, images, cfg]) => {
+  const W = cfg.w, H = cfg.h;
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  document.body.appendChild(c);
+  const gl = c.getContext('webgl', {premultipliedAlpha: true, preserveDrawingBuffer: true, alpha: true});
+  if (!gl) throw new Error('no WebGL');
+
+  // remove the embedded blocks like CommonScene does (images, @peak); other comments stay
+  let code = src.replace(/\/\*\s*@(iChannel\d|peak|store|product)\b[\s\S]*?\*\//g, '');
+  const vs = gl.createShader(gl.VERTEX_SHADER);
+  gl.shaderSource(vs, 'attribute vec2 a; varying mediump vec2 fragCoord; void main(){ fragCoord = a*0.5+0.5; gl_Position = vec4(a,0.,1.); }');
+  gl.compileShader(vs);
+  const fs = gl.createShader(gl.FRAGMENT_SHADER);
+  gl.shaderSource(fs, code); gl.compileShader(fs);
+  if (!gl.getShaderParameter(fs, gl.COMPILE_STATUS)) throw new Error('compile: ' + gl.getShaderInfoLog(fs));
+  const pr = gl.createProgram(); gl.attachShader(pr, vs); gl.attachShader(pr, fs); gl.linkProgram(pr);
+  if (!gl.getProgramParameter(pr, gl.LINK_STATUS)) throw new Error('link: ' + gl.getProgramInfoLog(pr));
+  gl.useProgram(pr);
+  const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+  gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1,-1, 1,-1, -1,1, 1,1]), gl.STATIC_DRAW);
+  const loc = gl.getAttribLocation(pr, 'a'); gl.enableVertexAttribArray(loc);
+  gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+  const U = n => gl.getUniformLocation(pr, n);
+
+  function makeTex(unit, filter, wrap) {
+    const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, filter);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, filter);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, wrap);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, wrap);
+    gl.uniform1i(U('iChannel' + unit), unit);
+    return t;
+  }
+  const TW = 256;
+  const audioTex = makeTex(0, gl.LINEAR, gl.CLAMP_TO_EDGE);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, TW, 2, 0, gl.LUMINANCE, gl.UNSIGNED_BYTE, null);
+  const peakTex = makeTex(1, gl.LINEAR, gl.CLAMP_TO_EDGE);
+  gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, TW, 1, 0, gl.LUMINANCE, gl.UNSIGNED_BYTE, null);
+  const chRes = new Float32Array(24);
+  chRes.set([TW, 2, 1], 0); chRes.set([TW, 1, 1], 3);
+  for (const im of images) {
+    const img = new Image(); img.src = im.url; await img.decode();
+    const pot = x => (x & (x - 1)) === 0;
+    const rep = im.repeat && pot(img.width) && pot(img.height);
+    makeTex(im.channel, im.nearest ? gl.NEAREST : gl.LINEAR, rep ? gl.REPEAT : gl.CLAMP_TO_EDGE);
+    gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, true);
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, true);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, img);
+    gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL, false);
+    gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+    chRes.set([img.width, img.height, 1], im.channel * 3);
+  }
+  gl.uniform3fv(U('iChannelResolution'), chRes);
+  gl.uniform3f(U('iResolution'), W, H, 1);
+  const ss = cfg.slideshow; gl.uniform4f(U('iSlideshow'), ss[0], ss[1], ss[2], ss[3]);
+  const ac = cfg.accent; gl.uniform3f(U('iAccent'), ac[0], ac[1], ac[2]);
+
+  // ---- synthetic music: 120 bpm, kick on every beat, snare on 2 and 4, hats on eighths
+  function rnd(i) { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
+  function smoothNoise(t, k) { const i = Math.floor(t), f = t - i, u = f*f*(3-2*f);
+    return rnd(i + k*101) * (1-u) + rnd(i + 1 + k*101) * u; }
+  function music(t) {
+    const beat = t * 2.0, bp = beat - Math.floor(beat), bi = Math.floor(beat);
+    const kick = Math.exp(-bp * 7.0);
+    const snare = (bi % 2 === 1) ? Math.exp(-bp * 9.0) : 0.0;
+    const hp = (beat * 2.0) % 1.0, hat = Math.exp(-hp * 14.0);
+    return {kick, snare, hat, t};
+  }
+  function spectrum(m, x) {                       // x = 0..1 along the FFT row (log-ish)
+    const bass = m.kick * Math.exp(-x * 22.0) * 1.0;
+    const body = (0.35 + 0.25 * smoothNoise(m.t * 3.0 + x * 9.0, 1)) * Math.exp(-x * 3.2);
+    const snr = m.snare * 0.55 * Math.exp(-Math.pow((x - 0.25) / 0.18, 2));
+    const hat = m.hat * 0.35 * Math.exp(-Math.pow((x - 0.7) / 0.2, 2));
+    const fine = 0.12 * smoothNoise(m.t * 9.0 + x * 40.0, 2);
+    return Math.max(0, Math.min(1, bass + body + snr + hat + fine * Math.exp(-x * 1.5)));
+  }
+  const fft = new Float32Array(TW), peak = new Float32Array(TW), peakAge = new Float32Array(TW);
+  const bands = new Float32Array(32), bandsPeak = new Float32Array(32), bandsAge = new Float32Array(32);
+  const bytes = new Uint8Array(TW * 2), pbytes = new Uint8Array(TW);
+  const hold = cfg.peakHold, fall = cfg.peakFall;
+  function step(t, dt) {
+    const m = music(t);
+    for (let i = 0; i < TW; i++) {
+      const v = spectrum(m, i / (TW - 1));
+      fft[i] = fft[i] * 0.3 + v * 0.7;
+      if (fft[i] >= peak[i]) { peak[i] = fft[i]; peakAge[i] = 0; }
+      else { peakAge[i] += dt; if (peakAge[i] > hold) peak[i] = Math.max(fft[i], peak[i] - fall * dt); }
+      const amp = 0.25 + 0.45 * m.kick + 0.2 * m.snare;
+      const x = i / TW;
+      const w = 0.5 + 0.5 * amp * (0.6 * Math.sin(x * 6.2832 * 3 + t * 5) + 0.3 * Math.sin(x * 6.2832 * 11 + t * 13)
+                                   + 0.1 * Math.sin(x * 6.2832 * 29 + t * 31));
+      bytes[i] = Math.round(Math.max(0, Math.min(1, fft[i])) * 255);
+      bytes[TW + i] = Math.round(Math.max(0, Math.min(1, w)) * 255);
+      pbytes[i] = Math.round(Math.max(0, Math.min(1, peak[i])) * 255);
+    }
+    for (let k = 0; k < 32; k++) {                 // 30 Hz .. 20 kHz, log spaced, treble lift
+      const v = spectrum(m, Math.pow(k / 31, 1.3) * 0.95) * (1 + 0.4 * k / 31);
+      bands[k] = bands[k] * 0.3 + Math.min(1, v) * 0.7;
+      if (bands[k] >= bandsPeak[k]) { bandsPeak[k] = bands[k]; bandsAge[k] = 0; }
+      else { bandsAge[k] += dt; if (bandsAge[k] > hold) bandsPeak[k] = Math.max(bands[k], bandsPeak[k] - fall * dt); }
+    }
+  }
+  function draw(t, frame) {
+    gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, audioTex);
+    gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, TW, 2, gl.LUMINANCE, gl.UNSIGNED_BYTE, bytes);
+    gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, peakTex);
+    gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, TW, 1, gl.LUMINANCE, gl.UNSIGNED_BYTE, pbytes);
+    gl.uniform4fv(U('iBands'), bands); gl.uniform4fv(U('iBandsPeak'), bandsPeak);
+    gl.uniform1f(U('iTime'), t); gl.uniform1i(U('iFrame'), frame);
+    gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    return c.toDataURL('image/png');
+  }
+  // warm up one second so smoothing and peaks are settled
+  const dt = 1 / cfg.fps;
+  let t = cfg.start - 1.0, frame = 0;
+  while (t < cfg.start) { step(t, dt); t += dt; frame++; }
+  const out = [];
+  for (let i = 0; i < cfg.frames; i++) {
+    step(t, dt);
+    out.push(draw(t, frame));
+    t += dt; frame++;
+  }
+  return out;
+}
+"""
+
+
+def embedded_images(src):
+    imgs = []
+    for m in re.finditer(r"/\*\s*@iChannel(\d)([^\n]*)\n(.*?)\*/", src, re.S):
+        opts = m.group(2).lower().split()
+        fmt = opts[0] if opts else "png"
+        mime = {"jpg": "jpeg", "jpeg": "jpeg", "png": "png", "webp": "webp"}.get(fmt, "png")
+        data = "".join(m.group(3).split())
+        imgs.append({"channel": int(m.group(1)), "url": f"data:image/{mime};base64,{data}",
+                     "nearest": "nearest" in opts, "repeat": "repeat" in opts})
+    return imgs
+
+
+def peak_settings(src):
+    hold, fall = 0.5, 0.6          # VisualizerRenderer defaults
+    m = re.search(r"/\*\s*@peak\b([^*]*)\*/", src)
+    if m:
+        for tok in m.group(1).split():
+            k, _, v = tok.partition("=")
+            try:
+                if k == "hold": hold = float(v)
+                if k == "fall": fall = float(v)
+            except ValueError:
+                pass
+    return hold, fall
+
+
+def render(src, size, frames, cfg):
+    from playwright.sync_api import sync_playwright
+    hold, fall = peak_settings(src)
+    conf = {"w": size[0], "h": size[1], "frames": frames, "fps": cfg.get("fps", 15),
+            "start": cfg.get("start", 2.0), "accent": cfg.get("accent", [0.85, 0.10, 0.12]),
+            "slideshow": cfg.get("slideshow", [0, 0, 0, 0]), "peakHold": hold, "peakFall": fall}
+    with sync_playwright() as p:
+        # software WebGL, also on CI runners without a GPU
+        b = p.chromium.launch(args=["--use-angle=swiftshader", "--use-gl=angle", "--enable-webgl",
+                                    "--ignore-gpu-blocklist", "--enable-unsafe-swiftshader"])
+        pg = b.new_page()
+        pg.set_content("<html><body style='margin:0'></body></html>")
+        urls = pg.evaluate(RENDER_JS, [src, embedded_images(src), conf])
+        b.close()
+    out = []
+    ss = conf["slideshow"]
+    for u in urls:
+        im = Image.open(io.BytesIO(base64.b64decode(u.split(",", 1)[1]))).convert("RGBA")
+        bg = Image.new("RGBA", im.size, BG)
+        if ss[2] > ss[0] + 0.01:   # placeholder where the app shows the slideshow image
+            w, h = im.size
+            d = ImageDraw.Draw(bg)
+            d.rounded_rectangle([ss[0] * w, (1 - ss[3]) * h, ss[2] * w, (1 - ss[1]) * h],
+                                radius=int(0.03 * h), fill=(48, 50, 56, 255))
+        # toDataURL returns straight alpha; composite over the background like the player does
+        out.append(Image.alpha_composite(bg, im).convert("RGB"))
+    return out
+
+
+
+def save_previews(src, pv, thumb_path, preview_path):
+    print("  rendering thumbnail ...")
+    thumb = render(src, (THUMB[0] * 2, THUMB[1] * 2), 1, pv)[0].resize(THUMB, Image.LANCZOS)
+    fps = int(pv.get("fps", 15))
+    n = int(round(float(pv.get("seconds", 4.0)) * fps))
+    print(f"  rendering preview ({n} frames) ...")
+    frames = render(src, PREVIEW, n, pv)
+    thumb.save(thumb_path, "WEBP", quality=82, method=6)
+    frames[0].save(preview_path, "WEBP", save_all=True, append_images=frames[1:],
+                   duration=int(1000 / fps), loop=0, quality=70, method=4)
+    print(f"  thumb {os.path.getsize(thumb_path)} B, preview {os.path.getsize(preview_path)} B")
+
+
+def take_inbox():
+    """Moves every inbox/*.ddsx to its versioned place. Returns the ids that got a new file."""
+    new = set()
+    if not os.path.isdir(INBOX):
+        return new
+    for name in sorted(os.listdir(INBOX)):
+        path = os.path.join(INBOX, name)
+        if not name.endswith(".ddsx"):
+            continue
+        sid, ver, _, _ = store_data(decrypt(path), f"inbox/{name}")
+        os.makedirs(os.path.join(SCENES, sid), exist_ok=True)
+        dst = os.path.join(SCENES, sid, f"{sid}-v{ver}.ddsx")
+        data = open(path, "rb").read().strip()
+        if os.path.exists(dst):
+            if open(dst, "rb").read().strip() != data:
+                sys.exit(f"inbox/{name}: {sid} v{ver} is already published with other content;"
+                         f" raise version= in its @product line")
+            print(f"inbox/{name}: {sid} v{ver} already published")
+        else:
+            newest = max(versions(sid), default=0)
+            if ver < newest:
+                sys.exit(f"inbox/{name}: {sid} v{ver} is older than the published v{newest}")
+            with open(dst, "wb") as f:
+                f.write(data)
+            print(f"inbox/{name} -> {os.path.relpath(dst, ROOT)}")
+            new.add(sid)
+        os.remove(path)
+    return new
+
+
+def versions(sid):
+    d = os.path.join(SCENES, sid)
+    if not os.path.isdir(d):
+        return []
+    return [int(m.group(1)) for f in os.listdir(d)
+            if (m := re.fullmatch(rf"{re.escape(sid)}-v(\d+)\.ddsx", f))]
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--force", nargs="*", default=[], help="re-render these scene ids")
+    a = ap.parse_args()
+
+    take_inbox()
+
+    cat_path = os.path.join(ROOT, "catalog.json")
+    old_cat = json.load(open(cat_path, encoding="utf-8")) if os.path.exists(cat_path) else {"scenes": []}
+    old = {s["id"]: s for s in old_cat.get("scenes", [])}
+    today = datetime.date.today().isoformat()
+
+    scenes = []
+    for sid in sorted(os.listdir(SCENES)) if os.path.isdir(SCENES) else []:
+        vs = versions(sid)
+        if not vs:
+            continue
+        ver = max(vs)
+        base = f"scenes/{sid}/{sid}-v{ver}"
+        rel = {"file": base + ".ddsx", "thumb": base + "-thumb.webp", "preview": base + "-preview.webp"}
+        ddse = os.path.join(ROOT, rel["file"])
+        src = decrypt(ddse)
+        pid, pver, min_app, store = store_data(src, rel["file"])
+        if pid != sid or pver != ver:
+            sys.exit(f"{rel['file']}: @product says scene_{pid} v{pver}")
+        enc = open(ddse, "rb").read()
+
+        thumb = os.path.join(ROOT, rel["thumb"])
+        preview = os.path.join(ROOT, rel["preview"])
+        if sid in a.force or not (os.path.isfile(thumb) and os.path.isfile(preview)):
+            print(f"{sid} v{ver}")
+            save_previews(src, store.get("preview", {}), thumb, preview)
+
+        prev = old.get(sid)
+        entry = {
+            "id": sid,
+            "product": f"scene_{sid}",
+            "version": ver,
+            "name": store["name"],
+            "description": store["description"],
+            "minAppVersion": min_app,
+            "file": rel["file"],
+            "size": len(enc),
+            "sha256": hashlib.sha256(enc).hexdigest(),
+            "thumb": rel["thumb"],
+            "preview": rel["preview"],
+            "added": prev["added"] if prev else today,
+            "updated": today,
+        }
+        strip = lambda e: {k: v for k, v in e.items() if k not in ("added", "updated")}
+        if prev and strip(prev) == strip(entry):
+            entry["updated"] = prev["updated"]
+        scenes.append(entry)
+
+    scenes.sort(key=lambda s: (s["added"], s["id"]))
+    cat = {"format": CATALOG_FORMAT, "updated": old_cat.get("updated") or today, "scenes": scenes}
+    if scenes != old_cat.get("scenes"):
+        cat["updated"] = today
+    with open(cat_path, "w", encoding="utf-8") as f:
+        json.dump(cat, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+    print(f"catalog: {len(scenes)} scene(s)")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "updated": "2026-12-08",
+  "scenes": [
+    {
+      "id": "sexydancer_accent",
+      "product": "scene_sexydancer_accent",
+      "version": 1,
+      "name": {
+        "en": "Sexy Dancer – Station Colours",
+        "de": "Sexy Dancer – Senderfarben",
+        "cs": "Sexy Dancer – barvy stanice",
+        "fr": "Sexy Dancer – couleurs de la station",
+        "it": "Sexy Dancer – colori della stazione",
+        "no": "Sexy Dancer – stasjonsfarger"
+      },
+      "description": {
+        "en": "A dancer in her own spotlight. The light takes the colour of the station logo or slideshow, pulses with the bass and flares on every beat.",
+        "de": "Eine Tänzerin in ihrem eigenen Spotlight. Das Licht übernimmt die Farbe von Senderlogo oder Slideshow, pulsiert mit dem Bass und blitzt bei jedem Beat auf.",
+        "cs": "Tanečnice ve vlastním reflektoru. Světlo přebírá barvu loga stanice nebo slideshow, pulzuje s basy a zazáří při každém úderu.",
+        "fr": "Une danseuse dans son propre projecteur. La lumière prend la couleur du logo de la station ou du diaporama, pulse avec les basses et s'embrase à chaque temps.",
+        "it": "Una ballerina nel suo riflettore. La luce assume il colore del logo della stazione o dello slideshow, pulsa con i bassi e si accende a ogni battito.",
+        "no": "En danser i sitt eget spotlys. Lyset får fargen fra stasjonslogoen eller lysbildene, pulserer med bassen og blusser opp på hvert slag."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/sexydancer_accent/sexydancer_accent-v1.ddsx",
+      "size": 494060,
+      "sha256": "6b39687a38aade780490dda6b741a9eef9d194279c0be9eb27313460bfba704f",
+      "thumb": "scenes/sexydancer_accent/sexydancer_accent-v1-thumb.webp",
+      "preview": "scenes/sexydancer_accent/sexydancer_accent-v1-preview.webp",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    }
+  ]
+}

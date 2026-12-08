@@ -1,0 +1,57 @@
+# Takes new scenes from inbox/, renders their thumbnail and animated preview and rewrites
+# catalog.json (tools/build.py). Runs when inbox/, scenes/ or tools/ change on main, or by hand
+# (Actions -> Build catalog -> Run workflow; "force" re-renders the previews of these scene ids).
+#
+# Needs the repository secret STORE_KEY (the store scene key, base64), used only to decrypt the scenes
+# in memory for rendering.
+name: Build catalog
+
+on:
+  push:
+    branches: [main]
+    paths: ['inbox/**', 'scenes/**', 'tools/**']
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Re-render previews of these scene ids (separated by spaces)'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-catalog
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Playwright, Chromium and Pillow
+        run: |
+          pip install playwright pillow
+          python -m playwright install --with-deps chromium
+
+      - name: Build previews and catalog
+        env:
+          STORE_KEY: ${{ secrets.STORE_KEY }}
+          FORCE: ${{ github.event.inputs.force }}
+        run: python tools/build.py --force $FORCE
+
+      - name: Commit and push
+        run: |
+          git add -A inbox scenes catalog.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git -c user.name=TorstenH82 -c user.email=to.hoffmeister@gmail.com \
+            commit -m "Build catalog (${GITHUB_SHA::7})"
+          git push
