@@ -34,10 +34,17 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install Playwright, Chromium and Pillow
-        run: |
-          pip install playwright pillow
-          python -m playwright install --with-deps chromium
+      - name: Anything to render?
+        id: plan
+        env:
+          FORCE: ${{ github.event.inputs.force }}
+        run: python tools/build.py --plan --force $FORCE
+
+      # Only for rendering. The runner's preinstalled Google Chrome is used, so no browser
+      # download and no system packages are needed.
+      - name: Install Playwright and Pillow
+        if: steps.plan.outputs.render == 'true'
+        run: pip install playwright pillow
 
       - name: Build previews and catalog
         env:

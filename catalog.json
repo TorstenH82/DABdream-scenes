@@ -5,6 +5,7 @@
     {
       "id": "sexydancer_accent",
       "product": "scene_sexydancer_accent",
+      "free": false,
       "version": 1,
       "name": {
         "en": "Sexy Dancer – Station Colours",

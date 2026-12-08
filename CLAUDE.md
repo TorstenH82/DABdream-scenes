@@ -2,7 +2,7 @@
 
 Public repo (GitHub Pages) with the paid visualization scenes of DABdream+.
 - Only encrypted `.ddsx` files come in, through `inbox/`; store data is inside the scene
-  (`@product scene_<id> version=<n> minApp=<code>`, `@store {json}`). Never put `.dds` here.
+  (`@product scene_<id> version=<n> minApp=<code> [free]`, `@store {json}`). Never put `.dds` here.
 - `tools/build.py` (Action "Build catalog", secret `STORE_KEY`) moves them to
   `scenes/<id>/<id>-v<n>.ddsx`, renders previews, writes `catalog.json`.
   Local run: `STORE_KEY=<key> python3 tools/build.py [--force <id>]`.

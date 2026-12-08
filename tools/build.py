@@ -31,7 +31,8 @@ import re
 import subprocess
 import sys
 
-from PIL import Image, ImageDraw
+# Pillow and Playwright are imported only for rendering (see render / save_previews), so
+# "--plan" runs without them.
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INBOX = os.path.join(ROOT, "inbox")
@@ -54,11 +55,14 @@ def decrypt(path):
 
 
 def store_data(src, where):
-    """(id, version, minApp, store dict) from the scene's @product and @store blocks."""
+    """(id, version, minApp, free, store dict) from the scene's @product and @store blocks.
+    A free scene has the word "free" in its @product line."""
     m = re.search(r"/\*\s*@product\s+scene_([a-z0-9_]+)([^*]*)\*/", src)
     if not m:
-        sys.exit(f"{where}: no  /* @product scene_<id> version=<n> minApp=<versionCode> */  line")
-    opts = dict(t.split("=", 1) for t in m.group(2).split() if "=" in t)
+        sys.exit(f"{where}: no  /* @product scene_<id> version=<n> minApp=<versionCode> [free] */  line")
+    words = m.group(2).split()
+    opts = dict(t.split("=", 1) for t in words if "=" in t)
+    free = "free" in words
     try:
         ver, min_app = int(opts["version"]), int(opts["minApp"])
     except (KeyError, ValueError):
@@ -73,7 +77,7 @@ def store_data(src, where):
     for k in ("name", "description"):
         if "en" not in store.get(k, {}):
             sys.exit(f"{where}: @store needs {k} with at least 'en'")
-    return m.group(1), ver, min_app, store
+    return m.group(1), ver, min_app, free, store
 
 
 RENDER_JS = r"""
@@ -232,15 +236,21 @@ def peak_settings(src):
 
 
 def render(src, size, frames, cfg):
+    from PIL import Image, ImageDraw
     from playwright.sync_api import sync_playwright
     hold, fall = peak_settings(src)
     conf = {"w": size[0], "h": size[1], "frames": frames, "fps": cfg.get("fps", 15),
             "start": cfg.get("start", 2.0), "accent": cfg.get("accent", [0.85, 0.10, 0.12]),
             "slideshow": cfg.get("slideshow", [0, 0, 0, 0]), "peakHold": hold, "peakFall": fall}
     with sync_playwright() as p:
-        # software WebGL, also on CI runners without a GPU
-        b = p.chromium.launch(args=["--use-angle=swiftshader", "--use-gl=angle", "--enable-webgl",
-                                    "--ignore-gpu-blocklist", "--enable-unsafe-swiftshader"])
+        # software WebGL, also on CI runners without a GPU. The Google Chrome installed on the
+        # GitHub runners is used first (no browser download); else Playwright's own Chromium.
+        args = ["--use-angle=swiftshader", "--use-gl=angle", "--enable-webgl",
+                "--ignore-gpu-blocklist", "--enable-unsafe-swiftshader"]
+        try:
+            b = p.chromium.launch(channel="chrome", args=args)
+        except Exception:
+            b = p.chromium.launch(args=args)
         pg = b.new_page()
         pg.set_content("<html><body style='margin:0'></body></html>")
         urls = pg.evaluate(RENDER_JS, [src, embedded_images(src), conf])
@@ -262,6 +272,7 @@ def render(src, size, frames, cfg):
 
 
 def save_previews(src, pv, thumb_path, preview_path):
+    from PIL import Image
     print("  rendering thumbnail ...")
     thumb = render(src, (THUMB[0] * 2, THUMB[1] * 2), 1, pv)[0].resize(THUMB, Image.LANCZOS)
     fps = int(pv.get("fps", 15))
@@ -283,7 +294,7 @@ def take_inbox():
         path = os.path.join(INBOX, name)
         if not name.endswith(".ddsx"):
             continue
-        sid, ver, _, _ = store_data(decrypt(path), f"inbox/{name}")
+        sid, ver, _, _, _ = store_data(decrypt(path), f"inbox/{name}")
         os.makedirs(os.path.join(SCENES, sid), exist_ok=True)
         dst = os.path.join(SCENES, sid, f"{sid}-v{ver}.ddsx")
         data = open(path, "rb").read().strip()
@@ -312,10 +323,36 @@ def versions(sid):
             if (m := re.fullmatch(rf"{re.escape(sid)}-v(\d+)\.ddsx", f))]
 
 
+def needs_render(force):
+    """True if a run would render anything: new files in inbox/, a scene version without
+    previews, or a forced id. Needs neither the key nor Pillow / Playwright."""
+    if force:
+        return True
+    if os.path.isdir(INBOX) and any(f.endswith(".ddsx") for f in os.listdir(INBOX)):
+        return True
+    for sid in os.listdir(SCENES) if os.path.isdir(SCENES) else []:
+        vs = versions(sid)
+        if vs:
+            base = os.path.join(SCENES, sid, f"{sid}-v{max(vs)}")
+            if not (os.path.isfile(base + "-thumb.webp") and os.path.isfile(base + "-preview.webp")):
+                return True
+    return False
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--force", nargs="*", default=[], help="re-render these scene ids")
+    ap.add_argument("--plan", action="store_true",
+                    help="only report whether rendering is needed (render=true/false)")
     a = ap.parse_args()
+
+    if a.plan:
+        line = f"render={'true' if needs_render(a.force) else 'false'}"
+        print(line)
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+                f.write(line + "\n")
+        return
 
     take_inbox()
 
@@ -334,7 +371,7 @@ def main():
         rel = {"file": base + ".ddsx", "thumb": base + "-thumb.webp", "preview": base + "-preview.webp"}
         ddse = os.path.join(ROOT, rel["file"])
         src = decrypt(ddse)
-        pid, pver, min_app, store = store_data(src, rel["file"])
+        pid, pver, min_app, free, store = store_data(src, rel["file"])
         if pid != sid or pver != ver:
             sys.exit(f"{rel['file']}: @product says scene_{pid} v{pver}")
         enc = open(ddse, "rb").read()
@@ -348,7 +385,8 @@ def main():
         prev = old.get(sid)
         entry = {
             "id": sid,
-            "product": f"scene_{sid}",
+            "product": None if free else f"scene_{sid}",
+            "free": free,
             "version": ver,
             "name": store["name"],
             "description": store["description"],

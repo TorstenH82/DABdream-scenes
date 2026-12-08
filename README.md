@@ -26,7 +26,7 @@ Only the ready, encrypted `.ddsx` comes here. Name, description, version and pre
 are inside the scene:
 
 ```
-/* @product scene_<id> version=<n> minApp=<versionCode> */
+/* @product scene_<id> version=<n> minApp=<versionCode> [free] */
 /* @store
 {
   "name":        { "en": "…", "de": "…" },
@@ -59,6 +59,7 @@ placeholder is drawn there).
     {
       "id": "aurora",
       "product": "scene_aurora",
+      "free": false,
       "version": 2,
       "name": { "en": "Aurora", "de": "Polarlicht" },
       "description": { "en": "…", "de": "…" },
@@ -75,7 +76,9 @@ placeholder is drawn there).
 }
 ```
 
-- `product`: Google Play one-time product id. The price comes from Google Play, not from here.
+- `product`: Google Play one-time product id; the price comes from Google Play, not from here.
+  `null` for a free scene.
+- `free`: `true` = download and use without purchase (no Google Play product).
 - `name` / `description`: by language code; the app falls back to `en`.
 - `minAppVersion`: app `versionCode` needed; older apps hide the scene.
 - `file`, `thumb`, `preview`: relative to `catalog.json`.
