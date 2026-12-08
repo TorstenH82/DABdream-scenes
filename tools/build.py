@@ -150,13 +150,15 @@ async ([src, images, cfg]) => {
     const hp = (beat * 2.0) % 1.0, hat = Math.exp(-hp * 14.0);
     return {kick, snare, hat, t};
   }
-  function spectrum(m, x) {                       // x = 0..1 along the FFT row (log-ish)
-    const bass = m.kick * Math.exp(-x * 22.0) * 1.0;
-    const body = (0.35 + 0.25 * smoothNoise(m.t * 3.0 + x * 9.0, 1)) * Math.exp(-x * 3.2);
-    const snr = m.snare * 0.55 * Math.exp(-Math.pow((x - 0.25) / 0.18, 2));
-    const hat = m.hat * 0.35 * Math.exp(-Math.pow((x - 0.7) / 0.2, 2));
-    const fine = 0.12 * smoothNoise(m.t * 9.0 + x * 40.0, 2);
-    return Math.max(0, Math.min(1, bass + body + snr + hat + fine * Math.exp(-x * 1.5)));
+  // Like the app's FFT row of real music: fairly even across the width (the app levels the
+  // spectrum), slightly falling to the right, moving with the beat and per band.
+  function spectrum(m, x) {                       // x = 0..1 along the FFT row
+    const body = (0.50 + 0.22 * smoothNoise(m.t * 2.5 + x * 7.0, 1)) * (1.0 - 0.30 * x);
+    const bass = m.kick * 0.30 * Math.exp(-x * 5.0);
+    const snr = m.snare * 0.18 * Math.exp(-Math.pow((x - 0.35) / 0.25, 2));
+    const hat = m.hat * 0.14 * Math.exp(-Math.pow((x - 0.75) / 0.2, 2));
+    const fine = 0.14 * (smoothNoise(m.t * 8.0 + x * 37.0, 2) - 0.5);
+    return Math.max(0, Math.min(1, body + bass + snr + hat + fine));
   }
   const fft = new Float32Array(TW), peak = new Float32Array(TW), peakAge = new Float32Array(TW);
   const bands = new Float32Array(32), bandsPeak = new Float32Array(32), bandsAge = new Float32Array(32);
