@@ -40,6 +40,7 @@ SCENES = os.path.join(ROOT, "scenes")
 BG = (22, 23, 26, 255)          # player background (dark theme)
 THUMB = (480, 270)
 PREVIEW = (640, 360)
+RENDER = (1280, 720)            # render size of both
 CATALOG_FORMAT = 1
 
 
@@ -259,14 +260,15 @@ def render(src, size, frames, cfg):
     ss = conf["slideshow"]
     for u in urls:
         im = Image.open(io.BytesIO(base64.b64decode(u.split(",", 1)[1]))).convert("RGBA")
-        bg = Image.new("RGBA", im.size, BG)
-        if ss[2] > ss[0] + 0.01:   # placeholder where the app shows the slideshow image
-            w, h = im.size
-            d = ImageDraw.Draw(bg)
-            d.rounded_rectangle([ss[0] * w, (1 - ss[3]) * h, ss[2] * w, (1 - ss[1]) * h],
-                                radius=int(0.03 * h), fill=(48, 50, 56, 255))
         # toDataURL returns straight alpha; composite over the background like the player does
-        out.append(Image.alpha_composite(bg, im).convert("RGB"))
+        frame = Image.alpha_composite(Image.new("RGBA", im.size, BG), im)
+        if ss[2] > ss[0] + 0.01:
+            # the player draws the slideshow image on top of the scene: a plain placeholder
+            w, h = im.size
+            ImageDraw.Draw(frame).rounded_rectangle(
+                [ss[0] * w, (1 - ss[3]) * h, ss[2] * w, (1 - ss[1]) * h],
+                radius=int(0.03 * h), fill=(48, 50, 56, 255))
+        out.append(frame.convert("RGB"))
     return out
 
 
@@ -274,11 +276,12 @@ def render(src, size, frames, cfg):
 def save_previews(src, pv, thumb_path, preview_path):
     from PIL import Image
     print("  rendering thumbnail ...")
-    thumb = render(src, (THUMB[0] * 2, THUMB[1] * 2), 1, pv)[0].resize(THUMB, Image.LANCZOS)
+    # rendered at a typical head unit size (scenes lay out by pixels), then scaled down
+    thumb = render(src, RENDER, 1, pv)[0].resize(THUMB, Image.LANCZOS)
     fps = int(pv.get("fps", 15))
     n = int(round(float(pv.get("seconds", 4.0)) * fps))
     print(f"  rendering preview ({n} frames) ...")
-    frames = render(src, PREVIEW, n, pv)
+    frames = [f.resize(PREVIEW, Image.LANCZOS) for f in render(src, RENDER, n, pv)]
     thumb.save(thumb_path, "WEBP", quality=82, method=6)
     frames[0].save(preview_path, "WEBP", save_all=True, append_images=frames[1:],
                    duration=int(1000 / fps), loop=0, quality=70, method=4)
