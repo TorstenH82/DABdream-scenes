@@ -3,6 +3,126 @@
   "updated": "2026-12-08",
   "scenes": [
     {
+      "id": "accent_beats",
+      "product": "scene_accent_beats",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Accent Beats",
+        "de": "Accent Beats",
+        "cs": "Accent Beats",
+        "fr": "Accent Beats",
+        "it": "Accent Beats",
+        "no": "Accent Beats"
+      },
+      "description": {
+        "en": "LED bars and a glowing waveform in front of a drifting nebula, all in the colour of the station logo or slideshow. Stations without a clear colour run in silver.",
+        "de": "LED-Balken und eine leuchtende Wellenform vor einem treibenden Nebel, alles in der Farbe von Senderlogo oder Slideshow. Sender ohne klare Farbe laufen in Silber.",
+        "cs": "LED sloupce a zářící vlna před plující mlhovinou, vše v barvě loga stanice nebo slideshow. Stanice bez výrazné barvy běží ve stříbrné.",
+        "fr": "Des barres LED et une forme d'onde lumineuse devant une nébuleuse en mouvement, aux couleurs du logo de la station ou du diaporama. Les stations sans couleur nette s'affichent en argent.",
+        "it": "Barre LED e una forma d'onda luminosa davanti a una nebulosa in movimento, tutto nel colore del logo della stazione o dello slideshow. Le stazioni senza un colore definito appaiono in argento.",
+        "no": "LED-søyler og en glødende bølgeform foran en drivende tåke, alt i fargen fra stasjonslogoen eller lysbildene. Stasjoner uten tydelig farge vises i sølv."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/accent_beats/accent_beats-v1.ddsx",
+      "size": 22552,
+      "sha256": "8f0f7cd03babff7af489b87a42a8c4d51f57a852b96cdbe8b14d1490fe4a4d9f",
+      "thumb": "scenes/accent_beats/accent_beats-v1-thumb.webp",
+      "preview": "scenes/accent_beats/accent_beats-v1-preview.webp",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
+      "id": "band_analyzer",
+      "product": "scene_band_analyzer",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Band Analyzer",
+        "de": "Band-Analyzer",
+        "cs": "Pásmový analyzátor",
+        "fr": "Analyseur de bandes",
+        "it": "Analizzatore a bande",
+        "no": "Båndanalysator"
+      },
+      "description": {
+        "en": "A 20-band LED spectrum analyzer from 50 Hz to 20 kHz with floating peak caps, frequency labels and left/right level meters. The colours run from pink through violet and blue to mint.",
+        "de": "Ein 20-Band-LED-Spektrumanalysator von 50 Hz bis 20 kHz mit schwebenden Peak-Kappen, Frequenzbeschriftung und Pegelanzeigen für links und rechts. Die Farben laufen von Pink über Violett und Blau bis Mint.",
+        "cs": "Dvacetipásmový LED analyzátor spektra od 50 Hz do 20 kHz s plovoucími špičkami, popisky frekvencí a ukazateli úrovně vlevo/vpravo. Barvy přecházejí od růžové přes fialovou a modrou až k mátové.",
+        "fr": "Un analyseur de spectre LED à 20 bandes de 50 Hz à 20 kHz, avec crêtes flottantes, fréquences affichées et vumètres gauche/droite. Les couleurs vont du rose au menthe en passant par le violet et le bleu.",
+        "it": "Un analizzatore di spettro LED a 20 bande da 50 Hz a 20 kHz con picchi fluttuanti, etichette delle frequenze e indicatori di livello sinistro/destro. I colori vanno dal rosa al menta passando per viola e blu.",
+        "no": "En 20-bånds LED-spektrumanalysator fra 50 Hz til 20 kHz med svevende topper, frekvensetiketter og nivåmålere for venstre og høyre. Fargene går fra rosa via fiolett og blått til mint."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/band_analyzer/band_analyzer-v1.ddsx",
+      "size": 36632,
+      "sha256": "d456b0f7de4139fb9697b6bc0a63e7b4b8d6ff78724d91a3eb090cbe3ed61f3f",
+      "thumb": "scenes/band_analyzer/band_analyzer-v1-thumb.webp",
+      "preview": "scenes/band_analyzer/band_analyzer-v1-preview.webp",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
+      "id": "bubble_wave_blue",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "Bubble Wave Blue",
+        "de": "Bubble Wave Blau",
+        "cs": "Bubble Wave modrá",
+        "fr": "Bubble Wave bleu",
+        "it": "Bubble Wave blu",
+        "no": "Bubble Wave blå"
+      },
+      "description": {
+        "en": "Layered waves in deep blues that rise with the music, with bubbles floating up through them.",
+        "de": "Geschichtete Wellen in tiefen Blautönen, die mit der Musik steigen, durchzogen von aufsteigenden Blasen.",
+        "cs": "Vrstvené vlny v hlubokých modrých odstínech, které stoupají s hudbou, a bubliny, které jimi stoupají vzhůru.",
+        "fr": "Des vagues superposées dans des bleus profonds qui montent avec la musique, traversées de bulles.",
+        "it": "Onde sovrapposte in blu profondi che salgono con la musica, attraversate da bolle che risalgono.",
+        "no": "Lagdelte bølger i dype blåtoner som stiger med musikken, med bobler som flyter opp gjennom dem."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/bubble_wave_blue/bubble_wave_blue-v1.ddsx",
+      "size": 10816,
+      "sha256": "1cbe8664987a01ef969782d0ea75cea9c46b9fc0d3dbd61fea845b593c5311cc",
+      "thumb": "scenes/bubble_wave_blue/bubble_wave_blue-v1-thumb.webp",
+      "preview": "scenes/bubble_wave_blue/bubble_wave_blue-v1-preview.webp",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
+      "id": "bubble_wave_pink",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "Bubble Wave Pink",
+        "de": "Bubble Wave Pink",
+        "cs": "Bubble Wave růžová",
+        "fr": "Bubble Wave rose",
+        "it": "Bubble Wave rosa",
+        "no": "Bubble Wave rosa"
+      },
+      "description": {
+        "en": "Layered waves in neon pink that rise with the music, with bubbles floating up through them.",
+        "de": "Geschichtete Wellen in Neonpink, die mit der Musik steigen, durchzogen von aufsteigenden Blasen.",
+        "cs": "Vrstvené vlny v neonově růžové, které stoupají s hudbou, a bubliny, které jimi stoupají vzhůru.",
+        "fr": "Des vagues superposées rose néon qui montent avec la musique, traversées de bulles.",
+        "it": "Onde sovrapposte in rosa neon che salgono con la musica, attraversate da bolle che risalgono.",
+        "no": "Lagdelte bølger i neonrosa som stiger med musikken, med bobler som flyter opp gjennom dem."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/bubble_wave_pink/bubble_wave_pink-v1.ddsx",
+      "size": 10604,
+      "sha256": "0de961bd4db14d257359217f2916ba1368ea651d5e63b025cf6968565147b3ab",
+      "thumb": "scenes/bubble_wave_pink/bubble_wave_pink-v1-thumb.webp",
+      "preview": "scenes/bubble_wave_pink/bubble_wave_pink-v1-preview.webp",
+      "added": "2026-12-08",
+      "updated": "2026-12-08"
+    },
+    {
       "id": "sexydancer_accent",
       "product": "scene_sexydancer_accent",
       "free": false,
