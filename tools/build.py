@@ -347,7 +347,23 @@ def main():
     ap.add_argument("--force", nargs="*", default=[], help="re-render these scene ids")
     ap.add_argument("--plan", action="store_true",
                     help="only report whether rendering is needed (render=true/false)")
+    ap.add_argument("--thumb", nargs=2, metavar=("SHADER", "OUT_WEBP"),
+                    help="render a still thumbnail of a plain shader file (e.g. a scene built into "
+                         "the app) and exit; no key or catalog involved")
     a = ap.parse_args()
+
+    if a.thumb:
+        from PIL import Image
+        src = open(a.thumb[0], encoding="utf-8").read()
+        # WebGL only accepts loops with a constant bound (GLSL ES 1.00 appendix A); Android GPUs
+        # are less strict. For the thumbnail: constant bound, then break at the real one.
+        src = re.sub(r"for\s*\(\s*int\s+(\w+)\s*=\s*0\s*;\s*\1\s*<\s*([A-Za-z_]\w*)\s*;"
+                     r"\s*\1\s*\+\+\s*\)\s*\{",
+                     r"for (int \1 = 0; \1 < 1024; \1++) { if (\1 >= \2) break;", src)
+        img = render(src, RENDER, 1, {"start": 2.0})[0].resize(THUMB, Image.LANCZOS)
+        img.save(a.thumb[1], "WEBP", quality=82, method=6)
+        print(f"{a.thumb[1]}: {os.path.getsize(a.thumb[1])} B")
+        return
 
     if a.plan:
         line = f"render={'true' if needs_render(a.force) else 'false'}"
