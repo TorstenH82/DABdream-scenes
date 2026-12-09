@@ -349,10 +349,28 @@ def main():
     ap.add_argument("--force", nargs="*", default=[], help="re-render these scene ids")
     ap.add_argument("--plan", action="store_true",
                     help="only report whether rendering is needed (render=true/false)")
+    ap.add_argument("--icon", nargs=2, metavar=("SHADER", "OUT_PNG"),
+                    help="render a 1024x1024 32-bit PNG product icon for the Play Console "
+                         "(accent from the scene's @store preview) and exit")
+    ap.add_argument("--icon-height", type=int, default=1024,
+                    help="render taller than 1024 and keep the top square, e.g. to cut off "
+                         "labels at the bottom (icons may not contain text)")
     ap.add_argument("--thumb", nargs=2, metavar=("SHADER", "OUT_WEBP"),
                     help="render a still thumbnail of a plain shader file (e.g. a scene built into "
                          "the app) and exit; no key or catalog involved")
     a = ap.parse_args()
+
+    if a.icon:
+        src = open(a.icon[0], encoding="utf-8").read()
+        pv = {"start": 2.0}
+        m = re.search(r"/\*\s*@store\s*(\{.*?\})\s*\*/", src, re.S)
+        if m:
+            p = json.loads(m.group(1)).get("preview", {})
+            pv.update({k: p[k] for k in ("accent", "start") if k in p})
+        img = render(src, (1024, max(1024, a.icon_height)), 1, pv)[0]
+        img.crop((0, 0, 1024, 1024)).convert("RGBA").save(a.icon[1], "PNG")
+        print(f"{a.icon[1]}: 1024x1024")
+        return
 
     if a.thumb:
         from PIL import Image
