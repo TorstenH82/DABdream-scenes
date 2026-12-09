@@ -271,6 +271,36 @@
       "preview": "scenes/concert_eq/concert_eq-v2-preview.webp",
       "added": "2026-12-09T09:46:39Z",
       "updated": "2026-12-09"
+    },
+    {
+      "id": "neon_city",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "Neon City",
+        "de": "Neon City",
+        "cs": "Neon City",
+        "fr": "Neon City",
+        "it": "Neon City",
+        "no": "Neon City"
+      },
+      "description": {
+        "en": "A neon city at night on a wet road. The towers grow with the music and their reflections follow below; the neon glows brighter when it gets louder.",
+        "de": "Eine Neon-Stadt bei Nacht an einer nassen Straße. Die Türme wachsen mit der Musik, ihre Spiegelungen folgen darunter; das Neon leuchtet heller, je lauter es wird.",
+        "cs": "Neonové město v noci u mokré silnice. Věže rostou s hudbou a jejich odrazy je následují dole; neon září jasněji, čím je hlasitější.",
+        "fr": "Une ville néon la nuit au bord d'une route mouillée. Les tours grandissent avec la musique, leurs reflets suivent en dessous ; le néon brille plus fort quand le son monte.",
+        "it": "Una città al neon di notte su una strada bagnata. Le torri crescono con la musica e i loro riflessi le seguono sotto; il neon brilla di più quando il volume sale.",
+        "no": "En neonby om natten ved en våt vei. Tårnene vokser med musikken og speilbildene følger under; neonet lyser sterkere jo høyere det blir."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/neon_city/neon_city-v1.ddsx",
+      "size": 254252,
+      "sha256": "eb99962f7121517b309d3610d9bcea2382db5a43109e4fbcb993361831e2cd3e",
+      "thumb": "scenes/neon_city/neon_city-v1-thumb.webp",
+      "preview": "scenes/neon_city/neon_city-v1-preview.webp",
+      "added": "2026-12-09T11:27:54Z",
+      "updated": "2026-12-09"
     }
   ]
 }
