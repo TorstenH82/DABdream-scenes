@@ -399,6 +399,8 @@ def main():
     old_cat = json.load(open(cat_path, encoding="utf-8")) if os.path.exists(cat_path) else {"scenes": []}
     old = {s["id"]: s for s in old_cat.get("scenes", [])}
     today = datetime.date.today().isoformat()
+    # "added": UTC time of the first publication, so the app can list the newest scenes first
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
     scenes = []
     for sid in sorted(os.listdir(SCENES)) if os.path.isdir(SCENES) else []:
@@ -435,7 +437,7 @@ def main():
             "sha256": hashlib.sha256(enc).hexdigest(),
             "thumb": rel["thumb"],
             "preview": rel["preview"],
-            "added": prev["added"] if prev else today,
+            "added": prev["added"] if prev else now,
             "updated": today,
         }
         strip = lambda e: {k: v for k, v in e.items() if k not in ("added", "updated")}

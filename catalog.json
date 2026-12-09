@@ -3,33 +3,33 @@
   "updated": "2026-12-09",
   "scenes": [
     {
-      "id": "accent_beats",
-      "product": "scene_accent_beats",
+      "id": "sexydancer_accent",
+      "product": "scene_sexydancer_accent",
       "free": false,
       "version": 1,
       "name": {
-        "en": "Accent Beats",
-        "de": "Accent Beats",
-        "cs": "Accent Beats",
-        "fr": "Accent Beats",
-        "it": "Accent Beats",
-        "no": "Accent Beats"
+        "en": "Sexy Dancer – Station Colours",
+        "de": "Sexy Dancer – Senderfarben",
+        "cs": "Sexy Dancer – barvy stanice",
+        "fr": "Sexy Dancer – couleurs de la station",
+        "it": "Sexy Dancer – colori della stazione",
+        "no": "Sexy Dancer – stasjonsfarger"
       },
       "description": {
-        "en": "LED bars and a glowing waveform in front of a drifting nebula, all in the colour of the station logo or slideshow. Stations without a clear colour run in silver.",
-        "de": "LED-Balken und eine leuchtende Wellenform vor einem treibenden Nebel, alles in der Farbe von Senderlogo oder Slideshow. Sender ohne klare Farbe laufen in Silber.",
-        "cs": "LED sloupce a zářící vlna před plující mlhovinou, vše v barvě loga stanice nebo slideshow. Stanice bez výrazné barvy běží ve stříbrné.",
-        "fr": "Des barres LED et une forme d'onde lumineuse devant une nébuleuse en mouvement, aux couleurs du logo de la station ou du diaporama. Les stations sans couleur nette s'affichent en argent.",
-        "it": "Barre LED e una forma d'onda luminosa davanti a una nebulosa in movimento, tutto nel colore del logo della stazione o dello slideshow. Le stazioni senza un colore definito appaiono in argento.",
-        "no": "LED-søyler og en glødende bølgeform foran en drivende tåke, alt i fargen fra stasjonslogoen eller lysbildene. Stasjoner uten tydelig farge vises i sølv."
+        "en": "A dancer in her own spotlight. The light takes the colour of the station logo or slideshow, pulses with the bass and flares on every beat.",
+        "de": "Eine Tänzerin in ihrem eigenen Spotlight. Das Licht übernimmt die Farbe von Senderlogo oder Slideshow, pulsiert mit dem Bass und blitzt bei jedem Beat auf.",
+        "cs": "Tanečnice ve vlastním reflektoru. Světlo přebírá barvu loga stanice nebo slideshow, pulzuje s basy a zazáří při každém úderu.",
+        "fr": "Une danseuse dans son propre projecteur. La lumière prend la couleur du logo de la station ou du diaporama, pulse avec les basses et s'embrase à chaque temps.",
+        "it": "Una ballerina nel suo riflettore. La luce assume il colore del logo della stazione o dello slideshow, pulsa con i bassi e si accende a ogni battito.",
+        "no": "En danser i sitt eget spotlys. Lyset får fargen fra stasjonslogoen eller lysbildene, pulserer med bassen og blusser opp på hvert slag."
       },
       "minAppVersion": 261209,
-      "file": "scenes/accent_beats/accent_beats-v1.ddsx",
-      "size": 22552,
-      "sha256": "8f0f7cd03babff7af489b87a42a8c4d51f57a852b96cdbe8b14d1490fe4a4d9f",
-      "thumb": "scenes/accent_beats/accent_beats-v1-thumb.webp",
-      "preview": "scenes/accent_beats/accent_beats-v1-preview.webp",
-      "added": "2026-12-08",
+      "file": "scenes/sexydancer_accent/sexydancer_accent-v1.ddsx",
+      "size": 494060,
+      "sha256": "6b39687a38aade780490dda6b741a9eef9d194279c0be9eb27313460bfba704f",
+      "thumb": "scenes/sexydancer_accent/sexydancer_accent-v1-thumb.webp",
+      "preview": "scenes/sexydancer_accent/sexydancer_accent-v1-preview.webp",
+      "added": "2026-12-08T14:41:42Z",
       "updated": "2026-12-08"
     },
     {
@@ -59,7 +59,37 @@
       "sha256": "d456b0f7de4139fb9697b6bc0a63e7b4b8d6ff78724d91a3eb090cbe3ed61f3f",
       "thumb": "scenes/band_analyzer/band_analyzer-v1-thumb.webp",
       "preview": "scenes/band_analyzer/band_analyzer-v1-preview.webp",
-      "added": "2026-12-08",
+      "added": "2026-12-08T15:05:51Z",
+      "updated": "2026-12-08"
+    },
+    {
+      "id": "accent_beats",
+      "product": "scene_accent_beats",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Accent Beats",
+        "de": "Accent Beats",
+        "cs": "Accent Beats",
+        "fr": "Accent Beats",
+        "it": "Accent Beats",
+        "no": "Accent Beats"
+      },
+      "description": {
+        "en": "LED bars and a glowing waveform in front of a drifting nebula, all in the colour of the station logo or slideshow. Stations without a clear colour run in silver.",
+        "de": "LED-Balken und eine leuchtende Wellenform vor einem treibenden Nebel, alles in der Farbe von Senderlogo oder Slideshow. Sender ohne klare Farbe laufen in Silber.",
+        "cs": "LED sloupce a zářící vlna před plující mlhovinou, vše v barvě loga stanice nebo slideshow. Stanice bez výrazné barvy běží ve stříbrné.",
+        "fr": "Des barres LED et une forme d'onde lumineuse devant une nébuleuse en mouvement, aux couleurs du logo de la station ou du diaporama. Les stations sans couleur nette s'affichent en argent.",
+        "it": "Barre LED e una forma d'onda luminosa davanti a una nebulosa in movimento, tutto nel colore del logo della stazione o dello slideshow. Le stazioni senza un colore definito appaiono in argento.",
+        "no": "LED-søyler og en glødende bølgeform foran en drivende tåke, alt i fargen fra stasjonslogoen eller lysbildene. Stasjoner uten tydelig farge vises i sølv."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/accent_beats/accent_beats-v1.ddsx",
+      "size": 22552,
+      "sha256": "8f0f7cd03babff7af489b87a42a8c4d51f57a852b96cdbe8b14d1490fe4a4d9f",
+      "thumb": "scenes/accent_beats/accent_beats-v1-thumb.webp",
+      "preview": "scenes/accent_beats/accent_beats-v1-preview.webp",
+      "added": "2026-12-08T15:05:52Z",
       "updated": "2026-12-08"
     },
     {
@@ -89,7 +119,7 @@
       "sha256": "1cbe8664987a01ef969782d0ea75cea9c46b9fc0d3dbd61fea845b593c5311cc",
       "thumb": "scenes/bubble_wave_blue/bubble_wave_blue-v1-thumb.webp",
       "preview": "scenes/bubble_wave_blue/bubble_wave_blue-v1-preview.webp",
-      "added": "2026-12-08",
+      "added": "2026-12-08T15:05:53Z",
       "updated": "2026-12-08"
     },
     {
@@ -119,67 +149,37 @@
       "sha256": "0de961bd4db14d257359217f2916ba1368ea651d5e63b025cf6968565147b3ab",
       "thumb": "scenes/bubble_wave_pink/bubble_wave_pink-v1-thumb.webp",
       "preview": "scenes/bubble_wave_pink/bubble_wave_pink-v1-preview.webp",
-      "added": "2026-12-08",
+      "added": "2026-12-08T15:05:54Z",
       "updated": "2026-12-08"
     },
     {
-      "id": "sexydancer_accent",
-      "product": "scene_sexydancer_accent",
+      "id": "speakaz_accent",
+      "product": "scene_speakaz_accent",
       "free": false,
       "version": 1,
       "name": {
-        "en": "Sexy Dancer – Station Colours",
-        "de": "Sexy Dancer – Senderfarben",
-        "cs": "Sexy Dancer – barvy stanice",
-        "fr": "Sexy Dancer – couleurs de la station",
-        "it": "Sexy Dancer – colori della stazione",
-        "no": "Sexy Dancer – stasjonsfarger"
+        "en": "Speakaz – Station Colours",
+        "de": "Speakaz – Senderfarben",
+        "cs": "Speakaz – barvy stanice",
+        "fr": "Speakaz – couleurs de la station",
+        "it": "Speakaz – colori della stazione",
+        "no": "Speakaz – stasjonsfarger"
       },
       "description": {
-        "en": "A dancer in her own spotlight. The light takes the colour of the station logo or slideshow, pulses with the bass and flares on every beat.",
-        "de": "Eine Tänzerin in ihrem eigenen Spotlight. Das Licht übernimmt die Farbe von Senderlogo oder Slideshow, pulsiert mit dem Bass und blitzt bei jedem Beat auf.",
-        "cs": "Tanečnice ve vlastním reflektoru. Světlo přebírá barvu loga stanice nebo slideshow, pulzuje s basy a zazáří při každém úderu.",
-        "fr": "Une danseuse dans son propre projecteur. La lumière prend la couleur du logo de la station ou du diaporama, pulse avec les basses et s'embrase à chaque temps.",
-        "it": "Una ballerina nel suo riflettore. La luce assume il colore del logo della stazione o dello slideshow, pulsa con i bassi e si accende a ogni battito.",
-        "no": "En danser i sitt eget spotlys. Lyset får fargen fra stasjonslogoen eller lysbildene, pulserer med bassen og blusser opp på hvert slag."
+        "en": "Pumping speakers with an LED ring that shows the full spectrum. Ring, glow and cone take the colour of the station logo or slideshow and flare with the bass.",
+        "de": "Pumpende Lautsprecher mit einem LED-Ring, der das ganze Spektrum zeigt. Ring, Leuchten und Membran übernehmen die Farbe von Senderlogo oder Slideshow und leuchten mit dem Bass auf.",
+        "cs": "Pulzující reproduktory s LED prstencem, který ukazuje celé spektrum. Prstenec, záře i membrána přebírají barvu loga stanice nebo slideshow a rozzáří se s basy.",
+        "fr": "Des haut-parleurs qui pompent, avec un anneau de LED qui affiche tout le spectre. L'anneau, le halo et la membrane prennent la couleur du logo de la station ou du diaporama et s'illuminent avec les basses.",
+        "it": "Altoparlanti che pompano, con un anello di LED che mostra tutto lo spettro. Anello, alone e membrana assumono il colore del logo della stazione o dello slideshow e si accendono con i bassi.",
+        "no": "Pumpende høyttalere med en LED-ring som viser hele spekteret. Ring, glød og membran får fargen fra stasjonslogoen eller lysbildene og lyser opp med bassen."
       },
       "minAppVersion": 261209,
-      "file": "scenes/sexydancer_accent/sexydancer_accent-v1.ddsx",
-      "size": 494060,
-      "sha256": "6b39687a38aade780490dda6b741a9eef9d194279c0be9eb27313460bfba704f",
-      "thumb": "scenes/sexydancer_accent/sexydancer_accent-v1-thumb.webp",
-      "preview": "scenes/sexydancer_accent/sexydancer_accent-v1-preview.webp",
-      "added": "2026-12-08",
-      "updated": "2026-12-08"
-    },
-    {
-      "id": "cyber_mountain",
-      "product": null,
-      "free": true,
-      "version": 2,
-      "name": {
-        "en": "Cyber Mountain",
-        "de": "Cyber Mountain",
-        "cs": "Cyber Mountain",
-        "fr": "Cyber Mountain",
-        "it": "Cyber Mountain",
-        "no": "Cyber Mountain"
-      },
-      "description": {
-        "en": "A retro synthwave landscape: striped sun, neon mountains and a grid racing towards you. The mountains shimmer with the music, and lightning strikes on heavy bass.",
-        "de": "Eine Retro-Synthwave-Landschaft: gestreifte Sonne, Neon-Berge und ein Gitter, das auf dich zurast. Die Berge flimmern mit der Musik, bei kräftigem Bass schlagen Blitze ein.",
-        "cs": "Retro synthwave krajina: pruhované slunce, neonové hory a mřížka, která se řítí k tobě. Hory se třpytí s hudbou a při silných basech udeří blesk.",
-        "fr": "Un paysage synthwave rétro : soleil rayé, montagnes néon et une grille qui fonce vers toi. Les montagnes scintillent avec la musique et la foudre frappe sur les basses puissantes.",
-        "it": "Un paesaggio synthwave retrò: sole a strisce, montagne al neon e una griglia che corre verso di te. Le montagne brillano con la musica e i fulmini colpiscono sui bassi potenti.",
-        "no": "Et retro synthwave-landskap: stripete sol, neonfjell og et rutenett som raser mot deg. Fjellene glitrer med musikken, og lynet slår ned ved kraftig bass."
-      },
-      "minAppVersion": 261209,
-      "file": "scenes/cyber_mountain/cyber_mountain-v2.ddsx",
-      "size": 11564,
-      "sha256": "3bb9875803e843c58a97b9e3f289f6585a571075960f88c7655e2ec411d8d225",
-      "thumb": "scenes/cyber_mountain/cyber_mountain-v2-thumb.webp",
-      "preview": "scenes/cyber_mountain/cyber_mountain-v2-preview.webp",
-      "added": "2026-12-09",
+      "file": "scenes/speakaz_accent/speakaz_accent-v1.ddsx",
+      "size": 20160,
+      "sha256": "8aff666d858896df5b5b4b030489dc7a60539c144241dfa7df2243d3cdffd022",
+      "thumb": "scenes/speakaz_accent/speakaz_accent-v1-thumb.webp",
+      "preview": "scenes/speakaz_accent/speakaz_accent-v1-preview.webp",
+      "added": "2026-12-09T07:43:46Z",
       "updated": "2026-12-09"
     },
     {
@@ -209,37 +209,37 @@
       "sha256": "3948dfe402e5f46c0a5c303db944040e5cbf0a9bb4938cfc899c116b295dddbc",
       "thumb": "scenes/lazerizer/lazerizer-v1-thumb.webp",
       "preview": "scenes/lazerizer/lazerizer-v1-preview.webp",
-      "added": "2026-12-09",
+      "added": "2026-12-09T08:43:00Z",
       "updated": "2026-12-09"
     },
     {
-      "id": "speakaz_accent",
-      "product": "scene_speakaz_accent",
-      "free": false,
-      "version": 1,
+      "id": "cyber_mountain",
+      "product": null,
+      "free": true,
+      "version": 2,
       "name": {
-        "en": "Speakaz – Station Colours",
-        "de": "Speakaz – Senderfarben",
-        "cs": "Speakaz – barvy stanice",
-        "fr": "Speakaz – couleurs de la station",
-        "it": "Speakaz – colori della stazione",
-        "no": "Speakaz – stasjonsfarger"
+        "en": "Cyber Mountain",
+        "de": "Cyber Mountain",
+        "cs": "Cyber Mountain",
+        "fr": "Cyber Mountain",
+        "it": "Cyber Mountain",
+        "no": "Cyber Mountain"
       },
       "description": {
-        "en": "Pumping speakers with an LED ring that shows the full spectrum. Ring, glow and cone take the colour of the station logo or slideshow and flare with the bass.",
-        "de": "Pumpende Lautsprecher mit einem LED-Ring, der das ganze Spektrum zeigt. Ring, Leuchten und Membran übernehmen die Farbe von Senderlogo oder Slideshow und leuchten mit dem Bass auf.",
-        "cs": "Pulzující reproduktory s LED prstencem, který ukazuje celé spektrum. Prstenec, záře i membrána přebírají barvu loga stanice nebo slideshow a rozzáří se s basy.",
-        "fr": "Des haut-parleurs qui pompent, avec un anneau de LED qui affiche tout le spectre. L'anneau, le halo et la membrane prennent la couleur du logo de la station ou du diaporama et s'illuminent avec les basses.",
-        "it": "Altoparlanti che pompano, con un anello di LED che mostra tutto lo spettro. Anello, alone e membrana assumono il colore del logo della stazione o dello slideshow e si accendono con i bassi.",
-        "no": "Pumpende høyttalere med en LED-ring som viser hele spekteret. Ring, glød og membran får fargen fra stasjonslogoen eller lysbildene og lyser opp med bassen."
+        "en": "A retro synthwave landscape: striped sun, neon mountains and a grid racing towards you. The mountains shimmer with the music, and lightning strikes on heavy bass.",
+        "de": "Eine Retro-Synthwave-Landschaft: gestreifte Sonne, Neon-Berge und ein Gitter, das auf dich zurast. Die Berge flimmern mit der Musik, bei kräftigem Bass schlagen Blitze ein.",
+        "cs": "Retro synthwave krajina: pruhované slunce, neonové hory a mřížka, která se řítí k tobě. Hory se třpytí s hudbou a při silných basech udeří blesk.",
+        "fr": "Un paysage synthwave rétro : soleil rayé, montagnes néon et une grille qui fonce vers toi. Les montagnes scintillent avec la musique et la foudre frappe sur les basses puissantes.",
+        "it": "Un paesaggio synthwave retrò: sole a strisce, montagne al neon e una griglia che corre verso di te. Le montagne brillano con la musica e i fulmini colpiscono sui bassi potenti.",
+        "no": "Et retro synthwave-landskap: stripete sol, neonfjell og et rutenett som raser mot deg. Fjellene glitrer med musikken, og lynet slår ned ved kraftig bass."
       },
       "minAppVersion": 261209,
-      "file": "scenes/speakaz_accent/speakaz_accent-v1.ddsx",
-      "size": 20160,
-      "sha256": "8aff666d858896df5b5b4b030489dc7a60539c144241dfa7df2243d3cdffd022",
-      "thumb": "scenes/speakaz_accent/speakaz_accent-v1-thumb.webp",
-      "preview": "scenes/speakaz_accent/speakaz_accent-v1-preview.webp",
-      "added": "2026-12-09",
+      "file": "scenes/cyber_mountain/cyber_mountain-v2.ddsx",
+      "size": 11564,
+      "sha256": "3bb9875803e843c58a97b9e3f289f6585a571075960f88c7655e2ec411d8d225",
+      "thumb": "scenes/cyber_mountain/cyber_mountain-v2-thumb.webp",
+      "preview": "scenes/cyber_mountain/cyber_mountain-v2-preview.webp",
+      "added": "2026-12-09T08:58:11Z",
       "updated": "2026-12-09"
     }
   ]

@@ -69,7 +69,7 @@ placeholder is drawn there).
       "sha256": "…",
       "thumb": "scenes/aurora/aurora-v2-thumb.webp",
       "preview": "scenes/aurora/aurora-v2-preview.webp",
-      "added": "2026-12-08",
+      "added": "2026-12-08T15:05:51Z",   // UTC time of the first publication (newest first in the app)
       "updated": "2026-12-10"
     }
   ]
