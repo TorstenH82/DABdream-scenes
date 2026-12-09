@@ -153,6 +153,36 @@
       "updated": "2026-12-08"
     },
     {
+      "id": "lazerizer",
+      "product": "scene_lazerizer",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Lazerizer",
+        "de": "Lazerizer",
+        "cs": "Lazerizer",
+        "fr": "Lazerizer",
+        "it": "Lazerizer",
+        "no": "Lazerizer"
+      },
+      "description": {
+        "en": "An LED level meter from red to green above a mirror floor. The mirrored bars send light beams towards you that grow longer the louder the music gets.",
+        "de": "Eine LED-Pegelanzeige von Rot bis Grün über einem Spiegelboden. Die gespiegelten Balken werfen Lichtstrahlen auf dich zu, die umso länger werden, je lauter die Musik ist.",
+        "cs": "LED ukazatel úrovně od červené po zelenou nad zrcadlovou podlahou. Zrcadlené sloupce vrhají k tobě světelné paprsky, které se s hlasitější hudbou prodlužují.",
+        "fr": "Un VU-mètre à LED du rouge au vert au-dessus d'un sol miroir. Les barres reflétées projettent vers toi des faisceaux de lumière qui s'allongent quand la musique monte.",
+        "it": "Un indicatore di livello a LED dal rosso al verde sopra un pavimento a specchio. Le barre riflesse proiettano verso di te fasci di luce che si allungano quanto più la musica è forte.",
+        "no": "En LED-nivåmåler fra rødt til grønt over et speilgulv. De speilede søylene sender lysstråler mot deg som blir lengre jo høyere musikken er."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/lazerizer/lazerizer-v1.ddsx",
+      "size": 14188,
+      "sha256": "3948dfe402e5f46c0a5c303db944040e5cbf0a9bb4938cfc899c116b295dddbc",
+      "thumb": "scenes/lazerizer/lazerizer-v1-thumb.webp",
+      "preview": "scenes/lazerizer/lazerizer-v1-preview.webp",
+      "added": "2026-12-09",
+      "updated": "2026-12-09"
+    },
+    {
       "id": "speakaz_accent",
       "product": "scene_speakaz_accent",
       "free": false,
