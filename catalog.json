@@ -301,6 +301,36 @@
       "preview": "scenes/neon_city/neon_city-v1-preview.webp",
       "added": "2026-12-09T11:27:54Z",
       "updated": "2026-12-09"
+    },
+    {
+      "id": "dab_art",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "DAB Art",
+        "de": "DAB Art",
+        "cs": "DAB Art",
+        "fr": "DAB Art",
+        "it": "DAB Art",
+        "no": "DAB Art"
+      },
+      "description": {
+        "en": "Flowing neon colours that swirl and pulse with the bass. Bright in the light theme, with dark line cores in the dark theme.",
+        "de": "Fließende Neonfarben, die mit dem Bass wirbeln und pulsieren. Hell im hellen Design, mit dunklen Linienkernen im dunklen Design.",
+        "cs": "Plynoucí neonové barvy, které víří a pulzují s basy. Světlé ve světlém motivu, s tmavými jádry linií v tmavém motivu.",
+        "fr": "Des couleurs néon fluides qui tourbillonnent et pulsent avec les basses. Claires en thème clair, avec des lignes à cœur sombre en thème sombre.",
+        "it": "Colori neon fluidi che vorticano e pulsano con i bassi. Chiari nel tema chiaro, con linee dal cuore scuro nel tema scuro.",
+        "no": "Flytende neonfarger som virvler og pulserer med bassen. Lyse i lyst tema, med mørke linjekjerner i mørkt tema."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/dab_art/dab_art-v1.ddsx",
+      "size": 5312,
+      "sha256": "58b90d99a9d5414de887e9bb9ef87f0274fd0f88545fa78962d590f9d06c2449",
+      "thumb": "scenes/dab_art/dab_art-v1-thumb.webp",
+      "preview": "scenes/dab_art/dab_art-v1-preview.webp",
+      "added": "2026-12-09T13:06:51Z",
+      "updated": "2026-12-09"
     }
   ]
 }
