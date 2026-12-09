@@ -331,6 +331,36 @@
       "preview": "scenes/dab_art/dab_art-v1-preview.webp",
       "added": "2026-12-09T13:06:51Z",
       "updated": "2026-12-09"
+    },
+    {
+      "id": "nebula_beats",
+      "product": "scene_nebula_beats",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Nebula Beats",
+        "de": "Nebula Beats",
+        "cs": "Nebula Beats",
+        "fr": "Nebula Beats",
+        "it": "Nebula Beats",
+        "no": "Nebula Beats"
+      },
+      "description": {
+        "en": "LED spectrum bars with peak segments, mirrored on a reflective floor, with a glowing waveform along the floor line and a drifting nebula behind.",
+        "de": "LED-Spektrumbalken mit Spitzensegmenten, gespiegelt auf einem glänzenden Boden, mit leuchtender Wellenform an der Bodenlinie und einem treibenden Nebel dahinter.",
+        "cs": "LED sloupce spektra se špičkovými segmenty, zrcadlené na lesklé podlaze, se zářící vlnou podél linie podlahy a plujícím mlhovinou v pozadí.",
+        "fr": "Des barres de spectre à LED avec segments de crête, reflétées sur un sol brillant, une forme d'onde lumineuse le long du sol et une nébuleuse qui dérive derrière.",
+        "it": "Barre di spettro a LED con segmenti di picco, riflesse su un pavimento lucido, con una forma d'onda luminosa lungo il pavimento e una nebulosa che scorre dietro.",
+        "no": "LED-spektrumsøyler med toppsegmenter, speilet i et blankt gulv, med en glødende bølgeform langs gulvlinjen og en drivende tåke bak."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/nebula_beats/nebula_beats-v1.ddsx",
+      "size": 20524,
+      "sha256": "19ff34cf138bdc5b5b0e82c3da66b880f24180ddce21ebaa10121b451682c29d",
+      "thumb": "scenes/nebula_beats/nebula_beats-v1-thumb.webp",
+      "preview": "scenes/nebula_beats/nebula_beats-v1-preview.webp",
+      "added": "2026-12-09T13:22:48Z",
+      "updated": "2026-12-09"
     }
   ]
 }
