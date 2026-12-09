@@ -361,6 +361,36 @@
       "preview": "scenes/nebula_beats/nebula_beats-v1-preview.webp",
       "added": "2026-12-09T13:22:48Z",
       "updated": "2026-12-09"
+    },
+    {
+      "id": "thf_eq_gyr_advanced",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "THfEqualizer GYR Advanced",
+        "de": "THfEqualizer GYR Advanced",
+        "cs": "THfEqualizer GYR Advanced",
+        "fr": "THfEqualizer GYR Advanced",
+        "it": "THfEqualizer GYR Advanced",
+        "no": "THfEqualizer GYR Advanced"
+      },
+      "description": {
+        "en": "A classic LED equalizer across the whole screen: fine LED columns that light up from green through yellow to red with the music.",
+        "de": "Ein klassischer LED-Equalizer über den ganzen Bildschirm: feine LED-Säulen, die mit der Musik von Grün über Gelb bis Rot aufleuchten.",
+        "cs": "Klasický LED ekvalizér přes celou obrazovku: jemné LED sloupce, které se s hudbou rozsvěcují od zelené přes žlutou po červenou.",
+        "fr": "Un égaliseur à LED classique sur tout l'écran : de fines colonnes de LED qui s'allument du vert au rouge en passant par le jaune avec la musique.",
+        "it": "Un classico equalizzatore a LED su tutto lo schermo: sottili colonne di LED che si accendono dal verde al rosso passando per il giallo con la musica.",
+        "no": "En klassisk LED-equalizer over hele skjermen: fine LED-søyler som lyser opp fra grønt via gult til rødt med musikken."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1.ddsx",
+      "size": 6508,
+      "sha256": "8c5fc1446def8cb396bec0ec1c26b9b06ae3a8c0ea49f1bd88315af92c10dda6",
+      "thumb": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1-thumb.webp",
+      "preview": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1-preview.webp",
+      "added": "2026-12-09T13:29:21Z",
+      "updated": "2026-12-09"
     }
   ]
 }
