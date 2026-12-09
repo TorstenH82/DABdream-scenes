@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "scenes": [
     {
       "id": "accent_beats",
@@ -151,6 +151,36 @@
       "preview": "scenes/sexydancer_accent/sexydancer_accent-v1-preview.webp",
       "added": "2026-12-08",
       "updated": "2026-12-08"
+    },
+    {
+      "id": "speakaz_accent",
+      "product": "scene_speakaz_accent",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Speakaz – Station Colours",
+        "de": "Speakaz – Senderfarben",
+        "cs": "Speakaz – barvy stanice",
+        "fr": "Speakaz – couleurs de la station",
+        "it": "Speakaz – colori della stazione",
+        "no": "Speakaz – stasjonsfarger"
+      },
+      "description": {
+        "en": "Pumping speakers with an LED ring that shows the full spectrum. Ring, glow and cone take the colour of the station logo or slideshow and flare with the bass.",
+        "de": "Pumpende Lautsprecher mit einem LED-Ring, der das ganze Spektrum zeigt. Ring, Leuchten und Membran übernehmen die Farbe von Senderlogo oder Slideshow und leuchten mit dem Bass auf.",
+        "cs": "Pulzující reproduktory s LED prstencem, který ukazuje celé spektrum. Prstenec, záře i membrána přebírají barvu loga stanice nebo slideshow a rozzáří se s basy.",
+        "fr": "Des haut-parleurs qui pompent, avec un anneau de LED qui affiche tout le spectre. L'anneau, le halo et la membrane prennent la couleur du logo de la station ou du diaporama et s'illuminent avec les basses.",
+        "it": "Altoparlanti che pompano, con un anello di LED che mostra tutto lo spettro. Anello, alone e membrana assumono il colore del logo della stazione o dello slideshow e si accendono con i bassi.",
+        "no": "Pumpende høyttalere med en LED-ring som viser hele spekteret. Ring, glød og membran får fargen fra stasjonslogoen eller lysbildene og lyser opp med bassen."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/speakaz_accent/speakaz_accent-v1.ddsx",
+      "size": 20160,
+      "sha256": "8aff666d858896df5b5b4b030489dc7a60539c144241dfa7df2243d3cdffd022",
+      "thumb": "scenes/speakaz_accent/speakaz_accent-v1-thumb.webp",
+      "preview": "scenes/speakaz_accent/speakaz_accent-v1-preview.webp",
+      "added": "2026-12-09",
+      "updated": "2026-12-09"
     }
   ]
 }
