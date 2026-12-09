@@ -246,7 +246,7 @@
       "id": "concert_eq",
       "product": "scene_concert_eq",
       "free": false,
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Concert EQ",
         "de": "Concert EQ",
@@ -256,19 +256,19 @@
         "no": "Concert EQ"
       },
       "description": {
-        "en": "An amber dot-matrix display like a concert equalizer: 31 third-octave bands with peak dots, dB scale and frequency labels. Placed beside the slideshow.",
-        "de": "Eine bernsteinfarbene Punktmatrix-Anzeige wie ein Konzert-Equalizer: 31 Terzbänder mit Spitzenpunkten, dB-Skala und Frequenzbeschriftung. Steht neben der Slideshow.",
-        "cs": "Jantarový bodový displej jako koncertní ekvalizér: 31 třetinooktávových pásem se špičkovými body, stupnicí dB a popisky frekvencí. Zobrazuje se vedle slideshow.",
-        "fr": "Un afficheur à matrice de points ambre comme un égaliseur de concert : 31 bandes de tiers d'octave avec points de crête, échelle dB et fréquences. Placé à côté du diaporama.",
-        "it": "Un display a matrice di punti color ambra come un equalizzatore da concerto: 31 bande di terzi d'ottava con punti di picco, scala dB e frequenze. Accanto allo slideshow.",
-        "no": "Et ravfarget punktmatrisedisplay som en konsertequalizer: 31 tersbånd med topp-punkter, dB-skala og frekvensetiketter. Plassert ved siden av lysbildene."
+        "en": "An amber dot-matrix display like a concert equalizer: 31 third-octave bands with peak dots, dB scale and frequency labels.",
+        "de": "Eine bernsteinfarbene Punktmatrix-Anzeige wie ein Konzert-Equalizer: 31 Terzbänder mit Spitzenpunkten, dB-Skala und Frequenzbeschriftung.",
+        "cs": "Jantarový bodový displej jako koncertní ekvalizér: 31 třetinooktávových pásem se špičkovými body, stupnicí dB a popisky frekvencí.",
+        "fr": "Un afficheur à matrice de points ambre comme un égaliseur de concert : 31 bandes de tiers d'octave avec points de crête, échelle dB et fréquences.",
+        "it": "Un display a matrice di punti color ambra come un equalizzatore da concerto: 31 bande di terzi d'ottava con punti di picco, scala dB e frequenze.",
+        "no": "Et ravfarget punktmatrisedisplay som en konsertequalizer: 31 tersbånd med topp-punkter, dB-skala og frekvensetiketter."
       },
       "minAppVersion": 261209,
-      "file": "scenes/concert_eq/concert_eq-v1.ddsx",
-      "size": 20376,
-      "sha256": "fbf1fd2705299888b9f840df3d9211760e40010f7fc135382c569b01d6e33228",
-      "thumb": "scenes/concert_eq/concert_eq-v1-thumb.webp",
-      "preview": "scenes/concert_eq/concert_eq-v1-preview.webp",
+      "file": "scenes/concert_eq/concert_eq-v2.ddsx",
+      "size": 18412,
+      "sha256": "b2afdac4e4d6320ff75dc5f108c003b964306ee2147daf89ae22e0f8d9f1c643",
+      "thumb": "scenes/concert_eq/concert_eq-v2-thumb.webp",
+      "preview": "scenes/concert_eq/concert_eq-v2-preview.webp",
       "added": "2026-12-09T09:46:39Z",
       "updated": "2026-12-09"
     }
