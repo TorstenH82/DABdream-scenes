@@ -216,7 +216,7 @@
       "id": "cyber_mountain",
       "product": null,
       "free": true,
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Cyber Mountain",
         "de": "Cyber Mountain",
@@ -234,13 +234,13 @@
         "no": "Et retro synthwave-landskap: stripete sol, neonfjell og et rutenett som raser mot deg. Fjellene glitrer med musikken, og lynet slår ned ved kraftig bass."
       },
       "minAppVersion": 261209,
-      "file": "scenes/cyber_mountain/cyber_mountain-v2.ddsx",
-      "size": 11564,
-      "sha256": "3bb9875803e843c58a97b9e3f289f6585a571075960f88c7655e2ec411d8d225",
-      "thumb": "scenes/cyber_mountain/cyber_mountain-v2-thumb.webp",
-      "preview": "scenes/cyber_mountain/cyber_mountain-v2-preview.webp",
+      "file": "scenes/cyber_mountain/cyber_mountain-v3.ddsx",
+      "size": 11712,
+      "sha256": "6b45ceafb43e44e283ea07dfa201c40eb0a583fb9a5faf3a19e00db8a0d512a5",
+      "thumb": "scenes/cyber_mountain/cyber_mountain-v3-thumb.webp",
+      "preview": "scenes/cyber_mountain/cyber_mountain-v3-preview.webp",
       "added": "2026-12-09T08:58:11Z",
-      "updated": "2026-12-09"
+      "updated": "2026-12-10"
     },
     {
       "id": "concert_eq",
