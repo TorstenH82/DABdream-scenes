@@ -421,6 +421,36 @@
       "preview": "scenes/vu_meter/vu_meter-v3-preview.webp",
       "added": "2026-12-10T06:29:28Z",
       "updated": "2026-12-10"
+    },
+    {
+      "id": "cathedral",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "Cathedral",
+        "de": "Cathedral",
+        "cs": "Cathedral",
+        "fr": "Cathedral",
+        "it": "Cathedral",
+        "no": "Cathedral"
+      },
+      "description": {
+        "en": "Glowing neon spikes rise like a cathedral: bass in the middle, treble toward the edges. Takes on the station colour, silver without one.",
+        "de": "Leuchtende Neon-Spitzen ragen auf wie eine Kathedrale: Bass in der Mitte, Höhen zu den Rändern. Nimmt die Senderfarbe an, ohne eine silbern.",
+        "cs": "Zářící neonové hroty se tyčí jako katedrála: basy uprostřed, výšky směrem k okrajům. Přebírá barvu stanice, bez ní stříbrná.",
+        "fr": "Des pointes néon lumineuses s'élèvent comme une cathédrale : les basses au centre, les aigus vers les bords. Prend la couleur de la station, argentée sans couleur.",
+        "it": "Punte al neon luminose si innalzano come una cattedrale: bassi al centro, acuti verso i bordi. Assume il colore dell'emittente, argento se non ce n'è uno.",
+        "no": "Glødende neonpigger reiser seg som en katedral: bass i midten, diskant mot kantene. Tar stasjonsfargen, sølv uten en."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/cathedral/cathedral-v1.ddsx",
+      "size": 11244,
+      "sha256": "8d3c72163023781773399b9c791ebc3ac291ca98b8542f6c37fe49801a90ef49",
+      "thumb": "scenes/cathedral/cathedral-v1-thumb.webp",
+      "preview": "scenes/cathedral/cathedral-v1-preview.webp",
+      "added": "2026-12-10T07:31:21Z",
+      "updated": "2026-12-10"
     }
   ]
 }
