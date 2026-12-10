@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -391,6 +391,36 @@
       "preview": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1-preview.webp",
       "added": "2026-12-09T13:29:21Z",
       "updated": "2026-12-09"
+    },
+    {
+      "id": "vu_meter",
+      "product": "scene_vu_meter",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "VU Meter",
+        "de": "VU-Meter",
+        "cs": "VU metr",
+        "fr": "VU-mètre",
+        "it": "VU meter",
+        "no": "VU-meter"
+      },
+      "description": {
+        "en": "A classic analogue VU meter: the needle follows the music with real VU ballistics and the red lamp lights on peaks. Sits beside the slideshow.",
+        "de": "Ein klassisches analoges VU-Meter: Die Nadel folgt der Musik mit echter VU-Ballistik, die rote Lampe leuchtet bei Spitzen. Steht neben der Slideshow.",
+        "cs": "Klasický analogový VU metr: ručka sleduje hudbu se skutečnou balistikou VU a červená kontrolka se rozsvítí při špičkách. Stojí vedle prezentace.",
+        "fr": "Un VU-mètre analogique classique : l'aiguille suit la musique avec une vraie balistique VU et le voyant rouge s'allume sur les crêtes. Se place à côté du diaporama.",
+        "it": "Un classico VU meter analogico: l'ago segue la musica con una vera balistica VU e la spia rossa si accende sui picchi. Si posiziona accanto allo slideshow.",
+        "no": "En klassisk analog VU-meter: nålen følger musikken med ekte VU-ballistikk, og den røde lampen lyser ved topper. Står ved siden av lysbildefremvisningen."
+      },
+      "minAppVersion": 261210,
+      "file": "scenes/vu_meter/vu_meter-v1.ddsx",
+      "size": 95724,
+      "sha256": "de83676dc17ed8406006da618a43a04fc71ea0ab8c4169bbaba175262a46f462",
+      "thumb": "scenes/vu_meter/vu_meter-v1-thumb.webp",
+      "preview": "scenes/vu_meter/vu_meter-v1-preview.webp",
+      "added": "2026-12-10T06:29:28Z",
+      "updated": "2026-12-10"
     }
   ]
 }
