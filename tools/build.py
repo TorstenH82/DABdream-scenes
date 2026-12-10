@@ -164,8 +164,24 @@ async ([src, images, cfg]) => {
   const bands = new Float32Array(32), bandsPeak = new Float32Array(32), bandsAge = new Float32Array(32);
   const bytes = new Uint8Array(TW * 2), pbytes = new Uint8Array(TW);
   const hold = cfg.peakHold, fall = cfg.peakFall;
+  // iLevels like the app: needles = RMS through a VU spring (w 13, damping 0.78), peaks held 0.5 s
+  // then falling 1.5/s. Synthetic RMS around -11 dBFS with the beat, left and right a bit apart.
+  const lv = new Float32Array(4), lvV = new Float32Array(2), lvAge = new Float32Array(2);
+  function stepLevels(m, t, dt) {
+    for (let ch = 0; ch < 2; ch++) {
+      const rms = 0.20 + 0.13 * m.kick + 0.06 * m.snare + 0.05 * smoothNoise(t * 3.0, 5 + ch);
+      const pk = Math.min(1, rms * (2.4 + 0.5 * smoothNoise(t * 4.0, 7 + ch)));
+      for (let k = 0; k < 4; k++) {               // spring in small steps
+        const h = dt / 4, a = 169 * (rms - lv[ch]) - 2 * 0.78 * 13 * lvV[ch];
+        lvV[ch] += a * h; lv[ch] += lvV[ch] * h;
+      }
+      if (pk >= lv[2 + ch]) { lv[2 + ch] = pk; lvAge[ch] = 0; }
+      else { lvAge[ch] += dt; if (lvAge[ch] > 0.5) lv[2 + ch] = Math.max(pk, lv[2 + ch] - 1.5 * dt); }
+    }
+  }
   function step(t, dt) {
     const m = music(t);
+    stepLevels(m, t, dt);
     for (let i = 0; i < TW; i++) {
       const v = spectrum(m, i / (TW - 1));
       fft[i] = fft[i] * 0.3 + v * 0.7;
@@ -192,6 +208,7 @@ async ([src, images, cfg]) => {
     gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, peakTex);
     gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, TW, 1, gl.LUMINANCE, gl.UNSIGNED_BYTE, pbytes);
     gl.uniform4fv(U('iBands'), bands); gl.uniform4fv(U('iBandsPeak'), bandsPeak);
+    gl.uniform4fv(U('iLevels'), lv);
     gl.uniform1f(U('iTime'), t); gl.uniform1i(U('iFrame'), frame);
     gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
     gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
