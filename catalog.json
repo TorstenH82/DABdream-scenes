@@ -396,7 +396,7 @@
       "id": "vu_meter",
       "product": "scene_vu_meter",
       "free": false,
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "VU Meter",
         "de": "VU-Meter",
@@ -414,11 +414,11 @@
         "no": "En klassisk analog VU-meter: nålen følger musikken med ekte VU-ballistikk, og den røde lampen lyser ved topper. Står ved siden av lysbildefremvisningen."
       },
       "minAppVersion": 261210,
-      "file": "scenes/vu_meter/vu_meter-v3.ddsx",
-      "size": 95724,
-      "sha256": "d19d99633a2a17575f031d78a15bc7f76d336e93ebc9d9c3d4d8c965a7a66f11",
-      "thumb": "scenes/vu_meter/vu_meter-v3-thumb.webp",
-      "preview": "scenes/vu_meter/vu_meter-v3-preview.webp",
+      "file": "scenes/vu_meter/vu_meter-v4.ddsx",
+      "size": 95872,
+      "sha256": "974d9feb686fcbadd19a5aebc2d8238d5550806388ff9e0b5a89a52db10d3ec6",
+      "thumb": "scenes/vu_meter/vu_meter-v4-thumb.webp",
+      "preview": "scenes/vu_meter/vu_meter-v4-preview.webp",
       "added": "2026-12-10T06:29:28Z",
       "updated": "2026-12-10"
     },
