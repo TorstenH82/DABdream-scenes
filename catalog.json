@@ -396,7 +396,7 @@
       "id": "vu_meter",
       "product": "scene_vu_meter",
       "free": false,
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "VU Meter",
         "de": "VU-Meter",
@@ -413,12 +413,12 @@
         "it": "Un classico VU meter analogico: l'ago segue la musica con una vera balistica VU e la spia rossa si accende sui picchi. Si posiziona accanto allo slideshow.",
         "no": "En klassisk analog VU-meter: nålen følger musikken med ekte VU-ballistikk, og den røde lampen lyser ved topper. Står ved siden av lysbildefremvisningen."
       },
-      "minAppVersion": 261211,
-      "file": "scenes/vu_meter/vu_meter-v2.ddsx",
+      "minAppVersion": 261210,
+      "file": "scenes/vu_meter/vu_meter-v3.ddsx",
       "size": 95724,
-      "sha256": "6762749402a0bf4f342853f13ef891e2c835f81f55a77b949823fc6da0e24903",
-      "thumb": "scenes/vu_meter/vu_meter-v2-thumb.webp",
-      "preview": "scenes/vu_meter/vu_meter-v2-preview.webp",
+      "sha256": "d19d99633a2a17575f031d78a15bc7f76d336e93ebc9d9c3d4d8c965a7a66f11",
+      "thumb": "scenes/vu_meter/vu_meter-v3-thumb.webp",
+      "preview": "scenes/vu_meter/vu_meter-v3-preview.webp",
       "added": "2026-12-10T06:29:28Z",
       "updated": "2026-12-10"
     }
