@@ -345,6 +345,12 @@ def versions(sid):
             if (m := re.fullmatch(rf"{re.escape(sid)}-v(\d+)\.ddsx", f))]
 
 
+def file_hash(path):
+    """Short content hash of a file, for cache-busting picture addresses in the catalog."""
+    with open(path, "rb") as f:
+        return hashlib.sha256(f.read()).hexdigest()[:12]
+
+
 def needs_render(force):
     """True if a run would render anything: new files in inbox/, a scene version without
     previews, or a forced id. Needs neither the key nor Pillow / Playwright."""
@@ -452,8 +458,10 @@ def main():
             "file": rel["file"],
             "size": len(enc),
             "sha256": hashlib.sha256(enc).hexdigest(),
-            "thumb": rel["thumb"],
-            "preview": rel["preview"],
+            # ?h= content hash: a re-rendered picture (--force, same file name) gets a new
+            # address, so the app's image cache can't keep showing the old one
+            "thumb": rel["thumb"] + "?h=" + file_hash(thumb),
+            "preview": rel["preview"] + "?h=" + file_hash(preview),
             "added": prev["added"] if prev else now,
             "updated": today,
         }
