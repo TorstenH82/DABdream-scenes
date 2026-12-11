@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -451,6 +451,36 @@
       "preview": "scenes/cathedral/cathedral-v1-preview.webp",
       "added": "2026-12-10T07:31:21Z",
       "updated": "2026-12-10"
+    },
+    {
+      "id": "neon_vinyl",
+      "product": "scene_neon_vinyl",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Neon Vinyl",
+        "de": "Neon Vinyl",
+        "cs": "Neon Vinyl",
+        "fr": "Neon Vinyl",
+        "it": "Neon Vinyl",
+        "no": "Neon Vinyl"
+      },
+      "description": {
+        "en": "A spinning record with a sunburst label inside a glowing sun ring with spectrum bars, pulsing rings on the bass and a neon floor grid running towards you. Everything in the station colour, silver without one. Sits beside the slideshow.",
+        "de": "Eine drehende Schallplatte mit Sonnenstrahlen-Label in einem leuchtenden Sonnenring mit Spektrumbalken, pulsierenden Ringen zum Bass und einem Neon-Bodengitter, das auf dich zuläuft. Alles in der Senderfarbe, ohne eine silbern. Steht neben der Slideshow.",
+        "cs": "Točící se deska se slunečním štítkem uvnitř zářícího slunečního prstence se sloupci spektra, pulzujícími kruhy do basů a neonovou mřížkou podlahy, která běží k vám. Vše v barvě stanice, bez ní stříbrné. Stojí vedle prezentace.",
+        "fr": "Un disque qui tourne, étiquette en rayons de soleil, dans un anneau solaire lumineux avec des barres de spectre, des anneaux qui pulsent sur les basses et une grille néon au sol qui avance vers vous. Tout dans la couleur de la station, argenté sans couleur. Se place à côté du diaporama.",
+        "it": "Un disco che gira con etichetta a raggi di sole dentro un anello solare luminoso con barre di spettro, anelli che pulsano sui bassi e una griglia al neon sul pavimento che corre verso di te. Tutto nel colore dell'emittente, argento se non ce n'è uno. Si posiziona accanto allo slideshow.",
+        "no": "En snurrende plate med solstråle-etikett i en glødende solring med spektrumsøyler, ringer som pulserer med bassen og et neongulvrutenett som løper mot deg. Alt i stasjonsfargen, sølv uten en. Står ved siden av lysbildefremvisningen."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/neon_vinyl/neon_vinyl-v1.ddsx",
+      "size": 19948,
+      "sha256": "886d2b08d0c1b559b8c2b82d5594fc71713948f373a62f81c3d423b552fb705f",
+      "thumb": "scenes/neon_vinyl/neon_vinyl-v1-thumb.webp",
+      "preview": "scenes/neon_vinyl/neon_vinyl-v1-preview.webp",
+      "added": "2026-12-11T09:08:57Z",
+      "updated": "2026-12-11"
     }
   ]
 }
