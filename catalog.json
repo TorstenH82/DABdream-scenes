@@ -27,8 +27,8 @@
       "file": "scenes/sexydancer_accent/sexydancer_accent-v2.ddsx",
       "size": 494680,
       "sha256": "bf67d851ffbcfe2fec21201a6b3340e8b76f1720035128a3115779b5b4cfda40",
-      "thumb": "scenes/sexydancer_accent/sexydancer_accent-v2-thumb.webp",
-      "preview": "scenes/sexydancer_accent/sexydancer_accent-v2-preview.webp",
+      "thumb": "scenes/sexydancer_accent/sexydancer_accent-v2-thumb.webp?h=bb24711b0249",
+      "preview": "scenes/sexydancer_accent/sexydancer_accent-v2-preview.webp?h=00c10c052941",
       "added": "2026-12-08T14:41:42Z",
       "updated": "2026-12-11"
     },
@@ -57,10 +57,10 @@
       "file": "scenes/band_analyzer/band_analyzer-v3.ddsx",
       "size": 38104,
       "sha256": "a254cd7fdb348b190bf0e090ba1a5a48e19b51f08b0ba0aad375e3498bf5539c",
-      "thumb": "scenes/band_analyzer/band_analyzer-v3-thumb.webp",
-      "preview": "scenes/band_analyzer/band_analyzer-v3-preview.webp",
+      "thumb": "scenes/band_analyzer/band_analyzer-v3-thumb.webp?h=3d012cd73c69",
+      "preview": "scenes/band_analyzer/band_analyzer-v3-preview.webp?h=c3769a4968a6",
       "added": "2026-12-08T15:05:51Z",
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "accent_beats",
@@ -87,10 +87,10 @@
       "file": "scenes/accent_beats/accent_beats-v1.ddsx",
       "size": 22552,
       "sha256": "8f0f7cd03babff7af489b87a42a8c4d51f57a852b96cdbe8b14d1490fe4a4d9f",
-      "thumb": "scenes/accent_beats/accent_beats-v1-thumb.webp",
-      "preview": "scenes/accent_beats/accent_beats-v1-preview.webp",
+      "thumb": "scenes/accent_beats/accent_beats-v1-thumb.webp?h=ca229ed6c48a",
+      "preview": "scenes/accent_beats/accent_beats-v1-preview.webp?h=c0293d693fd0",
       "added": "2026-12-08T15:05:52Z",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "bubble_wave_blue",
@@ -117,10 +117,10 @@
       "file": "scenes/bubble_wave_blue/bubble_wave_blue-v1.ddsx",
       "size": 10816,
       "sha256": "1cbe8664987a01ef969782d0ea75cea9c46b9fc0d3dbd61fea845b593c5311cc",
-      "thumb": "scenes/bubble_wave_blue/bubble_wave_blue-v1-thumb.webp",
-      "preview": "scenes/bubble_wave_blue/bubble_wave_blue-v1-preview.webp",
+      "thumb": "scenes/bubble_wave_blue/bubble_wave_blue-v1-thumb.webp?h=369774d333a1",
+      "preview": "scenes/bubble_wave_blue/bubble_wave_blue-v1-preview.webp?h=d4f88d1deea5",
       "added": "2026-12-08T15:05:53Z",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "bubble_wave_pink",
@@ -147,10 +147,10 @@
       "file": "scenes/bubble_wave_pink/bubble_wave_pink-v1.ddsx",
       "size": 10604,
       "sha256": "0de961bd4db14d257359217f2916ba1368ea651d5e63b025cf6968565147b3ab",
-      "thumb": "scenes/bubble_wave_pink/bubble_wave_pink-v1-thumb.webp",
-      "preview": "scenes/bubble_wave_pink/bubble_wave_pink-v1-preview.webp",
+      "thumb": "scenes/bubble_wave_pink/bubble_wave_pink-v1-thumb.webp?h=9585e4c1bf98",
+      "preview": "scenes/bubble_wave_pink/bubble_wave_pink-v1-preview.webp?h=322c936d9606",
       "added": "2026-12-08T15:05:54Z",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "speakaz_accent",
@@ -177,10 +177,10 @@
       "file": "scenes/speakaz_accent/speakaz_accent-v1.ddsx",
       "size": 20160,
       "sha256": "8aff666d858896df5b5b4b030489dc7a60539c144241dfa7df2243d3cdffd022",
-      "thumb": "scenes/speakaz_accent/speakaz_accent-v1-thumb.webp",
-      "preview": "scenes/speakaz_accent/speakaz_accent-v1-preview.webp",
+      "thumb": "scenes/speakaz_accent/speakaz_accent-v1-thumb.webp?h=5389b3b78b34",
+      "preview": "scenes/speakaz_accent/speakaz_accent-v1-preview.webp?h=aae4fd2b2d33",
       "added": "2026-12-09T07:43:46Z",
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "lazerizer",
@@ -207,10 +207,10 @@
       "file": "scenes/lazerizer/lazerizer-v1.ddsx",
       "size": 14188,
       "sha256": "3948dfe402e5f46c0a5c303db944040e5cbf0a9bb4938cfc899c116b295dddbc",
-      "thumb": "scenes/lazerizer/lazerizer-v1-thumb.webp",
-      "preview": "scenes/lazerizer/lazerizer-v1-preview.webp",
+      "thumb": "scenes/lazerizer/lazerizer-v1-thumb.webp?h=f77b09af8205",
+      "preview": "scenes/lazerizer/lazerizer-v1-preview.webp?h=6fad392e1eea",
       "added": "2026-12-09T08:43:00Z",
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "cyber_mountain",
@@ -237,10 +237,10 @@
       "file": "scenes/cyber_mountain/cyber_mountain-v3.ddsx",
       "size": 11712,
       "sha256": "6b45ceafb43e44e283ea07dfa201c40eb0a583fb9a5faf3a19e00db8a0d512a5",
-      "thumb": "scenes/cyber_mountain/cyber_mountain-v3-thumb.webp",
-      "preview": "scenes/cyber_mountain/cyber_mountain-v3-preview.webp",
+      "thumb": "scenes/cyber_mountain/cyber_mountain-v3-thumb.webp?h=385fab2dc822",
+      "preview": "scenes/cyber_mountain/cyber_mountain-v3-preview.webp?h=eb05c5584efa",
       "added": "2026-12-09T08:58:11Z",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "id": "concert_eq",
@@ -267,10 +267,10 @@
       "file": "scenes/concert_eq/concert_eq-v2.ddsx",
       "size": 18412,
       "sha256": "b2afdac4e4d6320ff75dc5f108c003b964306ee2147daf89ae22e0f8d9f1c643",
-      "thumb": "scenes/concert_eq/concert_eq-v2-thumb.webp",
-      "preview": "scenes/concert_eq/concert_eq-v2-preview.webp",
+      "thumb": "scenes/concert_eq/concert_eq-v2-thumb.webp?h=37254244c2a2",
+      "preview": "scenes/concert_eq/concert_eq-v2-preview.webp?h=62b2d2a4eb09",
       "added": "2026-12-09T09:46:39Z",
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "neon_city",
@@ -297,10 +297,10 @@
       "file": "scenes/neon_city/neon_city-v1.ddsx",
       "size": 254252,
       "sha256": "eb99962f7121517b309d3610d9bcea2382db5a43109e4fbcb993361831e2cd3e",
-      "thumb": "scenes/neon_city/neon_city-v1-thumb.webp",
-      "preview": "scenes/neon_city/neon_city-v1-preview.webp",
+      "thumb": "scenes/neon_city/neon_city-v1-thumb.webp?h=2f02d3f1be2e",
+      "preview": "scenes/neon_city/neon_city-v1-preview.webp?h=ca5f4802fdcc",
       "added": "2026-12-09T11:27:54Z",
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "dab_art",
@@ -327,10 +327,10 @@
       "file": "scenes/dab_art/dab_art-v1.ddsx",
       "size": 5312,
       "sha256": "58b90d99a9d5414de887e9bb9ef87f0274fd0f88545fa78962d590f9d06c2449",
-      "thumb": "scenes/dab_art/dab_art-v1-thumb.webp",
-      "preview": "scenes/dab_art/dab_art-v1-preview.webp",
+      "thumb": "scenes/dab_art/dab_art-v1-thumb.webp?h=a6aa47644af4",
+      "preview": "scenes/dab_art/dab_art-v1-preview.webp?h=aa92941671bf",
       "added": "2026-12-09T13:06:51Z",
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "nebula_beats",
@@ -357,10 +357,10 @@
       "file": "scenes/nebula_beats/nebula_beats-v1.ddsx",
       "size": 20524,
       "sha256": "19ff34cf138bdc5b5b0e82c3da66b880f24180ddce21ebaa10121b451682c29d",
-      "thumb": "scenes/nebula_beats/nebula_beats-v1-thumb.webp",
-      "preview": "scenes/nebula_beats/nebula_beats-v1-preview.webp",
+      "thumb": "scenes/nebula_beats/nebula_beats-v1-thumb.webp?h=7a417c5bc47b",
+      "preview": "scenes/nebula_beats/nebula_beats-v1-preview.webp?h=d14eb5f57e7b",
       "added": "2026-12-09T13:22:48Z",
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "thf_eq_gyr_advanced",
@@ -387,10 +387,10 @@
       "file": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1.ddsx",
       "size": 6508,
       "sha256": "8c5fc1446def8cb396bec0ec1c26b9b06ae3a8c0ea49f1bd88315af92c10dda6",
-      "thumb": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1-thumb.webp",
-      "preview": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1-preview.webp",
+      "thumb": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1-thumb.webp?h=c818359b78d9",
+      "preview": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1-preview.webp?h=22f1ae07bcfe",
       "added": "2026-12-09T13:29:21Z",
-      "updated": "2026-12-09"
+      "updated": "2026-12-11"
     },
     {
       "id": "vu_meter",
@@ -417,10 +417,10 @@
       "file": "scenes/vu_meter/vu_meter-v6.ddsx",
       "size": 96172,
       "sha256": "fcb7caf2c7b38f8e7cd6120fcc0b4edb64c67ea13658e72608f0904d4950fa23",
-      "thumb": "scenes/vu_meter/vu_meter-v6-thumb.webp",
-      "preview": "scenes/vu_meter/vu_meter-v6-preview.webp",
+      "thumb": "scenes/vu_meter/vu_meter-v6-thumb.webp?h=7adddd327298",
+      "preview": "scenes/vu_meter/vu_meter-v6-preview.webp?h=84ab70c7acc7",
       "added": "2026-12-10T06:29:28Z",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "id": "cathedral",
@@ -447,10 +447,10 @@
       "file": "scenes/cathedral/cathedral-v1.ddsx",
       "size": 11244,
       "sha256": "8d3c72163023781773399b9c791ebc3ac291ca98b8542f6c37fe49801a90ef49",
-      "thumb": "scenes/cathedral/cathedral-v1-thumb.webp",
-      "preview": "scenes/cathedral/cathedral-v1-preview.webp",
+      "thumb": "scenes/cathedral/cathedral-v1-thumb.webp?h=51b999216c6c",
+      "preview": "scenes/cathedral/cathedral-v1-preview.webp?h=c84c24f3e64d",
       "added": "2026-12-10T07:31:21Z",
-      "updated": "2026-12-10"
+      "updated": "2026-12-11"
     },
     {
       "id": "neon_vinyl",
@@ -477,8 +477,8 @@
       "file": "scenes/neon_vinyl/neon_vinyl-v1.ddsx",
       "size": 19948,
       "sha256": "886d2b08d0c1b559b8c2b82d5594fc71713948f373a62f81c3d423b552fb705f",
-      "thumb": "scenes/neon_vinyl/neon_vinyl-v1-thumb.webp",
-      "preview": "scenes/neon_vinyl/neon_vinyl-v1-preview.webp",
+      "thumb": "scenes/neon_vinyl/neon_vinyl-v1-thumb.webp?h=1f91c7312498",
+      "preview": "scenes/neon_vinyl/neon_vinyl-v1-preview.webp?h=c3e9d2bcd72b",
       "added": "2026-12-11T09:08:57Z",
       "updated": "2026-12-11"
     }
