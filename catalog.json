@@ -6,7 +6,7 @@
       "id": "sexydancer_accent",
       "product": "scene_sexydancer_accent",
       "free": false,
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Sexy Dancer – Station Colours",
         "de": "Sexy Dancer – Senderfarben",
@@ -24,13 +24,13 @@
         "no": "En danser i sitt eget spotlys. Lyset får fargen fra stasjonslogoen eller lysbildene, pulserer med bassen og blusser opp på hvert slag."
       },
       "minAppVersion": 261209,
-      "file": "scenes/sexydancer_accent/sexydancer_accent-v1.ddsx",
-      "size": 494060,
-      "sha256": "6b39687a38aade780490dda6b741a9eef9d194279c0be9eb27313460bfba704f",
-      "thumb": "scenes/sexydancer_accent/sexydancer_accent-v1-thumb.webp",
-      "preview": "scenes/sexydancer_accent/sexydancer_accent-v1-preview.webp",
+      "file": "scenes/sexydancer_accent/sexydancer_accent-v2.ddsx",
+      "size": 494680,
+      "sha256": "bf67d851ffbcfe2fec21201a6b3340e8b76f1720035128a3115779b5b4cfda40",
+      "thumb": "scenes/sexydancer_accent/sexydancer_accent-v2-thumb.webp",
+      "preview": "scenes/sexydancer_accent/sexydancer_accent-v2-preview.webp",
       "added": "2026-12-08T14:41:42Z",
-      "updated": "2026-12-08"
+      "updated": "2026-12-11"
     },
     {
       "id": "band_analyzer",
