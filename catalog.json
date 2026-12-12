@@ -516,7 +516,7 @@
       "id": "pulse_lattice",
       "product": null,
       "free": true,
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Pulse Lattice",
         "de": "Pulse Lattice",
@@ -526,19 +526,19 @@
         "no": "Pulse Lattice"
       },
       "description": {
-        "en": "A flight through an endless lattice of soft cells in the station colour. Bass and loudness make the cells swell until they touch; each one glows with its own part of the spectrum.",
-        "de": "Ein Flug durch ein endloses Gitter weicher Zellen in der Senderfarbe. Bass und Lautstärke lassen die Zellen anschwellen, bis sie sich berühren; jede leuchtet mit ihrem eigenen Teil des Spektrums.",
-        "cs": "Let nekonečnou mřížkou měkkých buněk v barvě stanice. Basy a hlasitost nechávají buňky nabobtnat, až se dotknou; každá září vlastní částí spektra.",
-        "fr": "Un vol à travers un réseau infini de cellules douces aux couleurs de la station. Les basses et le volume les font gonfler jusqu'à ce qu'elles se touchent ; chacune brille avec sa propre partie du spectre.",
-        "it": "Un volo attraverso un reticolo infinito di cellule morbide nel colore della stazione. Bassi e volume le fanno gonfiare fino a toccarsi; ognuna si illumina con la propria parte dello spettro.",
-        "no": "En flytur gjennom et endeløst gitter av myke celler i stasjonsfargen. Bass og lydstyrke får cellene til å svulme til de berører hverandre; hver lyser med sin egen del av spekteret."
+        "en": "A flight through an endless lattice of soft cells in the station colour. Bass and loudness make the cells swell until they almost touch; each one glows with its own part of the spectrum.",
+        "de": "Ein Flug durch ein endloses Gitter weicher Zellen in der Senderfarbe. Bass und Lautstärke lassen die Zellen anschwellen, bis sie sich fast berühren; jede leuchtet mit ihrem eigenen Teil des Spektrums.",
+        "cs": "Let nekonečnou mřížkou měkkých buněk v barvě stanice. Basy a hlasitost nechávají buňky nabobtnat, až se téměř dotknou; každá září vlastní částí spektra.",
+        "fr": "Un vol à travers un réseau infini de cellules douces aux couleurs de la station. Les basses et le volume les font gonfler jusqu'à ce qu'elles se touchent presque ; chacune brille avec sa propre partie du spectre.",
+        "it": "Un volo attraverso un reticolo infinito di cellule morbide nel colore della stazione. Bassi e volume le fanno gonfiare fino quasi a toccarsi; ognuna si illumina con la propria parte dello spettro.",
+        "no": "En flytur gjennom et endeløst gitter av myke celler i stasjonsfargen. Bass og lydstyrke får cellene til å svulme til de nesten berører hverandre; hver lyser med sin egen del av spekteret."
       },
       "minAppVersion": 261209,
-      "file": "scenes/pulse_lattice/pulse_lattice-v1.ddsx",
-      "size": 8896,
-      "sha256": "0acb9bc6b1fc07b5460ac16af7d628a9bb57c67c5b84962ffecf8095a695e763",
-      "thumb": "scenes/pulse_lattice/pulse_lattice-v1-thumb.webp?h=63459f668c2f",
-      "preview": "scenes/pulse_lattice/pulse_lattice-v1-preview.webp?h=84c002508c70",
+      "file": "scenes/pulse_lattice/pulse_lattice-v2.ddsx",
+      "size": 9068,
+      "sha256": "d6bc5978d2a821060402e163be1962f2595bd455713498f2ce58af9c88f146f3",
+      "thumb": "scenes/pulse_lattice/pulse_lattice-v2-thumb.webp?h=a5dfa0eebe27",
+      "preview": "scenes/pulse_lattice/pulse_lattice-v2-preview.webp?h=6dd3f842db81",
       "added": "2026-12-12T19:44:10Z",
       "updated": "2026-12-12"
     }
