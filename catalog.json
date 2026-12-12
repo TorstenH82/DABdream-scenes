@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -481,6 +481,36 @@
       "preview": "scenes/neon_vinyl/neon_vinyl-v1-preview.webp?h=c3e9d2bcd72b",
       "added": "2026-12-11T09:08:57Z",
       "updated": "2026-12-11"
+    },
+    {
+      "id": "flooralizer",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "FloorAlizer",
+        "de": "FloorAlizer",
+        "cs": "FloorAlizer",
+        "fr": "FloorAlizer",
+        "it": "FloorAlizer",
+        "no": "FloorAlizer"
+      },
+      "description": {
+        "en": "A neon LED spectrum from cyan through purple to pink, mirrored in perspective on a glossy floor.",
+        "de": "Ein Neon-LED-Spektrum von Cyan über Lila bis Pink, perspektivisch auf einem glänzenden Boden gespiegelt.",
+        "cs": "Neonové LED spektrum od azurové přes fialovou po růžovou, perspektivně zrcadlené na lesklé podlaze.",
+        "fr": "Un spectre LED néon du cyan au rose en passant par le violet, reflété en perspective sur un sol brillant.",
+        "it": "Uno spettro LED al neon dal ciano al rosa passando per il viola, riflesso in prospettiva su un pavimento lucido.",
+        "no": "Et neon-LED-spektrum fra cyan via lilla til rosa, speilet i perspektiv på et blankt gulv."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/flooralizer/flooralizer-v1.ddsx",
+      "size": 6124,
+      "sha256": "a8ce2a18657f38922731960dcbca0e3995a63ddb2cbd59cc1dc74e894090f473",
+      "thumb": "scenes/flooralizer/flooralizer-v1-thumb.webp?h=76787c80a221",
+      "preview": "scenes/flooralizer/flooralizer-v1-preview.webp?h=0fcb73b69115",
+      "added": "2026-12-12T08:44:14Z",
+      "updated": "2026-12-12"
     }
   ]
 }
