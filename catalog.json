@@ -511,6 +511,36 @@
       "preview": "scenes/flooralizer/flooralizer-v1-preview.webp?h=0fcb73b69115",
       "added": "2026-12-12T08:44:14Z",
       "updated": "2026-12-12"
+    },
+    {
+      "id": "pulse_lattice",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "Pulse Lattice",
+        "de": "Pulse Lattice",
+        "cs": "Pulse Lattice",
+        "fr": "Pulse Lattice",
+        "it": "Pulse Lattice",
+        "no": "Pulse Lattice"
+      },
+      "description": {
+        "en": "A flight through an endless lattice of soft cells in the station colour. Bass and loudness make the cells swell until they touch; each one glows with its own part of the spectrum.",
+        "de": "Ein Flug durch ein endloses Gitter weicher Zellen in der Senderfarbe. Bass und Lautstärke lassen die Zellen anschwellen, bis sie sich berühren; jede leuchtet mit ihrem eigenen Teil des Spektrums.",
+        "cs": "Let nekonečnou mřížkou měkkých buněk v barvě stanice. Basy a hlasitost nechávají buňky nabobtnat, až se dotknou; každá září vlastní částí spektra.",
+        "fr": "Un vol à travers un réseau infini de cellules douces aux couleurs de la station. Les basses et le volume les font gonfler jusqu'à ce qu'elles se touchent ; chacune brille avec sa propre partie du spectre.",
+        "it": "Un volo attraverso un reticolo infinito di cellule morbide nel colore della stazione. Bassi e volume le fanno gonfiare fino a toccarsi; ognuna si illumina con la propria parte dello spettro.",
+        "no": "En flytur gjennom et endeløst gitter av myke celler i stasjonsfargen. Bass og lydstyrke får cellene til å svulme til de berører hverandre; hver lyser med sin egen del av spekteret."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/pulse_lattice/pulse_lattice-v1.ddsx",
+      "size": 8896,
+      "sha256": "0acb9bc6b1fc07b5460ac16af7d628a9bb57c67c5b84962ffecf8095a695e763",
+      "thumb": "scenes/pulse_lattice/pulse_lattice-v1-thumb.webp?h=63459f668c2f",
+      "preview": "scenes/pulse_lattice/pulse_lattice-v1-preview.webp?h=84c002508c70",
+      "added": "2026-12-12T19:44:10Z",
+      "updated": "2026-12-12"
     }
   ]
 }
