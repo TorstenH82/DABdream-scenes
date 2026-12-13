@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-12",
+  "updated": "2026-12-13",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -36,7 +36,7 @@
       "id": "band_analyzer",
       "product": "scene_band_analyzer",
       "free": false,
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "Band Analyzer",
         "de": "Band-Analyzer",
@@ -54,13 +54,13 @@
         "no": "En 20-bånds LED-spektrumanalysator fra 50 Hz til 20 kHz med svevende topper, frekvensetiketter og nivåmålere for venstre og høyre. Fargene går fra rosa via fiolett og blått til mint."
       },
       "minAppVersion": 261209,
-      "file": "scenes/band_analyzer/band_analyzer-v3.ddsx",
-      "size": 38104,
-      "sha256": "a254cd7fdb348b190bf0e090ba1a5a48e19b51f08b0ba0aad375e3498bf5539c",
-      "thumb": "scenes/band_analyzer/band_analyzer-v3-thumb.webp?h=3d012cd73c69",
-      "preview": "scenes/band_analyzer/band_analyzer-v3-preview.webp?h=c3769a4968a6",
+      "file": "scenes/band_analyzer/band_analyzer-v4.ddsx",
+      "size": 38720,
+      "sha256": "3f8d517fb57a7f4df279d4e98cbbb25e072b6a27e8505968862a16991be323d0",
+      "thumb": "scenes/band_analyzer/band_analyzer-v4-thumb.webp?h=ce4e5106968b",
+      "preview": "scenes/band_analyzer/band_analyzer-v4-preview.webp?h=a8c301f73099",
       "added": "2026-12-08T15:05:51Z",
-      "updated": "2026-12-11"
+      "updated": "2026-12-13"
     },
     {
       "id": "accent_beats",
