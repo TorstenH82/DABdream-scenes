@@ -571,6 +571,36 @@
       "preview": "scenes/watercolor/watercolor-v4-preview.webp?h=5b89dcab3423",
       "added": "2026-12-15T15:08:15Z",
       "updated": "2026-12-15"
+    },
+    {
+      "id": "curved_neon",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "Curved Neon",
+        "de": "Curved Neon",
+        "cs": "Curved Neon",
+        "fr": "Curved Neon",
+        "it": "Curved Neon",
+        "no": "Curved Neon"
+      },
+      "description": {
+        "en": "Glowing neon tubes from cyan to green, mirrored up and down with the spectrum and bent by a soft lens.",
+        "de": "Leuchtende Neonröhren von Cyan bis Grün, die sich mit dem Spektrum nach oben und unten spiegeln, sanft gewölbt wie durch eine Linse.",
+        "cs": "Zářící neonové trubice od azurové po zelenou, zrcadlené nahoru a dolů podle spektra a jemně zakřivené jako čočkou.",
+        "fr": "Des tubes néon lumineux du cyan au vert, en miroir vers le haut et le bas au rythme du spectre, courbés par une lentille douce.",
+        "it": "Tubi al neon luminosi dal ciano al verde, specchiati in alto e in basso con lo spettro e curvati da una lente morbida.",
+        "no": "Glødende neonrør fra cyan til grønt, speilet opp og ned med spekteret og bøyd av en myk linse."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/curved_neon/curved_neon-v1.ddsx",
+      "size": 7660,
+      "sha256": "a840fbc64d2b75040bf16543aaa002fff1e3052ad6b06766f99c2d1440ce1e0a",
+      "thumb": "scenes/curved_neon/curved_neon-v1-thumb.webp?h=663b57bad3eb",
+      "preview": "scenes/curved_neon/curved_neon-v1-preview.webp?h=8c9ab63377ae",
+      "added": "2026-12-15T15:38:04Z",
+      "updated": "2026-12-15"
     }
   ]
 }
