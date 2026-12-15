@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-13",
+  "updated": "2026-12-15",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -541,6 +541,36 @@
       "preview": "scenes/pulse_lattice/pulse_lattice-v2-preview.webp?h=6dd3f842db81",
       "added": "2026-12-12T19:44:10Z",
       "updated": "2026-12-12"
+    },
+    {
+      "id": "watercolor",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "Watercolor",
+        "de": "Aquarell",
+        "cs": "Akvarel",
+        "fr": "Aquarelle",
+        "it": "Acquerello",
+        "no": "Akvarell"
+      },
+      "description": {
+        "en": "A rainbow of watercolour brush strokes that grow up and down with the music, with a soft colour wash, drips and paint spatter.",
+        "de": "Ein Regenbogen aus Aquarell-Pinselstrichen, die mit der Musik nach oben und unten wachsen, mit sanftem Farbschleier, Tropfen und Farbspritzern.",
+        "cs": "Duha akvarelových tahů štětcem, které rostou nahoru a dolů s hudbou, s jemným barevným oparem, kapkami a cákanci barvy.",
+        "fr": "Un arc-en-ciel de coups de pinceau à l'aquarelle qui s'étirent vers le haut et le bas avec la musique, avec un voile de couleur, des coulures et des éclaboussures.",
+        "it": "Un arcobaleno di pennellate ad acquerello che crescono verso l'alto e il basso con la musica, con una velatura di colore, gocce e schizzi.",
+        "no": "En regnbue av akvarellstrøk som vokser opp og ned med musikken, med et mykt fargeslør, drypp og malingsprut."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/watercolor/watercolor-v1.ddsx",
+      "size": 257368,
+      "sha256": "2bdcbd1f8c6660100f57a332c571cdf553988f12ca82a7f291ab60b8c9d070dc",
+      "thumb": "scenes/watercolor/watercolor-v1-thumb.webp?h=f1a20fdfe71d",
+      "preview": "scenes/watercolor/watercolor-v1-preview.webp?h=cafffb4400de",
+      "added": "2026-12-15T15:08:15Z",
+      "updated": "2026-12-15"
     }
   ]
 }
