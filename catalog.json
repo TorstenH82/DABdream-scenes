@@ -546,7 +546,7 @@
       "id": "watercolor",
       "product": null,
       "free": true,
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "Watercolor",
         "de": "Aquarell",
@@ -564,11 +564,11 @@
         "no": "En regnbue av akvarellstrøk som vokser opp og ned med musikken, med et mykt fargeslør, drypp og malingsprut."
       },
       "minAppVersion": 261209,
-      "file": "scenes/watercolor/watercolor-v3.ddsx",
-      "size": 337536,
-      "sha256": "4906926864709fad44f40c24d9453e623baab050f7173b4daa37f3937e4e199c",
-      "thumb": "scenes/watercolor/watercolor-v3-thumb.webp?h=162d0cdbbcfd",
-      "preview": "scenes/watercolor/watercolor-v3-preview.webp?h=d46ec97d9f4c",
+      "file": "scenes/watercolor/watercolor-v4.ddsx",
+      "size": 331416,
+      "sha256": "7a94517d2b265a3c9be31e571235adf8e7caf31286e154637a49817400ef3220",
+      "thumb": "scenes/watercolor/watercolor-v4-thumb.webp?h=162d0cdbbcfd",
+      "preview": "scenes/watercolor/watercolor-v4-preview.webp?h=5b89dcab3423",
       "added": "2026-12-15T15:08:15Z",
       "updated": "2026-12-15"
     }
