@@ -269,8 +269,14 @@ async ([src, images, cfg]) => {
       gl.useProgram(copyPr);
       gl.activeTexture(gl.TEXTURE0 + fbUnit); gl.bindTexture(gl.TEXTURE_2D, fbT[fbCur]);
       gl.uniform1i(gl.getUniformLocation(copyPr, 'tex'), fbUnit);
+      // the app copies with linear filtering (smooth upscaling of scale < 1), also for "nearest"
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
       gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
       gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      const flt = FB.nearest ? gl.NEAREST : gl.LINEAR;
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, flt);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, flt);
       fbCur = 1 - fbCur;
     } else {
       if (!grab) return null;
