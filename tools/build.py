@@ -282,7 +282,7 @@ async ([src, images, cfg]) => {
   // warm up so smoothing and peaks are settled; feedback scenes draw the warm-up too, so their
   // trails / history have built up (as on a device that has been playing for a while)
   const dt = 1 / cfg.fps;
-  const warm = FB ? Math.max(1.0, cfg.warmup || 4.0) : 1.0;
+  const warm = FB ? Math.min(30.0, Math.max(1.0, cfg.warmup || 4.0)) : 1.0;
   let t = cfg.start - warm, frame = 0;
   while (t < cfg.start) { step(t, dt); if (FB) draw(t, frame, dt, false); t += dt; frame++; }
   const out = [];
@@ -328,7 +328,8 @@ def render(src, size, frames, cfg):
     hold, fall = peak_settings(src)
     conf = {"w": size[0], "h": size[1], "frames": frames, "fps": cfg.get("fps", 15),
             "start": cfg.get("start", 2.0), "accent": cfg.get("accent", [0.85, 0.10, 0.12]),
-            "slideshow": cfg.get("slideshow", [0, 0, 0, 0]), "peakHold": hold, "peakFall": fall}
+            "slideshow": cfg.get("slideshow", [0, 0, 0, 0]), "peakHold": hold, "peakFall": fall,
+            "warmup": cfg.get("warmup", 4.0)}
     with sync_playwright() as p:
         # software WebGL, also on CI runners without a GPU. The Google Chrome installed on the
         # GitHub runners is used first (no browser download); else Playwright's own Chromium.
