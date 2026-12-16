@@ -102,10 +102,9 @@ async ([src, images, cfg]) => {
   let code = src.replace(/\/\*\s*@(iChannel\d|peak|store|product|feedback)\b[\s\S]*?\*\//g, '');
   const vs = gl.createShader(gl.VERTEX_SHADER);
   gl.shaderSource(vs, FB
-    ? 'attribute vec2 a; uniform highp float iScroll; uniform highp vec2 iFeedbackSize;' +
+    ? 'attribute vec2 a; uniform highp vec2 iFbShift;' +
       ' varying mediump vec2 fragCoord; varying highp vec2 fbCoord;' +
-      ' void main(){ fragCoord = a*0.5+0.5; fbCoord = fragCoord + vec2(iScroll / max(iFeedbackSize.x, 1.0), 0.0);' +
-      ' gl_Position = vec4(a,0.,1.); }'
+      ' void main(){ fragCoord = a*0.5+0.5; fbCoord = fragCoord + iFbShift; gl_Position = vec4(a,0.,1.); }'
     : 'attribute vec2 a; varying mediump vec2 fragCoord; void main(){ fragCoord = a*0.5+0.5; gl_Position = vec4(a,0.,1.); }');
   gl.compileShader(vs);
   const fs = gl.createShader(gl.FRAGMENT_SHADER);
@@ -172,13 +171,12 @@ async ([src, images, cfg]) => {
     }
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
     gl.uniform3f(U('iResolution'), fbW, fbH, 1);
-    gl.uniform2f(U('iFeedbackSize'), fbW, fbH);
     gl.uniform1i(U('iFeedback'), fbUnit);
     const cv = gl.createShader(gl.VERTEX_SHADER);
     gl.shaderSource(cv, 'attribute vec2 a; varying highp vec2 uv; void main(){ uv = a*0.5+0.5; gl_Position = vec4(a,0.,1.); }');
     gl.compileShader(cv);
     const cf = gl.createShader(gl.FRAGMENT_SHADER);
-    gl.shaderSource(cf, 'precision mediump float; varying highp vec2 uv; uniform sampler2D tex; void main(){ gl_FragColor = texture2D(tex, uv); }');
+    gl.shaderSource(cf, 'precision mediump float; varying vec2 uv; uniform sampler2D tex; void main(){ gl_FragColor = texture2D(tex, uv); }');
     gl.compileShader(cf);
     copyPr = gl.createProgram(); gl.attachShader(copyPr, cv); gl.attachShader(copyPr, cf);
     gl.bindAttribLocation(copyPr, loc, 'a'); gl.linkProgram(copyPr);
@@ -262,7 +260,7 @@ async ([src, images, cfg]) => {
     if (FB) {
       let px = 0;
       if (FB.scroll > 0) { scrollAcc += FB.scroll * fbW * dt; px = Math.floor(scrollAcc); scrollAcc -= px; }
-      gl.uniform1f(U('iScroll'), px);
+      gl.uniform1f(U('iScroll'), px); gl.uniform2f(U('iFbShift'), px / fbW, 0);
       gl.activeTexture(gl.TEXTURE0 + fbUnit); gl.bindTexture(gl.TEXTURE_2D, fbT[1 - fbCur]);
       gl.bindFramebuffer(gl.FRAMEBUFFER, fbF[fbCur]);
       gl.viewport(0, 0, fbW, fbH);
