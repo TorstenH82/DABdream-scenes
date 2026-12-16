@@ -89,10 +89,24 @@ async ([src, images, cfg]) => {
   const gl = c.getContext('webgl', {premultipliedAlpha: true, preserveDrawingBuffer: true, alpha: true});
   if (!gl) throw new Error('no WebGL');
 
-  // remove the embedded blocks like CommonScene does (images, @peak); other comments stay
-  let code = src.replace(/\/\*\s*@(iChannel\d|peak|store|product)\b[\s\S]*?\*\//g, '');
+  // "@feedback" block like CommonScene: linear|nearest, scale=0.25..1, scroll=widths per second
+  const fbm = src.match(/\/\*\s*@feedback(?=\s|\*)([^*]*)\*\//);
+  const FB = fbm ? {nearest: false, scale: 1, scroll: 0} : null;
+  if (FB) for (const tok of fbm[1].trim().split(/\s+/)) {
+    const [k, v] = tok.toLowerCase().split('='), f = parseFloat(v);
+    if (k === 'nearest') FB.nearest = true; else if (k === 'linear') FB.nearest = false;
+    else if (k === 'scale' && f >= 0.25 && f <= 1) FB.scale = f;
+    else if (k === 'scroll' && f >= 0 && f <= 10) FB.scroll = f;
+  }
+  // remove the embedded blocks like CommonScene does (images, @peak, @feedback); other comments stay
+  let code = src.replace(/\/\*\s*@(iChannel\d|peak|store|product|feedback)\b[\s\S]*?\*\//g, '');
   const vs = gl.createShader(gl.VERTEX_SHADER);
-  gl.shaderSource(vs, 'attribute vec2 a; varying mediump vec2 fragCoord; void main(){ fragCoord = a*0.5+0.5; gl_Position = vec4(a,0.,1.); }');
+  gl.shaderSource(vs, FB
+    ? 'attribute vec2 a; uniform highp float iScroll; uniform highp vec2 iFeedbackSize;' +
+      ' varying mediump vec2 fragCoord; varying highp vec2 fbCoord;' +
+      ' void main(){ fragCoord = a*0.5+0.5; fbCoord = fragCoord + vec2(iScroll / max(iFeedbackSize.x, 1.0), 0.0);' +
+      ' gl_Position = vec4(a,0.,1.); }'
+    : 'attribute vec2 a; varying mediump vec2 fragCoord; void main(){ fragCoord = a*0.5+0.5; gl_Position = vec4(a,0.,1.); }');
   gl.compileShader(vs);
   const fs = gl.createShader(gl.FRAGMENT_SHADER);
   gl.shaderSource(fs, code); gl.compileShader(fs);
@@ -136,6 +150,39 @@ async ([src, images, cfg]) => {
   }
   gl.uniform3fv(U('iChannelResolution'), chRes);
   gl.uniform3f(U('iResolution'), W, H, 1);
+
+  // Feedback buffers (two RGBA textures + framebuffers, used in turn) and the copy to the canvas
+  let fbT = null, fbF = null, fbW = W, fbH = H, fbCur = 0, scrollAcc = 0, copyPr = null, fbUnit = 0;
+  if (FB) {
+    fbW = Math.max(1, Math.round(W * FB.scale)); fbH = Math.max(1, Math.round(H * FB.scale));
+    fbUnit = Math.max(2, ...images.map(im => im.channel + 1));     // first unit after the iChannels
+    fbT = []; fbF = [];
+    for (let i = 0; i < 2; i++) {
+      const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE0 + fbUnit); gl.bindTexture(gl.TEXTURE_2D, t);
+      const flt = FB.nearest ? gl.NEAREST : gl.LINEAR;
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, flt);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, flt);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, fbW, fbH, 0, gl.RGBA, gl.UNSIGNED_BYTE, null);
+      const f = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, f);
+      gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0);
+      gl.viewport(0, 0, fbW, fbH); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+      fbT.push(t); fbF.push(f);
+    }
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+    gl.uniform3f(U('iResolution'), fbW, fbH, 1);
+    gl.uniform2f(U('iFeedbackSize'), fbW, fbH);
+    gl.uniform1i(U('iFeedback'), fbUnit);
+    const cv = gl.createShader(gl.VERTEX_SHADER);
+    gl.shaderSource(cv, 'attribute vec2 a; varying highp vec2 uv; void main(){ uv = a*0.5+0.5; gl_Position = vec4(a,0.,1.); }');
+    gl.compileShader(cv);
+    const cf = gl.createShader(gl.FRAGMENT_SHADER);
+    gl.shaderSource(cf, 'precision mediump float; varying highp vec2 uv; uniform sampler2D tex; void main(){ gl_FragColor = texture2D(tex, uv); }');
+    gl.compileShader(cf);
+    copyPr = gl.createProgram(); gl.attachShader(copyPr, cv); gl.attachShader(copyPr, cf);
+    gl.bindAttribLocation(copyPr, loc, 'a'); gl.linkProgram(copyPr);
+  }
   const ss = cfg.slideshow; gl.uniform4f(U('iSlideshow'), ss[0], ss[1], ss[2], ss[3]);
   const ac = cfg.accent; gl.uniform3f(U('iAccent'), ac[0], ac[1], ac[2]);
 
@@ -202,7 +249,9 @@ async ([src, images, cfg]) => {
       else { bandsAge[k] += dt; if (bandsAge[k] > hold) bandsPeak[k] = Math.max(bands[k], bandsPeak[k] - fall * dt); }
     }
   }
-  function draw(t, frame) {
+  function draw(t, frame, dt, grab) {
+    gl.useProgram(pr);
+    gl.uniform1f(U('iTimeDelta'), dt);
     gl.activeTexture(gl.TEXTURE0); gl.bindTexture(gl.TEXTURE_2D, audioTex);
     gl.texSubImage2D(gl.TEXTURE_2D, 0, 0, 0, TW, 2, gl.LUMINANCE, gl.UNSIGNED_BYTE, bytes);
     gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, peakTex);
@@ -210,18 +259,38 @@ async ([src, images, cfg]) => {
     gl.uniform4fv(U('iBands'), bands); gl.uniform4fv(U('iBandsPeak'), bandsPeak);
     gl.uniform4fv(U('iLevels'), lv);
     gl.uniform1f(U('iTime'), t); gl.uniform1i(U('iFrame'), frame);
-    gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
-    gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-    return c.toDataURL('image/png');
+    if (FB) {
+      let px = 0;
+      if (FB.scroll > 0) { scrollAcc += FB.scroll * fbW * dt; px = Math.floor(scrollAcc); scrollAcc -= px; }
+      gl.uniform1f(U('iScroll'), px);
+      gl.activeTexture(gl.TEXTURE0 + fbUnit); gl.bindTexture(gl.TEXTURE_2D, fbT[1 - fbCur]);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, fbF[fbCur]);
+      gl.viewport(0, 0, fbW, fbH);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      gl.useProgram(copyPr);
+      gl.activeTexture(gl.TEXTURE0 + fbUnit); gl.bindTexture(gl.TEXTURE_2D, fbT[fbCur]);
+      gl.uniform1i(gl.getUniformLocation(copyPr, 'tex'), fbUnit);
+      gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      fbCur = 1 - fbCur;
+    } else {
+      if (!grab) return null;
+      gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    }
+    return grab ? c.toDataURL('image/png') : null;
   }
-  // warm up one second so smoothing and peaks are settled
+  // warm up so smoothing and peaks are settled; feedback scenes draw the warm-up too, so their
+  // trails / history have built up (as on a device that has been playing for a while)
   const dt = 1 / cfg.fps;
-  let t = cfg.start - 1.0, frame = 0;
-  while (t < cfg.start) { step(t, dt); t += dt; frame++; }
+  const warm = FB ? Math.max(1.0, cfg.warmup || 4.0) : 1.0;
+  let t = cfg.start - warm, frame = 0;
+  while (t < cfg.start) { step(t, dt); if (FB) draw(t, frame, dt, false); t += dt; frame++; }
   const out = [];
   for (let i = 0; i < cfg.frames; i++) {
     step(t, dt);
-    out.push(draw(t, frame));
+    out.push(draw(t, frame, dt, true));
     t += dt; frame++;
   }
   return out;
