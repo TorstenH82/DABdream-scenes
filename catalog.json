@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -601,6 +601,36 @@
       "preview": "scenes/curved_neon/curved_neon-v1-preview.webp?h=8c9ab63377ae",
       "added": "2026-12-15T15:38:04Z",
       "updated": "2026-12-15"
+    },
+    {
+      "id": "echo_swirl",
+      "product": "scene_echo_swirl",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Echo Swirl",
+        "de": "Echo Swirl",
+        "cs": "Echo Swirl",
+        "fr": "Echo Swirl",
+        "it": "Echo Swirl",
+        "no": "Echo Swirl"
+      },
+      "description": {
+        "en": "The waveform of the music, drawn again and again: every echo turns, grows and fades, so the sound swirls away in slowly changing rainbow colours.",
+        "de": "Die Wellenform der Musik, immer wieder neu gezeichnet: Jedes Echo dreht sich, wächst und verblasst, so wirbelt der Klang in langsam wechselnden Regenbogenfarben davon.",
+        "cs": "Průběh vlny hudby, kreslený stále znovu: každá ozvěna se otáčí, roste a slábne, takže zvuk odvíří v pomalu se měnících barvách duhy.",
+        "fr": "La forme d'onde de la musique, redessinée sans cesse : chaque écho tourne, grandit et s'estompe, et le son s'envole en tourbillon dans des couleurs arc-en-ciel changeantes.",
+        "it": "La forma d'onda della musica, disegnata ancora e ancora: ogni eco ruota, cresce e svanisce, così il suono si allontana in un vortice di colori arcobaleno che cambiano lentamente.",
+        "no": "Bølgeformen til musikken, tegnet igjen og igjen: hvert ekko roterer, vokser og blekner, så lyden virvler bort i sakte skiftende regnbuefarger."
+      },
+      "minAppVersion": 261214,
+      "file": "scenes/echo_swirl/echo_swirl-v1.ddsx",
+      "size": 4864,
+      "sha256": "abb0c50bf4658156b77d97e05601e66abc0b79561144d585916cdb895a639df0",
+      "thumb": "scenes/echo_swirl/echo_swirl-v1-thumb.webp?h=5baa3dabf1f6",
+      "preview": "scenes/echo_swirl/echo_swirl-v1-preview.webp?h=0d67de1ff8af",
+      "added": "2026-12-17T07:44:39Z",
+      "updated": "2026-12-17"
     }
   ]
 }
