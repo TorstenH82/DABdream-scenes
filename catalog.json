@@ -306,7 +306,7 @@
       "id": "dab_art",
       "product": null,
       "free": true,
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "DAB Art",
         "de": "DAB Art",
@@ -324,13 +324,13 @@
         "no": "Flytende neonfarger som virvler og pulserer med bassen. Lyse i lyst tema, med mørke linjekjerner i mørkt tema."
       },
       "minAppVersion": 261209,
-      "file": "scenes/dab_art/dab_art-v1.ddsx",
-      "size": 5312,
-      "sha256": "58b90d99a9d5414de887e9bb9ef87f0274fd0f88545fa78962d590f9d06c2449",
-      "thumb": "scenes/dab_art/dab_art-v1-thumb.webp?h=a6aa47644af4",
-      "preview": "scenes/dab_art/dab_art-v1-preview.webp?h=aa92941671bf",
+      "file": "scenes/dab_art/dab_art-v2.ddsx",
+      "size": 7232,
+      "sha256": "6bdfc87c3813109beb6825d93c2eb0946fcb811fe6c76080bb6b74bf7d04f23e",
+      "thumb": "scenes/dab_art/dab_art-v2-thumb.webp?h=258727cfc5ad",
+      "preview": "scenes/dab_art/dab_art-v2-preview.webp?h=709dc5bb53dc",
       "added": "2026-12-09T13:06:51Z",
-      "updated": "2026-12-11"
+      "updated": "2026-12-18"
     },
     {
       "id": "nebula_beats",
