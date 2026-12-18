@@ -661,6 +661,36 @@
       "preview": "scenes/neon_spikes/neon_spikes-v1-preview.webp?h=865c6f904188",
       "added": "2026-12-18T07:24:04Z",
       "updated": "2026-12-18"
+    },
+    {
+      "id": "led_wall",
+      "product": "scene_led_wall",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "LED Wall",
+        "de": "LED Wall",
+        "cs": "LED Wall",
+        "fr": "LED Wall",
+        "it": "LED Wall",
+        "no": "LED Wall"
+      },
+      "description": {
+        "en": "A spectrum on a wall of square LEDs, like the matrix displays of hi-fi analyzers: bars rise from the bottom, falling peaks glow on, and rainbow colours travel across the wall.",
+        "de": "Ein Spektrum auf einer Wand aus quadratischen LEDs, wie die Matrix-Anzeigen von HiFi-Analysatoren: Balken steigen von unten auf, fallende Spitzen glühen nach, und Regenbogenfarben wandern über die Wand.",
+        "cs": "Spektrum na stěně čtvercových LED, jako maticové displeje hi-fi analyzátorů: sloupce rostou zdola, padající špičky dosvěcují a duhové barvy putují po stěně.",
+        "fr": "Un spectre sur un mur de LED carrées, comme les afficheurs matriciels des analyseurs hi-fi : les barres montent du bas, les crêtes qui retombent restent lumineuses, et les couleurs de l'arc-en-ciel traversent le mur.",
+        "it": "Uno spettro su una parete di LED quadrati, come i display a matrice degli analizzatori hi-fi: le barre salgono dal basso, i picchi in discesa restano accesi e i colori dell'arcobaleno attraversano la parete.",
+        "no": "Et spektrum på en vegg av kvadratiske LED-er, som matriseskjermene på hi-fi-analysatorer: søyler stiger nedenfra, fallende topper gløder videre, og regnbuefarger vandrer over veggen."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/led_wall/led_wall-v1.ddsx",
+      "size": 13484,
+      "sha256": "5191a024f3453ae163687fcfb2b49814f3fbd6ab0952ca2c877018182822e55f",
+      "thumb": "scenes/led_wall/led_wall-v1-thumb.webp?h=d54fb7a64dd4",
+      "preview": "scenes/led_wall/led_wall-v1-preview.webp?h=4eacc20200f0",
+      "added": "2026-12-18T23:02:19Z",
+      "updated": "2026-12-18"
     }
   ]
 }
