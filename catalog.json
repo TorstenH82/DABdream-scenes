@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -631,6 +631,36 @@
       "preview": "scenes/echo_swirl/echo_swirl-v1-preview.webp?h=0d67de1ff8af",
       "added": "2026-12-17T07:44:39Z",
       "updated": "2026-12-17"
+    },
+    {
+      "id": "neon_spikes",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "Neon Spikes",
+        "de": "Neon Spikes",
+        "cs": "Neon Spikes",
+        "fr": "Neon Spikes",
+        "it": "Neon Spikes",
+        "no": "Neon Spikes"
+      },
+      "description": {
+        "en": "Glowing neon spikes grow up and down from the centre with the music, in rainbow colours that flow across the screen.",
+        "de": "Leuchtende Neon-Zacken wachsen mit der Musik aus der Mitte nach oben und unten, in Regenbogenfarben, die über den Bildschirm fließen.",
+        "cs": "Zářící neonové hroty rostou s hudbou ze středu nahoru i dolů v duhových barvách, které plynou přes obrazovku.",
+        "fr": "Des pointes néon lumineuses jaillissent du centre vers le haut et le bas au rythme de la musique, dans des couleurs arc-en-ciel qui défilent sur l'écran.",
+        "it": "Punte al neon luminose crescono dal centro verso l'alto e il basso con la musica, in colori arcobaleno che scorrono sullo schermo.",
+        "no": "Glødende neonpigger vokser opp og ned fra midten i takt med musikken, i regnbuefarger som flyter over skjermen."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/neon_spikes/neon_spikes-v1.ddsx",
+      "size": 7424,
+      "sha256": "76acb6a4baf57fe7aa32d7f864da90e02b86f0c3fc0c143d2b1feef3417dc4c4",
+      "thumb": "scenes/neon_spikes/neon_spikes-v1-thumb.webp?h=10ddb7059e54",
+      "preview": "scenes/neon_spikes/neon_spikes-v1-preview.webp?h=865c6f904188",
+      "added": "2026-12-18T07:24:04Z",
+      "updated": "2026-12-18"
     }
   ]
 }
