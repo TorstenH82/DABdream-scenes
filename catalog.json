@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-18",
+  "updated": "2026-12-19",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -691,6 +691,36 @@
       "preview": "scenes/led_wall/led_wall-v1-preview.webp?h=4eacc20200f0",
       "added": "2026-12-18T23:02:19Z",
       "updated": "2026-12-18"
+    },
+    {
+      "id": "comic_fire",
+      "product": null,
+      "free": true,
+      "version": 1,
+      "name": {
+        "en": "Comic Fire",
+        "de": "Comic Fire",
+        "cs": "Comic Fire",
+        "fr": "Comic Fire",
+        "it": "Comic Fire",
+        "no": "Comic Fire"
+      },
+      "description": {
+        "en": "Cartoon flames in four columns: bass, low mids, high mids and treble each fan their own fire, drawn in flat comic colours from deep red to pale yellow.",
+        "de": "Comic-Flammen in vier Säulen: Bass, untere Mitten, obere Mitten und Höhen fachen jeweils ihr eigenes Feuer an, gezeichnet in flächigen Comicfarben von tiefem Rot bis hellem Gelb.",
+        "cs": "Komiksové plameny ve čtyřech sloupcích: basy, nižší středy, vyšší středy a výšky rozdmýchávají každé svůj oheň, nakreslený plochými komiksovými barvami od sytě červené po světle žlutou.",
+        "fr": "Des flammes de bande dessinée en quatre colonnes : les basses, les bas-médiums, les hauts-médiums et les aigus attisent chacun leur propre feu, dessiné en aplats de couleurs du rouge profond au jaune pâle.",
+        "it": "Fiamme da fumetto in quattro colonne: bassi, medio-bassi, medio-alti e acuti alimentano ciascuno il proprio fuoco, disegnato in colori piatti da fumetto dal rosso intenso al giallo chiaro.",
+        "no": "Tegneserieflammer i fire søyler: bass, lave mellomtoner, høye mellomtoner og diskant blåser hver liv i sin egen ild, tegnet i flate tegneseriefarger fra dyp rød til blek gul."
+      },
+      "minAppVersion": 261209,
+      "file": "scenes/comic_fire/comic_fire-v1.ddsx",
+      "size": 14808,
+      "sha256": "8ee88f75f923a4361f381e86218e3cade82bf74302a5c872ac0ce1c0f9945dbe",
+      "thumb": "scenes/comic_fire/comic_fire-v1-thumb.webp?h=58bba2f79d33",
+      "preview": "scenes/comic_fire/comic_fire-v1-preview.webp?h=2431170032fa",
+      "added": "2026-12-19T20:48:03Z",
+      "updated": "2026-12-19"
     }
   ]
 }
