@@ -183,6 +183,7 @@ async ([src, images, cfg]) => {
   }
   const ss = cfg.slideshow; gl.uniform4f(U('iSlideshow'), ss[0], ss[1], ss[2], ss[3]);
   const ac = cfg.accent; gl.uniform3f(U('iAccent'), ac[0], ac[1], ac[2]);
+  const th = cfg.theme; gl.uniform3f(U('iThemeColor'), th[0], th[1], th[2]);
 
   // ---- synthetic music: 120 bpm, kick on every beat, snare on 2 and 4, hats on eighths
   function rnd(i) { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
@@ -333,7 +334,7 @@ def render(src, size, frames, cfg):
     from playwright.sync_api import sync_playwright
     hold, fall = peak_settings(src)
     conf = {"w": size[0], "h": size[1], "frames": frames, "fps": cfg.get("fps", 15),
-            "start": cfg.get("start", 2.0), "accent": cfg.get("accent", [0.85, 0.10, 0.12]),
+            "start": cfg.get("start", 2.0), "accent": cfg.get("accent", [0.85, 0.10, 0.12]), "theme": cfg.get("theme", [0.91, 0.12, 0.45]),
             "slideshow": cfg.get("slideshow", [0, 0, 0, 0]), "peakHold": hold, "peakFall": fall,
             "warmup": cfg.get("warmup", 4.0)}
     with sync_playwright() as p:
@@ -463,7 +464,7 @@ def main():
         m = re.search(r"/\*\s*@store\s*(\{.*?\})\s*\*/", src, re.S)
         if m:
             p = json.loads(m.group(1)).get("preview", {})
-            pv.update({k: p[k] for k in ("accent", "start") if k in p})
+            pv.update({k: p[k] for k in ("accent", "theme", "start") if k in p})
         img = render(src, (1024, max(1024, a.icon_height)), 1, pv)[0]
         img.crop((0, 0, 1024, 1024)).convert("RGBA").save(a.icon[1], "PNG")
         print(f"{a.icon[1]}: 1024x1024")
