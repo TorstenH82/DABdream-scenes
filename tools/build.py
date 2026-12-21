@@ -98,13 +98,27 @@ async ([src, images, cfg]) => {
     else if (k === 'scale' && f >= 0.25 && f <= 1) FB.scale = f;
     else if (k === 'scroll' && f >= 0 && f <= 10) FB.scroll = f;
   }
-  // remove the embedded blocks like CommonScene does (images, @peak, @feedback); other comments stay
-  let code = src.replace(/\/\*\s*@(iChannel\d|peak|store|product|feedback)\b[\s\S]*?\*\//g, '');
+  // "@dots" block like CommonScene (musicviz/DOTS_PLAN.md): the scene is drawn at dot resolution
+  // into a buffer (grid from texel 0,0, one transparent column / row more), then the dot pass
+  const dtm = src.match(/\/\*\s*@dots(?=\s|\*)([^*]*)\*\//);
+  const DOTS = dtm ? {count: 160, min: 3, fill: 0.8, gap: 0.45, round: 0} : null;
+  if (DOTS) for (const tok of dtm[1].trim().split(/\s+/)) {
+    if (!tok) continue;
+    const [k, v] = tok.toLowerCase().includes('=') ? tok.toLowerCase().split('=') : ['', tok];
+    const f = parseFloat(v);
+    if (k === '' && f >= 60 && f <= 600) DOTS.count = Math.round(f);
+    else if (k === 'min' && f >= 1 && f <= 16) DOTS.min = Math.round(f);
+    else if (k === 'fill' && f >= 0.3 && f <= 1) DOTS.fill = f;
+    else if (k === 'gap' && f >= 0 && f <= 1) DOTS.gap = f;
+    else if (k === 'round' && f >= 0 && f <= 0.5) DOTS.round = f;
+  }
+  // remove the embedded blocks like CommonScene does (images, @peak, @feedback, @dots); other comments stay
+  let code = src.replace(/\/\*\s*@(iChannel\d|peak|store|product|feedback|dots)\b[\s\S]*?\*\//g, '');
   const vs = gl.createShader(gl.VERTEX_SHADER);
   gl.shaderSource(vs, FB
-    ? 'attribute vec2 a; uniform highp vec2 iFbShift;' +
+    ? 'attribute vec2 a; uniform highp vec2 iFbShift; uniform highp vec2 iFbScale;' +
       ' varying mediump vec2 fragCoord; varying highp vec2 fbCoord;' +
-      ' void main(){ fragCoord = a*0.5+0.5; fbCoord = fragCoord + iFbShift; gl_Position = vec4(a,0.,1.); }'
+      ' void main(){ fragCoord = a*0.5+0.5; fbCoord = fragCoord * iFbScale + iFbShift; gl_Position = vec4(a,0.,1.); }'
     : 'attribute vec2 a; varying mediump vec2 fragCoord; void main(){ fragCoord = a*0.5+0.5; gl_Position = vec4(a,0.,1.); }');
   gl.compileShader(vs);
   const fs = gl.createShader(gl.FRAGMENT_SHADER);
@@ -150,15 +164,22 @@ async ([src, images, cfg]) => {
   gl.uniform3fv(U('iChannelResolution'), chRes);
   gl.uniform3f(U('iResolution'), W, H, 1);
 
-  // Feedback buffers (two RGBA textures + framebuffers, used in turn) and the copy to the canvas
+  // Feedback buffers (two RGBA textures + framebuffers, used in turn) and the copy to the canvas;
+  // with @dots the dot buffer(s): surface-sized at one texel per dot plus a transparent border
   let fbT = null, fbF = null, fbW = W, fbH = H, fbCur = 0, scrollAcc = 0, copyPr = null, fbUnit = 0;
-  if (FB) {
-    fbW = Math.max(1, Math.round(W * FB.scale)); fbH = Math.max(1, Math.round(H * FB.scale));
+  let dotPx = 0, cols = 0, rows = 0, dotPr = null, maskTex = null;
+  if (DOTS) {
+    dotPx = Math.max(DOTS.min, Math.floor(Math.min(W, H) / DOTS.count));
+    cols = Math.max(1, Math.floor(W / dotPx)); rows = Math.max(1, Math.floor(H / dotPx));
+  }
+  if (FB || DOTS) {
+    if (DOTS) { fbW = Math.ceil(W / dotPx) + 1; fbH = Math.ceil(H / dotPx) + 1; }
+    else { fbW = Math.max(1, Math.round(W * FB.scale)); fbH = Math.max(1, Math.round(H * FB.scale)); }
     fbUnit = Math.max(2, ...images.map(im => im.channel + 1));     // first unit after the iChannels
     fbT = []; fbF = [];
-    for (let i = 0; i < 2; i++) {
+    for (let i = 0; i < (FB ? 2 : 1); i++) {
       const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE0 + fbUnit); gl.bindTexture(gl.TEXTURE_2D, t);
-      const flt = FB.nearest ? gl.NEAREST : gl.LINEAR;
+      const flt = DOTS || FB.nearest ? gl.NEAREST : gl.LINEAR;
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, flt);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, flt);
       gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE);
@@ -170,8 +191,10 @@ async ([src, images, cfg]) => {
       fbT.push(t); fbF.push(f);
     }
     gl.bindFramebuffer(gl.FRAMEBUFFER, null);
-    gl.uniform3f(U('iResolution'), fbW, fbH, 1);
+    gl.uniform3f(U('iResolution'), DOTS ? cols : fbW, DOTS ? rows : fbH, 1);
     gl.uniform1i(U('iFeedback'), fbUnit);
+    gl.uniform1f(U('iDotSize'), dotPx);
+    gl.uniform2f(U('iFbScale'), DOTS ? cols / fbW : 1, DOTS ? rows / fbH : 1);
     const cv = gl.createShader(gl.VERTEX_SHADER);
     gl.shaderSource(cv, 'attribute vec2 a; varying highp vec2 uv; void main(){ uv = a*0.5+0.5; gl_Position = vec4(a,0.,1.); }');
     gl.compileShader(cv);
@@ -180,6 +203,52 @@ async ([src, images, cfg]) => {
     gl.compileShader(cf);
     copyPr = gl.createProgram(); gl.attachShader(copyPr, cv); gl.attachShader(copyPr, cf);
     gl.bindAttribLocation(copyPr, loc, 'a'); gl.linkProgram(copyPr);
+  }
+  if (DOTS) {
+    // Dot pass as in render/DotPass.java: lookups computed per vertex, mask repeated per dot
+    const dv = gl.createShader(gl.VERTEX_SHADER);
+    gl.shaderSource(dv, 'attribute vec2 a; uniform highp vec2 uView, uOrigin, uBuf; uniform highp float uDot;' +
+      ' varying highp vec2 vPic, vCell;' +
+      ' void main(){ vec2 tc = a*0.5+0.5; vCell = (tc*uView - uOrigin)/uDot; vPic = vCell/uBuf;' +
+      ' gl_Position = vec4(a,0.,1.); }');
+    gl.compileShader(dv);
+    const df = gl.createShader(gl.FRAGMENT_SHADER);
+    gl.shaderSource(df, 'precision mediump float; varying vec2 vPic, vCell; uniform sampler2D uPic, uMask;' +
+      ' void main(){ vec4 c = texture2D(uPic, vPic); float m = texture2D(uMask, vCell).r;' +
+      ' gl_FragColor = vec4(c.rgb * m, c.a) * step(0.0, vCell.x); }');
+    gl.compileShader(df);
+    dotPr = gl.createProgram(); gl.attachShader(dotPr, dv); gl.attachShader(dotPr, df);
+    gl.bindAttribLocation(dotPr, loc, 'a'); gl.linkProgram(dotPr);
+    if (!gl.getProgramParameter(dotPr, gl.LINK_STATUS)) throw new Error('dot pass: ' + gl.getProgramInfoLog(dotPr));
+    // mask: power of two >= px, each texel = the screen pixel it falls into, judged at its centre
+    let ms = 16; while (ms < dotPx && ms < 256) ms *= 2;
+    const g = (1 - DOTS.fill) * 0.5, r = DOTS.round * (1 - 2 * g);
+    const centre = tt => (Math.floor((tt + 0.5) / ms * dotPx) + 0.5) / dotPx;
+    const mask = new Uint8Array(ms * ms);
+    for (let ty = 0; ty < ms; ty++) for (let tx = 0; tx < ms; tx++) {
+      const u = centre(tx), v = centre(ty);
+      let inside = u >= g && u <= 1 - g && v >= g && v <= 1 - g;
+      if (inside && r > 0) {
+        const cx = Math.min(Math.max(u, g + r), 1 - g - r), cy = Math.min(Math.max(v, g + r), 1 - g - r);
+        inside = (u - cx) * (u - cx) + (v - cy) * (v - cy) <= r * r;
+      }
+      mask[ty * ms + tx] = inside ? 255 : Math.round(DOTS.gap * 255);
+    }
+    maskTex = gl.createTexture(); gl.activeTexture(gl.TEXTURE0 + fbUnit + 1); gl.bindTexture(gl.TEXTURE_2D, maskTex);
+    gl.pixelStorei(gl.UNPACK_ALIGNMENT, 1);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.LUMINANCE, ms, ms, 0, gl.LUMINANCE, gl.UNSIGNED_BYTE, mask);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.NEAREST);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT);
+    gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.REPEAT);
+    gl.useProgram(dotPr);
+    gl.uniform2f(gl.getUniformLocation(dotPr, 'uView'), W, H);
+    gl.uniform2f(gl.getUniformLocation(dotPr, 'uOrigin'), Math.floor((W - cols * dotPx) / 2), 0);
+    gl.uniform1f(gl.getUniformLocation(dotPr, 'uDot'), dotPx);
+    gl.uniform2f(gl.getUniformLocation(dotPr, 'uBuf'), fbW, fbH);
+    gl.uniform1i(gl.getUniformLocation(dotPr, 'uPic'), fbUnit);
+    gl.uniform1i(gl.getUniformLocation(dotPr, 'uMask'), fbUnit + 1);
+    gl.useProgram(pr);
   }
   const ss = cfg.slideshow; gl.uniform4f(U('iSlideshow'), ss[0], ss[1], ss[2], ss[3]);
   const ac = cfg.accent; gl.uniform3f(U('iAccent'), ac[0], ac[1], ac[2]);
@@ -258,7 +327,23 @@ async ([src, images, cfg]) => {
     gl.uniform4fv(U('iBands'), bands); gl.uniform4fv(U('iBandsPeak'), bandsPeak);
     gl.uniform4fv(U('iLevels'), lv);
     gl.uniform1f(U('iTime'), t); gl.uniform1i(U('iFrame'), frame);
-    if (FB) {
+    if (DOTS) {
+      let px = 0;
+      if (FB && FB.scroll > 0) { scrollAcc += FB.scroll * cols * dt; px = Math.floor(scrollAcc); scrollAcc -= px; }
+      gl.uniform1f(U('iScroll'), px); gl.uniform2f(U('iFbShift'), px / fbW, 0);
+      if (FB) { gl.activeTexture(gl.TEXTURE0 + fbUnit); gl.bindTexture(gl.TEXTURE_2D, fbT[1 - fbCur]); }
+      const cur = FB ? fbCur : 0;
+      gl.bindFramebuffer(gl.FRAMEBUFFER, fbF[cur]);
+      gl.viewport(0, 0, cols, rows);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      gl.bindFramebuffer(gl.FRAMEBUFFER, null);
+      if (FB) fbCur = 1 - fbCur;
+      if (!grab) return null;
+      gl.useProgram(dotPr);
+      gl.activeTexture(gl.TEXTURE0 + fbUnit); gl.bindTexture(gl.TEXTURE_2D, fbT[cur]);
+      gl.viewport(0, 0, W, H); gl.clearColor(0, 0, 0, 0); gl.clear(gl.COLOR_BUFFER_BIT);
+      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+    } else if (FB) {
       let px = 0;
       if (FB.scroll > 0) { scrollAcc += FB.scroll * fbW * dt; px = Math.floor(scrollAcc); scrollAcc -= px; }
       gl.uniform1f(U('iScroll'), px); gl.uniform2f(U('iFbShift'), px / fbW, 0);
