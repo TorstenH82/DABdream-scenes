@@ -236,17 +236,20 @@ async ([src, images, cfg]) => {
     dotPr = gl.createProgram(); gl.attachShader(dotPr, dv); gl.attachShader(dotPr, df);
     gl.bindAttribLocation(dotPr, loc, 'a'); gl.linkProgram(dotPr);
     if (!gl.getProgramParameter(dotPr, gl.LINK_STATUS)) throw new Error('dot pass: ' + gl.getProgramInfoLog(dotPr));
-    // mask (@dots only): power of two >= px, each texel = the screen pixel it falls into, judged at its centre
+    // mask (@dots only), as DotPass.buildMask: power of two >= px, each texel = the screen pixel it
+    // falls into; the gap is round((1 - fill) * px) whole pixels, an odd one at the left / bottom
     if (DOTS) {
     let ms = 16; while (ms < dotPx && ms < 256) ms *= 2;
-    const g = (1 - DOTS.fill) * 0.5, r = DOTS.round * (1 - 2 * g);
-    const centre = tt => (Math.floor((tt + 0.5) / ms * dotPx) + 0.5) / dotPx;
+    const n = Math.round((1 - DOTS.fill) * dotPx), lo = (n + 1) >> 1, hi = n >> 1;
+    const a = lo / dotPx, b = (dotPx - hi) / dotPx, r = DOTS.round * (b - a);
+    const pix = tt => Math.floor((tt + 0.5) / ms * dotPx);
     const mask = new Uint8Array(ms * ms);
     for (let ty = 0; ty < ms; ty++) for (let tx = 0; tx < ms; tx++) {
-      const u = centre(tx), v = centre(ty);
-      let inside = u >= g && u <= 1 - g && v >= g && v <= 1 - g;
+      const kx = pix(tx), ky = pix(ty);
+      let inside = kx >= lo && kx < dotPx - hi && ky >= lo && ky < dotPx - hi;
       if (inside && r > 0) {
-        const cx = Math.min(Math.max(u, g + r), 1 - g - r), cy = Math.min(Math.max(v, g + r), 1 - g - r);
+        const u = (kx + 0.5) / dotPx, v = (ky + 0.5) / dotPx;
+        const cx = Math.min(Math.max(u, a + r), b - r), cy = Math.min(Math.max(v, a + r), b - r);
         inside = (u - cx) * (u - cx) + (v - cy) * (v - cy) <= r * r;
       }
       mask[ty * ms + tx] = inside ? 255 : Math.round(DOTS.gap * 255);
