@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-22",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -721,6 +721,36 @@
       "preview": "scenes/comic_fire/comic_fire-v1-preview.webp?h=2431170032fa",
       "added": "2026-12-19T20:48:03Z",
       "updated": "2026-12-19"
+    },
+    {
+      "id": "desert_drive",
+      "product": "scene_desert_drive",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Desert Drive",
+        "de": "Desert Drive",
+        "cs": "Desert Drive",
+        "fr": "Desert Drive",
+        "it": "Desert Drive",
+        "no": "Desert Drive"
+      },
+      "description": {
+        "en": "A retro desert race on a dot-matrix screen. The sports car wears the accent colour from the settings, bounces with the bass and lights up its tail lights on the beat, while lightning flashes over the mountains.",
+        "de": "Ein Retro-Wüstenrennen auf einem Punktmatrix-Display. Der Sportwagen trägt die Akzentfarbe aus den Einstellungen, federt mit dem Bass und lässt die Rücklichter im Beat aufleuchten, während Blitze über den Bergen zucken.",
+        "cs": "Retro závod pouští na bodovém displeji. Sportovní vůz má barvu zvýraznění z nastavení, pohupuje se s basy a v rytmu rozsvěcuje zadní světla, zatímco nad horami šlehají blesky.",
+        "fr": "Une course rétro dans le désert sur un écran à matrice de points. La voiture de sport prend la couleur d'accent des réglages, rebondit avec les basses et allume ses feux arrière en rythme, tandis que des éclairs zèbrent le ciel des montagnes.",
+        "it": "Una corsa rétro nel deserto su uno schermo a matrice di punti. L'auto sportiva ha il colore d'accento delle impostazioni, sobbalza con i bassi e accende i fanali posteriori a ritmo, mentre i lampi illuminano le montagne.",
+        "no": "Et retro ørkenløp på en punktmatriseskjerm. Sportsbilen har aksentfargen fra innstillingene, gynger med bassen og tenner baklysene i takt, mens lynene blinker over fjellene."
+      },
+      "minAppVersion": 261224,
+      "file": "scenes/desert_drive/desert_drive-v1.ddsx",
+      "size": 31680,
+      "sha256": "7bd83a4f99bd9aa4cedbd94650d9cb4c0bde1b13b02fe1b5b2bf4d043397c57e",
+      "thumb": "scenes/desert_drive/desert_drive-v1-thumb.webp?h=c9a43e24a827",
+      "preview": "scenes/desert_drive/desert_drive-v1-preview.webp?h=1f908b3a0dcc",
+      "added": "2026-12-22T14:56:38Z",
+      "updated": "2026-12-22"
     }
   ]
 }
