@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -751,6 +751,36 @@
       "preview": "scenes/desert_drive/desert_drive-v1-preview.webp?h=1f908b3a0dcc",
       "added": "2026-12-22T14:56:38Z",
       "updated": "2026-12-22"
+    },
+    {
+      "id": "dolphin_sunset",
+      "product": "scene_dolphin_sunset",
+      "free": false,
+      "version": 1,
+      "name": {
+        "en": "Dolphin Sunset",
+        "de": "Dolphin Sunset",
+        "cs": "Dolphin Sunset",
+        "fr": "Dolphin Sunset",
+        "it": "Dolphin Sunset",
+        "no": "Dolphin Sunset"
+      },
+      "description": {
+        "en": "Dolphins leap out of a pixel-art sea in front of a retro sunset on a dot-matrix screen. The waves move with the spectrum, the sun glows with the bass and the stars twinkle with the treble.",
+        "de": "Delfine springen vor einem Retro-Sonnenuntergang aus einem Pixel-Art-Meer auf einem Punktmatrix-Display. Die Wellen bewegen sich mit dem Spektrum, die Sonne glüht mit dem Bass und die Sterne funkeln mit den Höhen.",
+        "cs": "Delfíni vyskakují z pixelartového moře před retro západem slunce na bodovém displeji. Vlny se pohybují se spektrem, slunce září s basy a hvězdy se třpytí s výškami.",
+        "fr": "Des dauphins bondissent hors d'une mer en pixel art devant un coucher de soleil rétro, sur un écran à matrice de points. Les vagues suivent le spectre, le soleil rougeoie avec les basses et les étoiles scintillent avec les aigus.",
+        "it": "Delfini che saltano da un mare in pixel art davanti a un tramonto rétro, su uno schermo a matrice di punti. Le onde si muovono con lo spettro, il sole brilla con i bassi e le stelle scintillano con gli acuti.",
+        "no": "Delfiner hopper opp av et pikselkunsthav foran en retro solnedgang på en punktmatriseskjerm. Bølgene beveger seg med spekteret, solen gløder med bassen og stjernene glitrer med diskanten."
+      },
+      "minAppVersion": 261224,
+      "file": "scenes/dolphin_sunset/dolphin_sunset-v1.ddsx",
+      "size": 23960,
+      "sha256": "a344c81a29968f7d66e128d72ad6e0b1533b56c63c2bf2f9b7b078486604cf63",
+      "thumb": "scenes/dolphin_sunset/dolphin_sunset-v1-thumb.webp?h=237d34b71320",
+      "preview": "scenes/dolphin_sunset/dolphin_sunset-v1-preview.webp?h=c898adf89ec9",
+      "added": "2026-12-23T16:15:08Z",
+      "updated": "2026-12-23"
     }
   ]
 }
