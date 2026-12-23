@@ -36,7 +36,7 @@
       "id": "band_analyzer",
       "product": "scene_band_analyzer",
       "free": false,
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "Band Analyzer",
         "de": "Band-Analyzer",
@@ -46,21 +46,21 @@
         "no": "Båndanalysator"
       },
       "description": {
-        "en": "A 20-band LED spectrum analyzer from 50 Hz to 20 kHz with floating peak caps, frequency labels and left/right level meters. The colours run from pink through violet and blue to mint.",
-        "de": "Ein 20-Band-LED-Spektrumanalysator von 50 Hz bis 20 kHz mit schwebenden Peak-Kappen, Frequenzbeschriftung und Pegelanzeigen für links und rechts. Die Farben laufen von Pink über Violett und Blau bis Mint.",
-        "cs": "Dvacetipásmový LED analyzátor spektra od 50 Hz do 20 kHz s plovoucími špičkami, popisky frekvencí a ukazateli úrovně vlevo/vpravo. Barvy přecházejí od růžové přes fialovou a modrou až k mátové.",
-        "fr": "Un analyseur de spectre LED à 20 bandes de 50 Hz à 20 kHz, avec crêtes flottantes, fréquences affichées et vumètres gauche/droite. Les couleurs vont du rose au menthe en passant par le violet et le bleu.",
-        "it": "Un analizzatore di spettro LED a 20 bande da 50 Hz a 20 kHz con picchi fluttuanti, etichette delle frequenze e indicatori di livello sinistro/destro. I colori vanno dal rosa al menta passando per viola e blu.",
-        "no": "En 20-bånds LED-spektrumanalysator fra 50 Hz til 20 kHz med svevende topper, frekvensetiketter og nivåmålere for venstre og høyre. Fargene går fra rosa via fiolett og blått til mint."
+        "en": "A 20-band LED spectrum analyzer from 90 Hz to 14 kHz with floating peak caps, frequency labels and left/right level meters. The colours run from pink through violet and blue to mint.",
+        "de": "Ein 20-Band-LED-Spektrumanalysator von 90 Hz bis 14 kHz mit schwebenden Peak-Kappen, Frequenzbeschriftung und Pegelanzeigen für links und rechts. Die Farben laufen von Pink über Violett und Blau bis Mint.",
+        "cs": "Dvacetipásmový LED analyzátor spektra od 90 Hz do 14 kHz s plovoucími špičkami, popisky frekvencí a ukazateli úrovně vlevo/vpravo. Barvy přecházejí od růžové přes fialovou a modrou až k mátové.",
+        "fr": "Un analyseur de spectre LED à 20 bandes de 90 Hz à 14 kHz, avec crêtes flottantes, fréquences affichées et vumètres gauche/droite. Les couleurs vont du rose au menthe en passant par le violet et le bleu.",
+        "it": "Un analizzatore di spettro LED a 20 bande da 90 Hz a 14 kHz con picchi fluttuanti, etichette delle frequenze e indicatori di livello sinistro/destro. I colori vanno dal rosa al menta passando per viola e blu.",
+        "no": "En 20-bånds LED-spektrumanalysator fra 90 Hz til 14 kHz med svevende topper, frekvensetiketter og nivåmålere for venstre og høyre. Fargene går fra rosa via fiolett og blått til mint."
       },
       "minAppVersion": 261209,
-      "file": "scenes/band_analyzer/band_analyzer-v4.ddsx",
-      "size": 38720,
-      "sha256": "3f8d517fb57a7f4df279d4e98cbbb25e072b6a27e8505968862a16991be323d0",
-      "thumb": "scenes/band_analyzer/band_analyzer-v4-thumb.webp?h=ce4e5106968b",
-      "preview": "scenes/band_analyzer/band_analyzer-v4-preview.webp?h=a8c301f73099",
+      "file": "scenes/band_analyzer/band_analyzer-v5.ddsx",
+      "size": 41068,
+      "sha256": "963205092dd2cb687e812d54af5224947cb61ab2a6daa2e2ff5098f0d1abca4d",
+      "thumb": "scenes/band_analyzer/band_analyzer-v5-thumb.webp?h=504a1847a5d7",
+      "preview": "scenes/band_analyzer/band_analyzer-v5-preview.webp?h=8642e2b44f82",
       "added": "2026-12-08T15:05:51Z",
-      "updated": "2026-12-13"
+      "updated": "2026-12-23"
     },
     {
       "id": "accent_beats",
