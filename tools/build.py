@@ -274,6 +274,7 @@ async ([src, images, cfg]) => {
   const ss = cfg.slideshow; gl.uniform4f(U('iSlideshow'), ss[0], ss[1], ss[2], ss[3]);
   const ac = cfg.accent; gl.uniform3f(U('iAccent'), ac[0], ac[1], ac[2]);
   const th = cfg.theme; gl.uniform3f(U('iThemeColor'), th[0], th[1], th[2]);
+  gl.uniform1f(U('iDarkTheme'), 1);            // the previews have the dark player background (BG)
 
   // ---- synthetic music: 120 bpm, kick on every beat, snare on 2 and 4, hats on eighths
   function rnd(i) { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); }
