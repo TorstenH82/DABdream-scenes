@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -756,7 +756,7 @@
       "id": "dolphin_sunset",
       "product": "scene_dolphin_sunset",
       "free": false,
-      "version": 1,
+      "version": 2,
       "name": {
         "en": "Dolphin Sunset",
         "de": "Dolphin Sunset",
@@ -774,13 +774,13 @@
         "no": "Delfiner hopper opp av et pikselkunsthav foran en retro solnedgang på en punktmatriseskjerm. Bølgene beveger seg med spekteret, solen gløder med bassen og stjernene glitrer med diskanten."
       },
       "minAppVersion": 261224,
-      "file": "scenes/dolphin_sunset/dolphin_sunset-v1.ddsx",
-      "size": 23960,
-      "sha256": "a344c81a29968f7d66e128d72ad6e0b1533b56c63c2bf2f9b7b078486604cf63",
-      "thumb": "scenes/dolphin_sunset/dolphin_sunset-v1-thumb.webp?h=237d34b71320",
-      "preview": "scenes/dolphin_sunset/dolphin_sunset-v1-preview.webp?h=c898adf89ec9",
+      "file": "scenes/dolphin_sunset/dolphin_sunset-v2.ddsx",
+      "size": 26584,
+      "sha256": "391c194e9c826454e544ea380b524f8f800bd1a3f6dc185c164db3781318d88b",
+      "thumb": "scenes/dolphin_sunset/dolphin_sunset-v2-thumb.webp?h=b9fca62c44ef",
+      "preview": "scenes/dolphin_sunset/dolphin_sunset-v2-preview.webp?h=29e3eda7e099",
       "added": "2026-12-23T16:15:08Z",
-      "updated": "2026-12-23"
+      "updated": "2026-12-30"
     }
   ]
 }
