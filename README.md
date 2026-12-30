@@ -6,6 +6,8 @@ Served with GitHub Pages: `https://torstenh82.github.io/DABdream-scenes/catalog.
 The scenes are encrypted with their own store key and run only in DABdream+ versions with the scene catalog. Paid scenes are bought in the app through
 Google Play. All rights reserved, see [LICENSE](LICENSE).
 
+**Write your own scene:** see the [scene guide](SCENE_GUIDE.md).
+
 ## Layout
 
 ```
