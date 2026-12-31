@@ -726,7 +726,7 @@
       "id": "desert_drive",
       "product": "scene_desert_drive",
       "free": false,
-      "version": 4,
+      "version": 5,
       "name": {
         "en": "Desert Drive",
         "de": "Desert Drive",
@@ -736,19 +736,19 @@
         "no": "Desert Drive"
       },
       "description": {
-        "en": "A retro desert race on a dot-matrix screen. The sports car wears the theme colour from the settings, bounces with the bass and lights up its tail lights on the beat, while lightning flashes over the mountains.",
-        "de": "Ein Retro-Wüstenrennen auf einem Punktmatrix-Display. Der Sportwagen trägt die Themenfarbe aus den Einstellungen, federt mit dem Bass und lässt die Rücklichter im Beat aufleuchten, während Blitze über den Bergen zucken.",
-        "cs": "Retro závod pouští na bodovém displeji. Sportovní vůz má barvu motivu z nastavení, pohupuje se s basy a v rytmu rozsvěcuje zadní světla, zatímco nad horami šlehají blesky.",
-        "fr": "Une course rétro dans le désert sur un écran à matrice de points. La voiture de sport prend la couleur du thème choisie dans les réglages, rebondit avec les basses et allume ses feux arrière en rythme, tandis que des éclairs zèbrent le ciel des montagnes.",
-        "it": "Una corsa rétro nel deserto su uno schermo a matrice di punti. L'auto sportiva ha il colore del tema scelto nelle impostazioni, sobbalza con i bassi e accende i fanali posteriori a ritmo, mentre i lampi illuminano le montagne.",
-        "no": "Et retro ørkenløp på en punktmatriseskjerm. Sportsbilen har temafargen fra innstillingene, gynger med bassen og tenner baklysene i takt, mens lynene blinker over fjellene."
+        "en": "A retro desert race on a dot-matrix screen. The sports car wears the theme colour from the settings, bounces with the bass and lights up its tail lights on the beat, while lightning flashes over the mountains. In the dark theme it drives through the dusk with its headlights on.",
+        "de": "Ein Retro-Wüstenrennen auf einem Punktmatrix-Display. Der Sportwagen trägt die Themenfarbe aus den Einstellungen, federt mit dem Bass und lässt die Rücklichter im Beat aufleuchten, während Blitze über den Bergen zucken. Im dunklen Design fährt er mit eingeschalteten Scheinwerfern durch die Dämmerung.",
+        "cs": "Retro závod pouští na bodovém displeji. Sportovní vůz má barvu motivu z nastavení, pohupuje se s basy a v rytmu rozsvěcuje zadní světla, zatímco nad horami šlehají blesky. V tmavém motivu jede soumrakem s rozsvícenými světlomety.",
+        "fr": "Une course rétro dans le désert sur un écran à matrice de points. La voiture de sport prend la couleur du thème choisie dans les réglages, rebondit avec les basses et allume ses feux arrière en rythme, tandis que des éclairs zèbrent le ciel des montagnes. En thème sombre, elle roule au crépuscule, phares allumés.",
+        "it": "Una corsa rétro nel deserto su uno schermo a matrice di punti. L'auto sportiva ha il colore del tema scelto nelle impostazioni, sobbalza con i bassi e accende i fanali posteriori a ritmo, mentre i lampi illuminano le montagne. Nel tema scuro viaggia al crepuscolo con i fari accesi.",
+        "no": "Et retro ørkenløp på en punktmatriseskjerm. Sportsbilen har temafargen fra innstillingene, gynger med bassen og tenner baklysene i takt, mens lynene blinker over fjellene. I mørkt tema kjører den gjennom skumringen med frontlysene på."
       },
       "minAppVersion": 261224,
-      "file": "scenes/desert_drive/desert_drive-v4.ddsx",
-      "size": 45120,
-      "sha256": "0bdd1e5a3a79c90236d4b55ca897fecf0e5c0be4b8c406231c60016e9db4b403",
-      "thumb": "scenes/desert_drive/desert_drive-v4-thumb.webp?h=09784e4fbd47",
-      "preview": "scenes/desert_drive/desert_drive-v4-preview.webp?h=357f92c3845d",
+      "file": "scenes/desert_drive/desert_drive-v5.ddsx",
+      "size": 45656,
+      "sha256": "fa3ce30a83935a558eaef2e3d04e5216d015edbde31b01d865a9a8a60aab60fc",
+      "thumb": "scenes/desert_drive/desert_drive-v5-thumb.webp?h=09784e4fbd47",
+      "preview": "scenes/desert_drive/desert_drive-v5-preview.webp?h=357f92c3845d",
       "added": "2026-12-22T14:56:38Z",
       "updated": "2026-12-31"
     },
