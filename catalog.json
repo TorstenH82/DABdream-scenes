@@ -726,7 +726,7 @@
       "id": "desert_drive",
       "product": "scene_desert_drive",
       "free": false,
-      "version": 3,
+      "version": 4,
       "name": {
         "en": "Desert Drive",
         "de": "Desert Drive",
@@ -744,11 +744,11 @@
         "no": "Et retro ørkenløp på en punktmatriseskjerm. Sportsbilen har temafargen fra innstillingene, gynger med bassen og tenner baklysene i takt, mens lynene blinker over fjellene."
       },
       "minAppVersion": 261224,
-      "file": "scenes/desert_drive/desert_drive-v3.ddsx",
-      "size": 42840,
-      "sha256": "d44c4edfdd3a00fb475d318dd1e96a756ee2ce6f2340fe5abe5ae2cd917a925a",
-      "thumb": "scenes/desert_drive/desert_drive-v3-thumb.webp?h=6b5df594a21d",
-      "preview": "scenes/desert_drive/desert_drive-v3-preview.webp?h=04ea7ba9b653",
+      "file": "scenes/desert_drive/desert_drive-v4.ddsx",
+      "size": 45120,
+      "sha256": "0bdd1e5a3a79c90236d4b55ca897fecf0e5c0be4b8c406231c60016e9db4b403",
+      "thumb": "scenes/desert_drive/desert_drive-v4-thumb.webp?h=09784e4fbd47",
+      "preview": "scenes/desert_drive/desert_drive-v4-preview.webp?h=357f92c3845d",
       "added": "2026-12-22T14:56:38Z",
       "updated": "2026-12-31"
     },
