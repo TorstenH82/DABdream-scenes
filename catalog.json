@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "scenes": [
     {
       "id": "sexydancer_accent",
@@ -726,7 +726,7 @@
       "id": "desert_drive",
       "product": "scene_desert_drive",
       "free": false,
-      "version": 2,
+      "version": 3,
       "name": {
         "en": "Desert Drive",
         "de": "Desert Drive",
@@ -744,13 +744,13 @@
         "no": "Et retro ørkenløp på en punktmatriseskjerm. Sportsbilen har temafargen fra innstillingene, gynger med bassen og tenner baklysene i takt, mens lynene blinker over fjellene."
       },
       "minAppVersion": 261224,
-      "file": "scenes/desert_drive/desert_drive-v2.ddsx",
-      "size": 31680,
-      "sha256": "ba43e88e3825a702350dece542eca98b404248ba04406fdf82e3a5de2c5ad517",
-      "thumb": "scenes/desert_drive/desert_drive-v2-thumb.webp?h=c9a43e24a827",
-      "preview": "scenes/desert_drive/desert_drive-v2-preview.webp?h=1f908b3a0dcc",
+      "file": "scenes/desert_drive/desert_drive-v3.ddsx",
+      "size": 42840,
+      "sha256": "d44c4edfdd3a00fb475d318dd1e96a756ee2ce6f2340fe5abe5ae2cd917a925a",
+      "thumb": "scenes/desert_drive/desert_drive-v3-thumb.webp?h=6b5df594a21d",
+      "preview": "scenes/desert_drive/desert_drive-v3-preview.webp?h=04ea7ba9b653",
       "added": "2026-12-22T14:56:38Z",
-      "updated": "2026-12-28"
+      "updated": "2026-12-31"
     },
     {
       "id": "dolphin_sunset",
