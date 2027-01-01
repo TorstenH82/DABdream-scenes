@@ -17,6 +17,7 @@ scenes/<id>/<id>-v<version>.ddsx           encrypted scene
 scenes/<id>/<id>-v<version>-thumb.webp     still, 480x270           (generated)
 scenes/<id>/<id>-v<version>-preview.webp   animated loop, 640x360   (generated)
 tools/build.py                             builds everything above from the .ddsx files
+tools/translations.json                    texts in languages added after a scene was published
 ```
 
 Files are never changed in place: a new version of a scene gets new file names, and
@@ -46,6 +47,10 @@ are inside the scene:
    `catalog.json` and commits the result.
 3. A changed scene needs a higher `version=`; the Action refuses a changed file under a
    published version. Re-render a preview: Actions → Build catalog → Run workflow, with the id.
+
+A new language for published scenes needs no new versions: put the texts into
+`tools/translations.json` (`{"<id>": {"description": {"pl": "…"}}}`) and push. Texts inside a
+scene win over this file.
 
 `preview` (all optional): `accent` = station colour for the previews, `start` = scene time of the
 first frame (s), `seconds` = loop length, `fps`, `slideshow` = iSlideshow rectangle (a dark

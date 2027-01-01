@@ -610,6 +610,10 @@ def main():
     # "added": UTC time of the first publication, so the app can list the newest scenes first
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
 
+    # Languages added after a scene was published, without a new scene version
+    with open(os.path.join(ROOT, "tools", "translations.json"), encoding="utf-8") as f:
+        extra = json.load(f)
+
     scenes = []
     for sid in sorted(os.listdir(SCENES)) if os.path.isdir(SCENES) else []:
         vs = versions(sid)
@@ -637,8 +641,9 @@ def main():
             "product": None if free else f"scene_{sid}",
             "free": free,
             "version": ver,
-            "name": store["name"],
-            "description": store["description"],
+            # a scene's own text wins over tools/translations.json
+            "name": {**extra.get(sid, {}).get("name", {}), **store["name"]},
+            "description": {**extra.get(sid, {}).get("description", {}), **store["description"]},
             "minAppVersion": min_app,
             "file": rel["file"],
             "size": len(enc),
