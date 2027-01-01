@@ -13,21 +13,22 @@
         "cs": "Sexy Dancer – barvy stanice",
         "fr": "Sexy Dancer – couleurs de la station",
         "it": "Sexy Dancer – colori della stazione",
-        "no": "Sexy Dancer – stasjonsfarger"
+        "no": "Sexy Dancer – stasjonsfarger",
+        "pl": "Sexy Dancer – Station Colours"
       },
       "description": {
-        "pl": "Tancerka w świetle własnego reflektora. Światło przyjmuje kolor logo stacji lub pokazu slajdów, pulsuje z basem i rozbłyska przy każdym uderzeniu.",
         "en": "A dancer in her own spotlight. The light takes the colour of the station logo or slideshow, pulses with the bass and flares on every beat.",
         "de": "Eine Tänzerin in ihrem eigenen Spotlight. Das Licht übernimmt die Farbe von Senderlogo oder Slideshow, pulsiert mit dem Bass und blitzt bei jedem Beat auf.",
         "cs": "Tanečnice ve vlastním reflektoru. Světlo přebírá barvu loga stanice nebo slideshow, pulzuje s basy a zazáří při každém úderu.",
         "fr": "Une danseuse dans son propre projecteur. La lumière prend la couleur du logo de la station ou du diaporama, pulse avec les basses et s'embrase à chaque temps.",
         "it": "Una ballerina nel suo riflettore. La luce assume il colore del logo della stazione o dello slideshow, pulsa con i bassi e si accende a ogni battito.",
-        "no": "En danser i sitt eget spotlys. Lyset får fargen fra stasjonslogoen eller lysbildene, pulserer med bassen og blusser opp på hvert slag."
+        "no": "En danser i sitt eget spotlys. Lyset får fargen fra stasjonslogoen eller lysbildene, pulserer med bassen og blusser opp på hvert slag.",
+        "pl": "Tancerka w świetle własnego reflektora. Światło przyjmuje kolor logo stacji lub pokazu slajdów, pulsuje z basem i rozbłyska przy każdym uderzeniu."
       },
       "minAppVersion": 261209,
       "file": "scenes/sexydancer_accent/sexydancer_accent-v2.ddsx",
-      "size": 494680,
-      "sha256": "bf67d851ffbcfe2fec21201a6b3340e8b76f1720035128a3115779b5b4cfda40",
+      "size": 494956,
+      "sha256": "b444d9eb65d7a934d4629f0b5bb3eeac2bef768d716af652a8c013eb0935e920",
       "thumb": "scenes/sexydancer_accent/sexydancer_accent-v2-thumb.webp?h=bb24711b0249",
       "preview": "scenes/sexydancer_accent/sexydancer_accent-v2-preview.webp?h=00c10c052941",
       "added": "2026-12-08T14:41:42Z",
@@ -44,21 +45,22 @@
         "cs": "Pásmový analyzátor",
         "fr": "Analyseur de bandes",
         "it": "Analizzatore a bande",
-        "no": "Båndanalysator"
+        "no": "Båndanalysator",
+        "pl": "Band Analyzer"
       },
       "description": {
-        "pl": "20-pasmowy analizator widma LED od 90 Hz do 14 kHz z unoszącymi się znacznikami szczytów, opisami częstotliwości i wskaźnikami poziomu dla lewego i prawego kanału. Kolory przechodzą od różu przez fiolet i błękit do mięty.",
         "en": "A 20-band LED spectrum analyzer from 90 Hz to 14 kHz with floating peak caps, frequency labels and left/right level meters. The colours run from pink through violet and blue to mint.",
         "de": "Ein 20-Band-LED-Spektrumanalysator von 90 Hz bis 14 kHz mit schwebenden Peak-Kappen, Frequenzbeschriftung und Pegelanzeigen für links und rechts. Die Farben laufen von Pink über Violett und Blau bis Mint.",
         "cs": "Dvacetipásmový LED analyzátor spektra od 90 Hz do 14 kHz s plovoucími špičkami, popisky frekvencí a ukazateli úrovně vlevo/vpravo. Barvy přecházejí od růžové přes fialovou a modrou až k mátové.",
         "fr": "Un analyseur de spectre LED à 20 bandes de 90 Hz à 14 kHz, avec crêtes flottantes, fréquences affichées et vumètres gauche/droite. Les couleurs vont du rose au menthe en passant par le violet et le bleu.",
         "it": "Un analizzatore di spettro LED a 20 bande da 90 Hz a 14 kHz con picchi fluttuanti, etichette delle frequenze e indicatori di livello sinistro/destro. I colori vanno dal rosa al menta passando per viola e blu.",
-        "no": "En 20-bånds LED-spektrumanalysator fra 90 Hz til 14 kHz med svevende topper, frekvensetiketter og nivåmålere for venstre og høyre. Fargene går fra rosa via fiolett og blått til mint."
+        "no": "En 20-bånds LED-spektrumanalysator fra 90 Hz til 14 kHz med svevende topper, frekvensetiketter og nivåmålere for venstre og høyre. Fargene går fra rosa via fiolett og blått til mint.",
+        "pl": "20-pasmowy analizator widma LED od 90 Hz do 14 kHz z unoszącymi się znacznikami szczytów, opisami częstotliwości i wskaźnikami poziomu dla lewego i prawego kanału. Kolory przechodzą od różu przez fiolet i błękit do mięty."
       },
       "minAppVersion": 261209,
       "file": "scenes/band_analyzer/band_analyzer-v7.ddsx",
-      "size": 42688,
-      "sha256": "6d9216d1cd53f1282808c20b1746c20fdf7522d4cc33946d499500c23faf53f5",
+      "size": 43052,
+      "sha256": "ad780e8d1bff4a00043bf2c3003edd47971e7628bb990c1c5dbbf8eb4aafc775",
       "thumb": "scenes/band_analyzer/band_analyzer-v7-thumb.webp?h=825e6ca8858a",
       "preview": "scenes/band_analyzer/band_analyzer-v7-preview.webp?h=dfb55fc897b5",
       "added": "2026-12-08T15:05:51Z",
@@ -75,21 +77,22 @@
         "cs": "Accent Beats",
         "fr": "Accent Beats",
         "it": "Accent Beats",
-        "no": "Accent Beats"
+        "no": "Accent Beats",
+        "pl": "Accent Beats"
       },
       "description": {
-        "pl": "Słupki LED i świecąca fala dźwiękowa na tle dryfującej mgławicy, wszystko w kolorze logo stacji lub pokazu slajdów. Stacje bez wyraźnego koloru mają barwę srebrną.",
         "en": "LED bars and a glowing waveform in front of a drifting nebula, all in the colour of the station logo or slideshow. Stations without a clear colour run in silver.",
         "de": "LED-Balken und eine leuchtende Wellenform vor einem treibenden Nebel, alles in der Farbe von Senderlogo oder Slideshow. Sender ohne klare Farbe laufen in Silber.",
         "cs": "LED sloupce a zářící vlna před plující mlhovinou, vše v barvě loga stanice nebo slideshow. Stanice bez výrazné barvy běží ve stříbrné.",
         "fr": "Des barres LED et une forme d'onde lumineuse devant une nébuleuse en mouvement, aux couleurs du logo de la station ou du diaporama. Les stations sans couleur nette s'affichent en argent.",
         "it": "Barre LED e una forma d'onda luminosa davanti a una nebulosa in movimento, tutto nel colore del logo della stazione o dello slideshow. Le stazioni senza un colore definito appaiono in argento.",
-        "no": "LED-søyler og en glødende bølgeform foran en drivende tåke, alt i fargen fra stasjonslogoen eller lysbildene. Stasjoner uten tydelig farge vises i sølv."
+        "no": "LED-søyler og en glødende bølgeform foran en drivende tåke, alt i fargen fra stasjonslogoen eller lysbildene. Stasjoner uten tydelig farge vises i sølv.",
+        "pl": "Słupki LED i świecąca fala dźwiękowa na tle dryfującej mgławicy, wszystko w kolorze logo stacji lub pokazu slajdów. Stacje bez wyraźnego koloru mają barwę srebrną."
       },
       "minAppVersion": 261209,
       "file": "scenes/accent_beats/accent_beats-v1.ddsx",
-      "size": 22552,
-      "sha256": "8f0f7cd03babff7af489b87a42a8c4d51f57a852b96cdbe8b14d1490fe4a4d9f",
+      "size": 22828,
+      "sha256": "7fb4f026464ef2108c78d7ca1c4f574259c49981ced0ab300e277b4063a47828",
       "thumb": "scenes/accent_beats/accent_beats-v1-thumb.webp?h=ca229ed6c48a",
       "preview": "scenes/accent_beats/accent_beats-v1-preview.webp?h=c0293d693fd0",
       "added": "2026-12-08T15:05:52Z",
@@ -106,21 +109,22 @@
         "cs": "Bubble Wave modrá",
         "fr": "Bubble Wave bleu",
         "it": "Bubble Wave blu",
-        "no": "Bubble Wave blå"
+        "no": "Bubble Wave blå",
+        "pl": "Bubble Wave Blue"
       },
       "description": {
-        "pl": "Nakładające się fale w głębokich odcieniach błękitu, które wznoszą się wraz z muzyką, a między nimi unoszą się bąbelki.",
         "en": "Layered waves in deep blues that rise with the music, with bubbles floating up through them.",
         "de": "Geschichtete Wellen in tiefen Blautönen, die mit der Musik steigen, durchzogen von aufsteigenden Blasen.",
         "cs": "Vrstvené vlny v hlubokých modrých odstínech, které stoupají s hudbou, a bubliny, které jimi stoupají vzhůru.",
         "fr": "Des vagues superposées dans des bleus profonds qui montent avec la musique, traversées de bulles.",
         "it": "Onde sovrapposte in blu profondi che salgono con la musica, attraversate da bolle che risalgono.",
-        "no": "Lagdelte bølger i dype blåtoner som stiger med musikken, med bobler som flyter opp gjennom dem."
+        "no": "Lagdelte bølger i dype blåtoner som stiger med musikken, med bobler som flyter opp gjennom dem.",
+        "pl": "Nakładające się fale w głębokich odcieniach błękitu, które wznoszą się wraz z muzyką, a między nimi unoszą się bąbelki."
       },
       "minAppVersion": 261209,
       "file": "scenes/bubble_wave_blue/bubble_wave_blue-v1.ddsx",
-      "size": 10816,
-      "sha256": "1cbe8664987a01ef969782d0ea75cea9c46b9fc0d3dbd61fea845b593c5311cc",
+      "size": 11052,
+      "sha256": "0f7d9f55b844e15533c47418eb360efbcd4fb9040e13734fc55b61d542cdea8a",
       "thumb": "scenes/bubble_wave_blue/bubble_wave_blue-v1-thumb.webp?h=369774d333a1",
       "preview": "scenes/bubble_wave_blue/bubble_wave_blue-v1-preview.webp?h=d4f88d1deea5",
       "added": "2026-12-08T15:05:53Z",
@@ -137,21 +141,22 @@
         "cs": "Bubble Wave růžová",
         "fr": "Bubble Wave rose",
         "it": "Bubble Wave rosa",
-        "no": "Bubble Wave rosa"
+        "no": "Bubble Wave rosa",
+        "pl": "Bubble Wave Pink"
       },
       "description": {
-        "pl": "Nakładające się fale w neonowym różu, które wznoszą się wraz z muzyką, a między nimi unoszą się bąbelki.",
         "en": "Layered waves in neon pink that rise with the music, with bubbles floating up through them.",
         "de": "Geschichtete Wellen in Neonpink, die mit der Musik steigen, durchzogen von aufsteigenden Blasen.",
         "cs": "Vrstvené vlny v neonově růžové, které stoupají s hudbou, a bubliny, které jimi stoupají vzhůru.",
         "fr": "Des vagues superposées rose néon qui montent avec la musique, traversées de bulles.",
         "it": "Onde sovrapposte in rosa neon che salgono con la musica, attraversate da bolle che risalgono.",
-        "no": "Lagdelte bølger i neonrosa som stiger med musikken, med bobler som flyter opp gjennom dem."
+        "no": "Lagdelte bølger i neonrosa som stiger med musikken, med bobler som flyter opp gjennom dem.",
+        "pl": "Nakładające się fale w neonowym różu, które wznoszą się wraz z muzyką, a między nimi unoszą się bąbelki."
       },
       "minAppVersion": 261209,
       "file": "scenes/bubble_wave_pink/bubble_wave_pink-v1.ddsx",
-      "size": 10604,
-      "sha256": "0de961bd4db14d257359217f2916ba1368ea651d5e63b025cf6968565147b3ab",
+      "size": 10816,
+      "sha256": "81dc6e625d8703074d9f33a404f07bf92aeb15b86c0b26d21e1bbe4f6b89953b",
       "thumb": "scenes/bubble_wave_pink/bubble_wave_pink-v1-thumb.webp?h=9585e4c1bf98",
       "preview": "scenes/bubble_wave_pink/bubble_wave_pink-v1-preview.webp?h=322c936d9606",
       "added": "2026-12-08T15:05:54Z",
@@ -168,21 +173,22 @@
         "cs": "Speakaz – barvy stanice",
         "fr": "Speakaz – couleurs de la station",
         "it": "Speakaz – colori della stazione",
-        "no": "Speakaz – stasjonsfarger"
+        "no": "Speakaz – stasjonsfarger",
+        "pl": "Speakaz – Station Colours"
       },
       "description": {
-        "pl": "Pulsujące głośniki z pierścieniem LED, który pokazuje pełne widmo. Pierścień, poświata i membrana przyjmują kolor logo stacji lub pokazu slajdów i rozbłyskują z basem.",
         "en": "Pumping speakers with an LED ring that shows the full spectrum. Ring, glow and cone take the colour of the station logo or slideshow and flare with the bass.",
         "de": "Pumpende Lautsprecher mit einem LED-Ring, der das ganze Spektrum zeigt. Ring, Leuchten und Membran übernehmen die Farbe von Senderlogo oder Slideshow und leuchten mit dem Bass auf.",
         "cs": "Pulzující reproduktory s LED prstencem, který ukazuje celé spektrum. Prstenec, záře i membrána přebírají barvu loga stanice nebo slideshow a rozzáří se s basy.",
         "fr": "Des haut-parleurs qui pompent, avec un anneau de LED qui affiche tout le spectre. L'anneau, le halo et la membrane prennent la couleur du logo de la station ou du diaporama et s'illuminent avec les basses.",
         "it": "Altoparlanti che pompano, con un anello di LED che mostra tutto lo spettro. Anello, alone e membrana assumono il colore del logo della stazione o dello slideshow e si accendono con i bassi.",
-        "no": "Pumpende høyttalere med en LED-ring som viser hele spekteret. Ring, glød og membran får fargen fra stasjonslogoen eller lysbildene og lyser opp med bassen."
+        "no": "Pumpende høyttalere med en LED-ring som viser hele spekteret. Ring, glød og membran får fargen fra stasjonslogoen eller lysbildene og lyser opp med bassen.",
+        "pl": "Pulsujące głośniki z pierścieniem LED, który pokazuje pełne widmo. Pierścień, poświata i membrana przyjmują kolor logo stacji lub pokazu slajdów i rozbłyskują z basem."
       },
       "minAppVersion": 261209,
       "file": "scenes/speakaz_accent/speakaz_accent-v1.ddsx",
-      "size": 20160,
-      "sha256": "8aff666d858896df5b5b4b030489dc7a60539c144241dfa7df2243d3cdffd022",
+      "size": 20480,
+      "sha256": "5ee3af6648683fd435586850d733936154d27bd348ab7ebdfee87d55546b8007",
       "thumb": "scenes/speakaz_accent/speakaz_accent-v1-thumb.webp?h=5389b3b78b34",
       "preview": "scenes/speakaz_accent/speakaz_accent-v1-preview.webp?h=aae4fd2b2d33",
       "added": "2026-12-09T07:43:46Z",
@@ -199,21 +205,22 @@
         "cs": "Lazerizer",
         "fr": "Lazerizer",
         "it": "Lazerizer",
-        "no": "Lazerizer"
+        "no": "Lazerizer",
+        "pl": "Lazerizer"
       },
       "description": {
-        "pl": "Wskaźnik poziomu LED od czerwieni po zieleń nad lustrzaną podłogą. Odbite słupki wysyłają w Twoją stronę promienie światła, tym dłuższe, im głośniejsza jest muzyka.",
         "en": "An LED level meter from red to green above a mirror floor. The mirrored bars send light beams towards you that grow longer the louder the music gets.",
         "de": "Eine LED-Pegelanzeige von Rot bis Grün über einem Spiegelboden. Die gespiegelten Balken werfen Lichtstrahlen auf dich zu, die umso länger werden, je lauter die Musik ist.",
         "cs": "LED ukazatel úrovně od červené po zelenou nad zrcadlovou podlahou. Zrcadlené sloupce vrhají k tobě světelné paprsky, které se s hlasitější hudbou prodlužují.",
         "fr": "Un VU-mètre à LED du rouge au vert au-dessus d'un sol miroir. Les barres reflétées projettent vers toi des faisceaux de lumière qui s'allongent quand la musique monte.",
         "it": "Un indicatore di livello a LED dal rosso al verde sopra un pavimento a specchio. Le barre riflesse proiettano verso di te fasci di luce che si allungano quanto più la musica è forte.",
-        "no": "En LED-nivåmåler fra rødt til grønt over et speilgulv. De speilede søylene sender lysstråler mot deg som blir lengre jo høyere musikken er."
+        "no": "En LED-nivåmåler fra rødt til grønt over et speilgulv. De speilede søylene sender lysstråler mot deg som blir lengre jo høyere musikken er.",
+        "pl": "Wskaźnik poziomu LED od czerwieni po zieleń nad lustrzaną podłogą. Odbite słupki wysyłają w Twoją stronę promienie światła, tym dłuższe, im głośniejsza jest muzyka."
       },
       "minAppVersion": 261209,
       "file": "scenes/lazerizer/lazerizer-v1.ddsx",
-      "size": 14188,
-      "sha256": "3948dfe402e5f46c0a5c303db944040e5cbf0a9bb4938cfc899c116b295dddbc",
+      "size": 14488,
+      "sha256": "5c835b12f9c73ce21effcbf6c822348759308449a6cf623f1f7442b973e12a85",
       "thumb": "scenes/lazerizer/lazerizer-v1-thumb.webp?h=f77b09af8205",
       "preview": "scenes/lazerizer/lazerizer-v1-preview.webp?h=6fad392e1eea",
       "added": "2026-12-09T08:43:00Z",
@@ -230,21 +237,22 @@
         "cs": "Cyber Mountain",
         "fr": "Cyber Mountain",
         "it": "Cyber Mountain",
-        "no": "Cyber Mountain"
+        "no": "Cyber Mountain",
+        "pl": "Cyber Mountain"
       },
       "description": {
-        "pl": "Krajobraz w stylu retro synthwave: pasiaste słońce, neonowe góry i siatka pędząca w Twoją stronę. Góry migoczą w rytm muzyki, a przy mocnych basach uderza piorun.",
         "en": "A retro synthwave landscape: striped sun, neon mountains and a grid racing towards you. The mountains shimmer with the music, and lightning strikes on heavy bass.",
         "de": "Eine Retro-Synthwave-Landschaft: gestreifte Sonne, Neon-Berge und ein Gitter, das auf dich zurast. Die Berge flimmern mit der Musik, bei kräftigem Bass schlagen Blitze ein.",
         "cs": "Retro synthwave krajina: pruhované slunce, neonové hory a mřížka, která se řítí k tobě. Hory se třpytí s hudbou a při silných basech udeří blesk.",
         "fr": "Un paysage synthwave rétro : soleil rayé, montagnes néon et une grille qui fonce vers toi. Les montagnes scintillent avec la musique et la foudre frappe sur les basses puissantes.",
         "it": "Un paesaggio synthwave retrò: sole a strisce, montagne al neon e una griglia che corre verso di te. Le montagne brillano con la musica e i fulmini colpiscono sui bassi potenti.",
-        "no": "Et retro synthwave-landskap: stripete sol, neonfjell og et rutenett som raser mot deg. Fjellene glitrer med musikken, og lynet slår ned ved kraftig bass."
+        "no": "Et retro synthwave-landskap: stripete sol, neonfjell og et rutenett som raser mot deg. Fjellene glitrer med musikken, og lynet slår ned ved kraftig bass.",
+        "pl": "Krajobraz w stylu retro synthwave: pasiaste słońce, neonowe góry i siatka pędząca w Twoją stronę. Góry migoczą w rytm muzyki, a przy mocnych basach uderza piorun."
       },
       "minAppVersion": 261209,
       "file": "scenes/cyber_mountain/cyber_mountain-v3.ddsx",
-      "size": 11712,
-      "sha256": "6b45ceafb43e44e283ea07dfa201c40eb0a583fb9a5faf3a19e00db8a0d512a5",
+      "size": 12012,
+      "sha256": "1e62fbf269753d98c165a7a6d9e6933bdeb9a96b34e793723b7e4be415055c9d",
       "thumb": "scenes/cyber_mountain/cyber_mountain-v3-thumb.webp?h=385fab2dc822",
       "preview": "scenes/cyber_mountain/cyber_mountain-v3-preview.webp?h=eb05c5584efa",
       "added": "2026-12-09T08:58:11Z",
@@ -261,21 +269,22 @@
         "cs": "Concert EQ",
         "fr": "Concert EQ",
         "it": "Concert EQ",
-        "no": "Concert EQ"
+        "no": "Concert EQ",
+        "pl": "Concert EQ"
       },
       "description": {
-        "pl": "Bursztynowy wyświetlacz punktowy jak w korektorze koncertowym: 31 pasm tercjowych z punktami szczytowymi, skalą dB i opisami częstotliwości.",
         "en": "An amber dot-matrix display like a concert equalizer: 31 third-octave bands with peak dots, dB scale and frequency labels.",
         "de": "Eine bernsteinfarbene Punktmatrix-Anzeige wie ein Konzert-Equalizer: 31 Terzbänder mit Spitzenpunkten, dB-Skala und Frequenzbeschriftung.",
         "cs": "Jantarový bodový displej jako koncertní ekvalizér: 31 třetinooktávových pásem se špičkovými body, stupnicí dB a popisky frekvencí.",
         "fr": "Un afficheur à matrice de points ambre comme un égaliseur de concert : 31 bandes de tiers d'octave avec points de crête, échelle dB et fréquences.",
         "it": "Un display a matrice di punti color ambra come un equalizzatore da concerto: 31 bande di terzi d'ottava con punti di picco, scala dB e frequenze.",
-        "no": "Et ravfarget punktmatrisedisplay som en konsertequalizer: 31 tersbånd med topp-punkter, dB-skala og frekvensetiketter."
+        "no": "Et ravfarget punktmatrisedisplay som en konsertequalizer: 31 tersbånd med topp-punkter, dB-skala og frekvensetiketter.",
+        "pl": "Bursztynowy wyświetlacz punktowy jak w korektorze koncertowym: 31 pasm tercjowych z punktami szczytowymi, skalą dB i opisami częstotliwości."
       },
       "minAppVersion": 261209,
       "file": "scenes/concert_eq/concert_eq-v2.ddsx",
-      "size": 18412,
-      "sha256": "b2afdac4e4d6320ff75dc5f108c003b964306ee2147daf89ae22e0f8d9f1c643",
+      "size": 18668,
+      "sha256": "92c01975ffd46fe7a6531b83aebbec360146bde40c1515dad6a622e4cac64220",
       "thumb": "scenes/concert_eq/concert_eq-v2-thumb.webp?h=37254244c2a2",
       "preview": "scenes/concert_eq/concert_eq-v2-preview.webp?h=62b2d2a4eb09",
       "added": "2026-12-09T09:46:39Z",
@@ -292,21 +301,22 @@
         "cs": "Neon City",
         "fr": "Neon City",
         "it": "Neon City",
-        "no": "Neon City"
+        "no": "Neon City",
+        "pl": "Neon City"
       },
       "description": {
-        "pl": "Neonowe miasto nocą przy mokrej drodze. Wieże rosną wraz z muzyką, a ich odbicia podążają za nimi na dole; im głośniej, tym jaśniej świeci neon.",
         "en": "A neon city at night on a wet road. The towers grow with the music and their reflections follow below; the neon glows brighter when it gets louder.",
         "de": "Eine Neon-Stadt bei Nacht an einer nassen Straße. Die Türme wachsen mit der Musik, ihre Spiegelungen folgen darunter; das Neon leuchtet heller, je lauter es wird.",
         "cs": "Neonové město v noci u mokré silnice. Věže rostou s hudbou a jejich odrazy je následují dole; neon září jasněji, čím je hlasitější.",
         "fr": "Une ville néon la nuit au bord d'une route mouillée. Les tours grandissent avec la musique, leurs reflets suivent en dessous ; le néon brille plus fort quand le son monte.",
         "it": "Una città al neon di notte su una strada bagnata. Le torri crescono con la musica e i loro riflessi le seguono sotto; il neon brilla di più quando il volume sale.",
-        "no": "En neonby om natten ved en våt vei. Tårnene vokser med musikken og speilbildene følger under; neonet lyser sterkere jo høyere det blir."
+        "no": "En neonby om natten ved en våt vei. Tårnene vokser med musikken og speilbildene følger under; neonet lyser sterkere jo høyere det blir.",
+        "pl": "Neonowe miasto nocą przy mokrej drodze. Wieże rosną wraz z muzyką, a ich odbicia podążają za nimi na dole; im głośniej, tym jaśniej świeci neon."
       },
       "minAppVersion": 261209,
       "file": "scenes/neon_city/neon_city-v1.ddsx",
-      "size": 254252,
-      "sha256": "eb99962f7121517b309d3610d9bcea2382db5a43109e4fbcb993361831e2cd3e",
+      "size": 254508,
+      "sha256": "2729bce139958c912753e06f251a1f3ff4a330d3ad5a458fb4459507d41119fc",
       "thumb": "scenes/neon_city/neon_city-v1-thumb.webp?h=2f02d3f1be2e",
       "preview": "scenes/neon_city/neon_city-v1-preview.webp?h=ca5f4802fdcc",
       "added": "2026-12-09T11:27:54Z",
@@ -323,21 +333,22 @@
         "cs": "DAB Art",
         "fr": "DAB Art",
         "it": "DAB Art",
-        "no": "DAB Art"
+        "no": "DAB Art",
+        "pl": "DAB Art"
       },
       "description": {
-        "pl": "Płynące neonowe kolory, które wirują i pulsują z basem. Jasne w jasnym motywie, z ciemnymi rdzeniami linii w ciemnym motywie.",
         "en": "Flowing neon colours that swirl and pulse with the bass. Bright in the light theme, with dark line cores in the dark theme.",
         "de": "Fließende Neonfarben, die mit dem Bass wirbeln und pulsieren. Hell im hellen Design, mit dunklen Linienkernen im dunklen Design.",
         "cs": "Plynoucí neonové barvy, které víří a pulzují s basy. Světlé ve světlém motivu, s tmavými jádry linií v tmavém motivu.",
         "fr": "Des couleurs néon fluides qui tourbillonnent et pulsent avec les basses. Claires en thème clair, avec des lignes à cœur sombre en thème sombre.",
         "it": "Colori neon fluidi che vorticano e pulsano con i bassi. Chiari nel tema chiaro, con linee dal cuore scuro nel tema scuro.",
-        "no": "Flytende neonfarger som virvler og pulserer med bassen. Lyse i lyst tema, med mørke linjekjerner i mørkt tema."
+        "no": "Flytende neonfarger som virvler og pulserer med bassen. Lyse i lyst tema, med mørke linjekjerner i mørkt tema.",
+        "pl": "Płynące neonowe kolory, które wirują i pulsują z basem. Jasne w jasnym motywie, z ciemnymi rdzeniami linii w ciemnym motywie."
       },
       "minAppVersion": 261209,
       "file": "scenes/dab_art/dab_art-v2.ddsx",
-      "size": 7232,
-      "sha256": "6bdfc87c3813109beb6825d93c2eb0946fcb811fe6c76080bb6b74bf7d04f23e",
+      "size": 7468,
+      "sha256": "f1a447284d25c508f1dbe50312d6d128d28e50c58a3da3b14b1f5a81eb24c798",
       "thumb": "scenes/dab_art/dab_art-v2-thumb.webp?h=258727cfc5ad",
       "preview": "scenes/dab_art/dab_art-v2-preview.webp?h=709dc5bb53dc",
       "added": "2026-12-09T13:06:51Z",
@@ -354,21 +365,22 @@
         "cs": "Nebula Beats",
         "fr": "Nebula Beats",
         "it": "Nebula Beats",
-        "no": "Nebula Beats"
+        "no": "Nebula Beats",
+        "pl": "Nebula Beats"
       },
       "description": {
-        "pl": "Słupki widma LED z segmentami szczytowymi, odbite w lśniącej podłodze, ze świecącą falą dźwiękową wzdłuż jej linii i dryfującą mgławicą w tle.",
         "en": "LED spectrum bars with peak segments, mirrored on a reflective floor, with a glowing waveform along the floor line and a drifting nebula behind.",
         "de": "LED-Spektrumbalken mit Spitzensegmenten, gespiegelt auf einem glänzenden Boden, mit leuchtender Wellenform an der Bodenlinie und einem treibenden Nebel dahinter.",
         "cs": "LED sloupce spektra se špičkovými segmenty, zrcadlené na lesklé podlaze, se zářící vlnou podél linie podlahy a plujícím mlhovinou v pozadí.",
         "fr": "Des barres de spectre à LED avec segments de crête, reflétées sur un sol brillant, une forme d'onde lumineuse le long du sol et une nébuleuse qui dérive derrière.",
         "it": "Barre di spettro a LED con segmenti di picco, riflesse su un pavimento lucido, con una forma d'onda luminosa lungo il pavimento e una nebulosa che scorre dietro.",
-        "no": "LED-spektrumsøyler med toppsegmenter, speilet i et blankt gulv, med en glødende bølgeform langs gulvlinjen og en drivende tåke bak."
+        "no": "LED-spektrumsøyler med toppsegmenter, speilet i et blankt gulv, med en glødende bølgeform langs gulvlinjen og en drivende tåke bak.",
+        "pl": "Słupki widma LED z segmentami szczytowymi, odbite w lśniącej podłodze, ze świecącą falą dźwiękową wzdłuż jej linii i dryfującą mgławicą w tle."
       },
       "minAppVersion": 261209,
       "file": "scenes/nebula_beats/nebula_beats-v1.ddsx",
-      "size": 20524,
-      "sha256": "19ff34cf138bdc5b5b0e82c3da66b880f24180ddce21ebaa10121b451682c29d",
+      "size": 20780,
+      "sha256": "36e3ebfb759b2c520bf31dedec3fcf7bea23325f432f52fe98e20da13d5c0d32",
       "thumb": "scenes/nebula_beats/nebula_beats-v1-thumb.webp?h=7a417c5bc47b",
       "preview": "scenes/nebula_beats/nebula_beats-v1-preview.webp?h=d14eb5f57e7b",
       "added": "2026-12-09T13:22:48Z",
@@ -385,21 +397,22 @@
         "cs": "THfEqualizer GYR Advanced",
         "fr": "THfEqualizer GYR Advanced",
         "it": "THfEqualizer GYR Advanced",
-        "no": "THfEqualizer GYR Advanced"
+        "no": "THfEqualizer GYR Advanced",
+        "pl": "THfEqualizer GYR Advanced"
       },
       "description": {
-        "pl": "Klasyczny korektor LED na całym ekranie: drobne kolumny LED, które wraz z muzyką zapalają się od zieleni przez żółć po czerwień.",
         "en": "A classic LED equalizer across the whole screen: fine LED columns that light up from green through yellow to red with the music.",
         "de": "Ein klassischer LED-Equalizer über den ganzen Bildschirm: feine LED-Säulen, die mit der Musik von Grün über Gelb bis Rot aufleuchten.",
         "cs": "Klasický LED ekvalizér přes celou obrazovku: jemné LED sloupce, které se s hudbou rozsvěcují od zelené přes žlutou po červenou.",
         "fr": "Un égaliseur à LED classique sur tout l'écran : de fines colonnes de LED qui s'allument du vert au rouge en passant par le jaune avec la musique.",
         "it": "Un classico equalizzatore a LED su tutto lo schermo: sottili colonne di LED che si accendono dal verde al rosso passando per il giallo con la musica.",
-        "no": "En klassisk LED-equalizer over hele skjermen: fine LED-søyler som lyser opp fra grønt via gult til rødt med musikken."
+        "no": "En klassisk LED-equalizer over hele skjermen: fine LED-søyler som lyser opp fra grønt via gult til rødt med musikken.",
+        "pl": "Klasyczny korektor LED na całym ekranie: drobne kolumny LED, które wraz z muzyką zapalają się od zieleni przez żółć po czerwień."
       },
       "minAppVersion": 261209,
       "file": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1.ddsx",
-      "size": 6508,
-      "sha256": "8c5fc1446def8cb396bec0ec1c26b9b06ae3a8c0ea49f1bd88315af92c10dda6",
+      "size": 6764,
+      "sha256": "06b561825998755fd0aeb7508f081e7ad9799e01b1c96919d9e59781b9ca037f",
       "thumb": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1-thumb.webp?h=c818359b78d9",
       "preview": "scenes/thf_eq_gyr_advanced/thf_eq_gyr_advanced-v1-preview.webp?h=22f1ae07bcfe",
       "added": "2026-12-09T13:29:21Z",
@@ -416,21 +429,22 @@
         "cs": "VU metr",
         "fr": "VU-mètre",
         "it": "VU meter",
-        "no": "VU-meter"
+        "no": "VU-meter",
+        "pl": "VU Meter"
       },
       "description": {
-        "pl": "Klasyczny analogowy wskaźnik VU: wskazówka podąża za muzyką z prawdziwą balistyką VU, a czerwona lampka zapala się przy szczytach. Mieści się obok pokazu slajdów.",
         "en": "A classic analogue VU meter: the needle follows the music with real VU ballistics and the red lamp lights on peaks. Sits beside the slideshow.",
         "de": "Ein klassisches analoges VU-Meter: Die Nadel folgt der Musik mit echter VU-Ballistik, die rote Lampe leuchtet bei Spitzen. Steht neben der Slideshow.",
         "cs": "Klasický analogový VU metr: ručka sleduje hudbu se skutečnou balistikou VU a červená kontrolka se rozsvítí při špičkách. Stojí vedle prezentace.",
         "fr": "Un VU-mètre analogique classique : l'aiguille suit la musique avec une vraie balistique VU et le voyant rouge s'allume sur les crêtes. Se place à côté du diaporama.",
         "it": "Un classico VU meter analogico: l'ago segue la musica con una vera balistica VU e la spia rossa si accende sui picchi. Si posiziona accanto allo slideshow.",
-        "no": "En klassisk analog VU-meter: nålen følger musikken med ekte VU-ballistikk, og den røde lampen lyser ved topper. Står ved siden av lysbildefremvisningen."
+        "no": "En klassisk analog VU-meter: nålen følger musikken med ekte VU-ballistikk, og den røde lampen lyser ved topper. Står ved siden av lysbildefremvisningen.",
+        "pl": "Klasyczny analogowy wskaźnik VU: wskazówka podąża za muzyką z prawdziwą balistyką VU, a czerwona lampka zapala się przy szczytach. Mieści się obok pokazu slajdów."
       },
       "minAppVersion": 261210,
       "file": "scenes/vu_meter/vu_meter-v7.ddsx",
-      "size": 96192,
-      "sha256": "462ad774b031f7b903e311ee3990ca78445ff1908cc70e80a08456bf626366af",
+      "size": 96472,
+      "sha256": "b09648f58d4b54b21ec1224fa3c1153a22d73d23c9d016c69461a7d41cbf8bce",
       "thumb": "scenes/vu_meter/vu_meter-v7-thumb.webp?h=0fb0dfcf0ada",
       "preview": "scenes/vu_meter/vu_meter-v7-preview.webp?h=758f4c41f842",
       "added": "2026-12-10T06:29:28Z",
@@ -447,21 +461,22 @@
         "cs": "Cathedral",
         "fr": "Cathedral",
         "it": "Cathedral",
-        "no": "Cathedral"
+        "no": "Cathedral",
+        "pl": "Cathedral"
       },
       "description": {
-        "pl": "Świecące neonowe iglice wznoszą się jak katedra: basy pośrodku, tony wysokie ku krawędziom. Przyjmuje kolor stacji, a gdy go brak – srebrny.",
         "en": "Glowing neon spikes rise like a cathedral: bass in the middle, treble toward the edges. Takes on the station colour, silver without one.",
         "de": "Leuchtende Neon-Spitzen ragen auf wie eine Kathedrale: Bass in der Mitte, Höhen zu den Rändern. Nimmt die Senderfarbe an, ohne eine silbern.",
         "cs": "Zářící neonové hroty se tyčí jako katedrála: basy uprostřed, výšky směrem k okrajům. Přebírá barvu stanice, bez ní stříbrná.",
         "fr": "Des pointes néon lumineuses s'élèvent comme une cathédrale : les basses au centre, les aigus vers les bords. Prend la couleur de la station, argentée sans couleur.",
         "it": "Punte al neon luminose si innalzano come una cattedrale: bassi al centro, acuti verso i bordi. Assume il colore dell'emittente, argento se non ce n'è uno.",
-        "no": "Glødende neonpigger reiser seg som en katedral: bass i midten, diskant mot kantene. Tar stasjonsfargen, sølv uten en."
+        "no": "Glødende neonpigger reiser seg som en katedral: bass i midten, diskant mot kantene. Tar stasjonsfargen, sølv uten en.",
+        "pl": "Świecące neonowe iglice wznoszą się jak katedra: basy pośrodku, tony wysokie ku krawędziom. Przyjmuje kolor stacji, a gdy go brak – srebrny."
       },
       "minAppVersion": 261209,
       "file": "scenes/cathedral/cathedral-v1.ddsx",
-      "size": 11244,
-      "sha256": "8d3c72163023781773399b9c791ebc3ac291ca98b8542f6c37fe49801a90ef49",
+      "size": 11480,
+      "sha256": "8bd63588973c0e325ea99bbdb0de26b848eb175e41622aa9cb7aac6860f69cab",
       "thumb": "scenes/cathedral/cathedral-v1-thumb.webp?h=51b999216c6c",
       "preview": "scenes/cathedral/cathedral-v1-preview.webp?h=c84c24f3e64d",
       "added": "2026-12-10T07:31:21Z",
@@ -478,21 +493,22 @@
         "cs": "Neon Vinyl",
         "fr": "Neon Vinyl",
         "it": "Neon Vinyl",
-        "no": "Neon Vinyl"
+        "no": "Neon Vinyl",
+        "pl": "Neon Vinyl"
       },
       "description": {
-        "pl": "Obracająca się płyta z etykietą w promienie słońca, otoczona świecącym słonecznym pierścieniem ze słupkami widma, z kręgami pulsującymi w rytm basu i neonową siatką podłogi biegnącą w Twoją stronę. Wszystko w kolorze stacji, a gdy go brak – w srebrze. Mieści się obok pokazu slajdów.",
         "en": "A spinning record with a sunburst label inside a glowing sun ring with spectrum bars, pulsing rings on the bass and a neon floor grid running towards you. Everything in the station colour, silver without one. Sits beside the slideshow.",
         "de": "Eine drehende Schallplatte mit Sonnenstrahlen-Label in einem leuchtenden Sonnenring mit Spektrumbalken, pulsierenden Ringen zum Bass und einem Neon-Bodengitter, das auf dich zuläuft. Alles in der Senderfarbe, ohne eine silbern. Steht neben der Slideshow.",
         "cs": "Točící se deska se slunečním štítkem uvnitř zářícího slunečního prstence se sloupci spektra, pulzujícími kruhy do basů a neonovou mřížkou podlahy, která běží k vám. Vše v barvě stanice, bez ní stříbrné. Stojí vedle prezentace.",
         "fr": "Un disque qui tourne, étiquette en rayons de soleil, dans un anneau solaire lumineux avec des barres de spectre, des anneaux qui pulsent sur les basses et une grille néon au sol qui avance vers vous. Tout dans la couleur de la station, argenté sans couleur. Se place à côté du diaporama.",
         "it": "Un disco che gira con etichetta a raggi di sole dentro un anello solare luminoso con barre di spettro, anelli che pulsano sui bassi e una griglia al neon sul pavimento che corre verso di te. Tutto nel colore dell'emittente, argento se non ce n'è uno. Si posiziona accanto allo slideshow.",
-        "no": "En snurrende plate med solstråle-etikett i en glødende solring med spektrumsøyler, ringer som pulserer med bassen og et neongulvrutenett som løper mot deg. Alt i stasjonsfargen, sølv uten en. Står ved siden av lysbildefremvisningen."
+        "no": "En snurrende plate med solstråle-etikett i en glødende solring med spektrumsøyler, ringer som pulserer med bassen og et neongulvrutenett som løper mot deg. Alt i stasjonsfargen, sølv uten en. Står ved siden av lysbildefremvisningen.",
+        "pl": "Obracająca się płyta z etykietą w promienie słońca, otoczona świecącym słonecznym pierścieniem ze słupkami widma, z kręgami pulsującymi w rytm basu i neonową siatką podłogi biegnącą w Twoją stronę. Wszystko w kolorze stacji, a gdy go brak – w srebrze. Mieści się obok pokazu slajdów."
       },
       "minAppVersion": 261209,
       "file": "scenes/neon_vinyl/neon_vinyl-v1.ddsx",
-      "size": 19948,
-      "sha256": "886d2b08d0c1b559b8c2b82d5594fc71713948f373a62f81c3d423b552fb705f",
+      "size": 20416,
+      "sha256": "72e4ae06932710bb2e2fdb8dad0cecbd90584550881e56f59d453ae79efa17fd",
       "thumb": "scenes/neon_vinyl/neon_vinyl-v1-thumb.webp?h=1f91c7312498",
       "preview": "scenes/neon_vinyl/neon_vinyl-v1-preview.webp?h=c3e9d2bcd72b",
       "added": "2026-12-11T09:08:57Z",
@@ -509,21 +525,22 @@
         "cs": "FloorAlizer",
         "fr": "FloorAlizer",
         "it": "FloorAlizer",
-        "no": "FloorAlizer"
+        "no": "FloorAlizer",
+        "pl": "FloorAlizer"
       },
       "description": {
-        "pl": "Neonowe widmo LED od cyjanu przez fiolet po róż, odbite w perspektywie na lśniącej podłodze.",
         "en": "A neon LED spectrum from cyan through purple to pink, mirrored in perspective on a glossy floor.",
         "de": "Ein Neon-LED-Spektrum von Cyan über Lila bis Pink, perspektivisch auf einem glänzenden Boden gespiegelt.",
         "cs": "Neonové LED spektrum od azurové přes fialovou po růžovou, perspektivně zrcadlené na lesklé podlaze.",
         "fr": "Un spectre LED néon du cyan au rose en passant par le violet, reflété en perspective sur un sol brillant.",
         "it": "Uno spettro LED al neon dal ciano al rosa passando per il viola, riflesso in prospettiva su un pavimento lucido.",
-        "no": "Et neon-LED-spektrum fra cyan via lilla til rosa, speilet i perspektiv på et blankt gulv."
+        "no": "Et neon-LED-spektrum fra cyan via lilla til rosa, speilet i perspektiv på et blankt gulv.",
+        "pl": "Neonowe widmo LED od cyjanu przez fiolet po róż, odbite w perspektywie na lśniącej podłodze."
       },
       "minAppVersion": 261209,
       "file": "scenes/flooralizer/flooralizer-v2.ddsx",
-      "size": 6208,
-      "sha256": "7df1a76c5104dceb3a3d78a7e008cdb217cb310acfe58076e8d696b7ca25d9b7",
+      "size": 6400,
+      "sha256": "ab5de030bd527e276bcaa5b0b6b6f67e0b4cc3ba28fc592d55e65acc5ca8e90e",
       "thumb": "scenes/flooralizer/flooralizer-v2-thumb.webp?h=9664c701068a",
       "preview": "scenes/flooralizer/flooralizer-v2-preview.webp?h=a377a3680003",
       "added": "2026-12-12T08:44:14Z",
@@ -540,21 +557,22 @@
         "cs": "Pulse Lattice",
         "fr": "Pulse Lattice",
         "it": "Pulse Lattice",
-        "no": "Pulse Lattice"
+        "no": "Pulse Lattice",
+        "pl": "Pulse Lattice"
       },
       "description": {
-        "pl": "Lot przez nieskończoną siatkę miękkich komórek w kolorze stacji. Basy i głośność sprawiają, że komórki pęcznieją, aż niemal się stykają; każda świeci własną częścią widma.",
         "en": "A flight through an endless lattice of soft cells in the station colour. Bass and loudness make the cells swell until they almost touch; each one glows with its own part of the spectrum.",
         "de": "Ein Flug durch ein endloses Gitter weicher Zellen in der Senderfarbe. Bass und Lautstärke lassen die Zellen anschwellen, bis sie sich fast berühren; jede leuchtet mit ihrem eigenen Teil des Spektrums.",
         "cs": "Let nekonečnou mřížkou měkkých buněk v barvě stanice. Basy a hlasitost nechávají buňky nabobtnat, až se téměř dotknou; každá září vlastní částí spektra.",
         "fr": "Un vol à travers un réseau infini de cellules douces aux couleurs de la station. Les basses et le volume les font gonfler jusqu'à ce qu'elles se touchent presque ; chacune brille avec sa propre partie du spectre.",
         "it": "Un volo attraverso un reticolo infinito di cellule morbide nel colore della stazione. Bassi e volume le fanno gonfiare fino quasi a toccarsi; ognuna si illumina con la propria parte dello spettro.",
-        "no": "En flytur gjennom et endeløst gitter av myke celler i stasjonsfargen. Bass og lydstyrke får cellene til å svulme til de nesten berører hverandre; hver lyser med sin egen del av spekteret."
+        "no": "En flytur gjennom et endeløst gitter av myke celler i stasjonsfargen. Bass og lydstyrke får cellene til å svulme til de nesten berører hverandre; hver lyser med sin egen del av spekteret.",
+        "pl": "Lot przez nieskończoną siatkę miękkich komórek w kolorze stacji. Basy i głośność sprawiają, że komórki pęcznieją, aż niemal się stykają; każda świeci własną częścią widma."
       },
       "minAppVersion": 261209,
       "file": "scenes/pulse_lattice/pulse_lattice-v2.ddsx",
-      "size": 9068,
-      "sha256": "d6bc5978d2a821060402e163be1962f2595bd455713498f2ce58af9c88f146f3",
+      "size": 9388,
+      "sha256": "03b4874fb764d78253518b9eca20c3d32dae75b44c6658188b93437c84c81247",
       "thumb": "scenes/pulse_lattice/pulse_lattice-v2-thumb.webp?h=a5dfa0eebe27",
       "preview": "scenes/pulse_lattice/pulse_lattice-v2-preview.webp?h=6dd3f842db81",
       "added": "2026-12-12T19:44:10Z",
@@ -571,21 +589,22 @@
         "cs": "Akvarel",
         "fr": "Aquarelle",
         "it": "Acquerello",
-        "no": "Akvarell"
+        "no": "Akvarell",
+        "pl": "Watercolor"
       },
       "description": {
-        "pl": "Tęcza akwarelowych pociągnięć pędzla, które rosną w górę i w dół wraz z muzyką, z delikatną barwną mgiełką, zaciekami i rozpryskami farby.",
         "en": "A rainbow of watercolour brush strokes that grow up and down with the music, with a soft colour wash, drips and paint spatter.",
         "de": "Ein Regenbogen aus Aquarell-Pinselstrichen, die mit der Musik nach oben und unten wachsen, mit sanftem Farbschleier, Tropfen und Farbspritzern.",
         "cs": "Duha akvarelových tahů štětcem, které rostou nahoru a dolů s hudbou, s jemným barevným oparem, kapkami a cákanci barvy.",
         "fr": "Un arc-en-ciel de coups de pinceau à l'aquarelle qui s'étirent vers le haut et le bas avec la musique, avec un voile de couleur, des coulures et des éclaboussures.",
         "it": "Un arcobaleno di pennellate ad acquerello che crescono verso l'alto e il basso con la musica, con una velatura di colore, gocce e schizzi.",
-        "no": "En regnbue av akvarellstrøk som vokser opp og ned med musikken, med et mykt fargeslør, drypp og malingsprut."
+        "no": "En regnbue av akvarellstrøk som vokser opp og ned med musikken, med et mykt fargeslør, drypp og malingsprut.",
+        "pl": "Tęcza akwarelowych pociągnięć pędzla, które rosną w górę i w dół wraz z muzyką, z delikatną barwną mgiełką, zaciekami i rozpryskami farby."
       },
       "minAppVersion": 261209,
       "file": "scenes/watercolor/watercolor-v4.ddsx",
-      "size": 331416,
-      "sha256": "7a94517d2b265a3c9be31e571235adf8e7caf31286e154637a49817400ef3220",
+      "size": 331672,
+      "sha256": "6626865e1e4d25cff8e9d61be0c6904628f5904ad5c5d00b739dea2c8b24220e",
       "thumb": "scenes/watercolor/watercolor-v4-thumb.webp?h=162d0cdbbcfd",
       "preview": "scenes/watercolor/watercolor-v4-preview.webp?h=5b89dcab3423",
       "added": "2026-12-15T15:08:15Z",
@@ -602,21 +621,22 @@
         "cs": "Curved Neon",
         "fr": "Curved Neon",
         "it": "Curved Neon",
-        "no": "Curved Neon"
+        "no": "Curved Neon",
+        "pl": "Curved Neon"
       },
       "description": {
-        "pl": "Świecące neonowe rurki od cyjanu po zieleń, odbite w górę i w dół zgodnie z widmem i łagodnie wygięte jak w soczewce.",
         "en": "Glowing neon tubes from cyan to green, mirrored up and down with the spectrum and bent by a soft lens.",
         "de": "Leuchtende Neonröhren von Cyan bis Grün, die sich mit dem Spektrum nach oben und unten spiegeln, sanft gewölbt wie durch eine Linse.",
         "cs": "Zářící neonové trubice od azurové po zelenou, zrcadlené nahoru a dolů podle spektra a jemně zakřivené jako čočkou.",
         "fr": "Des tubes néon lumineux du cyan au vert, en miroir vers le haut et le bas au rythme du spectre, courbés par une lentille douce.",
         "it": "Tubi al neon luminosi dal ciano al verde, specchiati in alto e in basso con lo spettro e curvati da una lente morbida.",
-        "no": "Glødende neonrør fra cyan til grønt, speilet opp og ned med spekteret og bøyd av en myk linse."
+        "no": "Glødende neonrør fra cyan til grønt, speilet opp og ned med spekteret og bøyd av en myk linse.",
+        "pl": "Świecące neonowe rurki od cyjanu po zieleń, odbite w górę i w dół zgodnie z widmem i łagodnie wygięte jak w soczewce."
       },
       "minAppVersion": 261209,
       "file": "scenes/curved_neon/curved_neon-v1.ddsx",
-      "size": 7660,
-      "sha256": "a840fbc64d2b75040bf16543aaa002fff1e3052ad6b06766f99c2d1440ce1e0a",
+      "size": 7872,
+      "sha256": "39891f7c849ffd194694f3d010ca92ccd1a84bfb1c3fc2bfad0c63ad7bba2a3e",
       "thumb": "scenes/curved_neon/curved_neon-v1-thumb.webp?h=663b57bad3eb",
       "preview": "scenes/curved_neon/curved_neon-v1-preview.webp?h=8c9ab63377ae",
       "added": "2026-12-15T15:38:04Z",
@@ -633,21 +653,22 @@
         "cs": "Echo Swirl",
         "fr": "Echo Swirl",
         "it": "Echo Swirl",
-        "no": "Echo Swirl"
+        "no": "Echo Swirl",
+        "pl": "Echo Swirl"
       },
       "description": {
-        "pl": "Fala dźwiękowa muzyki rysowana wciąż od nowa: każde echo obraca się, rośnie i blednie, a dźwięk odpływa wirem w powoli zmieniających się kolorach tęczy.",
         "en": "The waveform of the music, drawn again and again: every echo turns, grows and fades, so the sound swirls away in slowly changing rainbow colours.",
         "de": "Die Wellenform der Musik, immer wieder neu gezeichnet: Jedes Echo dreht sich, wächst und verblasst, so wirbelt der Klang in langsam wechselnden Regenbogenfarben davon.",
         "cs": "Průběh vlny hudby, kreslený stále znovu: každá ozvěna se otáčí, roste a slábne, takže zvuk odvíří v pomalu se měnících barvách duhy.",
         "fr": "La forme d'onde de la musique, redessinée sans cesse : chaque écho tourne, grandit et s'estompe, et le son s'envole en tourbillon dans des couleurs arc-en-ciel changeantes.",
         "it": "La forma d'onda della musica, disegnata ancora e ancora: ogni eco ruota, cresce e svanisce, così il suono si allontana in un vortice di colori arcobaleno che cambiano lentamente.",
-        "no": "Bølgeformen til musikken, tegnet igjen og igjen: hvert ekko roterer, vokser og blekner, så lyden virvler bort i sakte skiftende regnbuefarger."
+        "no": "Bølgeformen til musikken, tegnet igjen og igjen: hvert ekko roterer, vokser og blekner, så lyden virvler bort i sakte skiftende regnbuefarger.",
+        "pl": "Fala dźwiękowa muzyki rysowana wciąż od nowa: każde echo obraca się, rośnie i blednie, a dźwięk odpływa wirem w powoli zmieniających się kolorach tęczy."
       },
       "minAppVersion": 261214,
       "file": "scenes/echo_swirl/echo_swirl-v1.ddsx",
-      "size": 4864,
-      "sha256": "abb0c50bf4658156b77d97e05601e66abc0b79561144d585916cdb895a639df0",
+      "size": 5144,
+      "sha256": "30833c818595c35feb0ed603581f8aa36c2cc2c7f62e57ab5286b1ff6bae202a",
       "thumb": "scenes/echo_swirl/echo_swirl-v1-thumb.webp?h=5baa3dabf1f6",
       "preview": "scenes/echo_swirl/echo_swirl-v1-preview.webp?h=0d67de1ff8af",
       "added": "2026-12-17T07:44:39Z",
@@ -664,21 +685,22 @@
         "cs": "Neon Spikes",
         "fr": "Neon Spikes",
         "it": "Neon Spikes",
-        "no": "Neon Spikes"
+        "no": "Neon Spikes",
+        "pl": "Neon Spikes"
       },
       "description": {
-        "pl": "Świecące neonowe kolce wyrastają z muzyką ze środka w górę i w dół, w kolorach tęczy płynących przez ekran.",
         "en": "Glowing neon spikes grow up and down from the centre with the music, in rainbow colours that flow across the screen.",
         "de": "Leuchtende Neon-Zacken wachsen mit der Musik aus der Mitte nach oben und unten, in Regenbogenfarben, die über den Bildschirm fließen.",
         "cs": "Zářící neonové hroty rostou s hudbou ze středu nahoru i dolů v duhových barvách, které plynou přes obrazovku.",
         "fr": "Des pointes néon lumineuses jaillissent du centre vers le haut et le bas au rythme de la musique, dans des couleurs arc-en-ciel qui défilent sur l'écran.",
         "it": "Punte al neon luminose crescono dal centro verso l'alto e il basso con la musica, in colori arcobaleno che scorrono sullo schermo.",
-        "no": "Glødende neonpigger vokser opp og ned fra midten i takt med musikken, i regnbuefarger som flyter over skjermen."
+        "no": "Glødende neonpigger vokser opp og ned fra midten i takt med musikken, i regnbuefarger som flyter over skjermen.",
+        "pl": "Świecące neonowe kolce wyrastają z muzyką ze środka w górę i w dół, w kolorach tęczy płynących przez ekran."
       },
       "minAppVersion": 261209,
       "file": "scenes/neon_spikes/neon_spikes-v1.ddsx",
-      "size": 7424,
-      "sha256": "76acb6a4baf57fe7aa32d7f864da90e02b86f0c3fc0c143d2b1feef3417dc4c4",
+      "size": 7616,
+      "sha256": "1f1244a2615bb910ec547dad445cbf86932fcc20852355f6fa42a36017811a40",
       "thumb": "scenes/neon_spikes/neon_spikes-v1-thumb.webp?h=10ddb7059e54",
       "preview": "scenes/neon_spikes/neon_spikes-v1-preview.webp?h=865c6f904188",
       "added": "2026-12-18T07:24:04Z",
@@ -695,21 +717,22 @@
         "cs": "LED Wall",
         "fr": "LED Wall",
         "it": "LED Wall",
-        "no": "LED Wall"
+        "no": "LED Wall",
+        "pl": "LED Wall"
       },
       "description": {
-        "pl": "Widmo na ścianie kwadratowych diod LED, jak na wyświetlaczach matrycowych analizatorów hi-fi: słupki rosną od dołu, opadające szczyty wciąż się żarzą, a kolory tęczy wędrują po ścianie.",
         "en": "A spectrum on a wall of square LEDs, like the matrix displays of hi-fi analyzers: bars rise from the bottom, falling peaks glow on, and rainbow colours travel across the wall.",
         "de": "Ein Spektrum auf einer Wand aus quadratischen LEDs, wie die Matrix-Anzeigen von HiFi-Analysatoren: Balken steigen von unten auf, fallende Spitzen glühen nach, und Regenbogenfarben wandern über die Wand.",
         "cs": "Spektrum na stěně čtvercových LED, jako maticové displeje hi-fi analyzátorů: sloupce rostou zdola, padající špičky dosvěcují a duhové barvy putují po stěně.",
         "fr": "Un spectre sur un mur de LED carrées, comme les afficheurs matriciels des analyseurs hi-fi : les barres montent du bas, les crêtes qui retombent restent lumineuses, et les couleurs de l'arc-en-ciel traversent le mur.",
         "it": "Uno spettro su una parete di LED quadrati, come i display a matrice degli analizzatori hi-fi: le barre salgono dal basso, i picchi in discesa restano accesi e i colori dell'arcobaleno attraversano la parete.",
-        "no": "Et spektrum på en vegg av kvadratiske LED-er, som matriseskjermene på hi-fi-analysatorer: søyler stiger nedenfra, fallende topper gløder videre, og regnbuefarger vandrer over veggen."
+        "no": "Et spektrum på en vegg av kvadratiske LED-er, som matriseskjermene på hi-fi-analysatorer: søyler stiger nedenfra, fallende topper gløder videre, og regnbuefarger vandrer over veggen.",
+        "pl": "Widmo na ścianie kwadratowych diod LED, jak na wyświetlaczach matrycowych analizatorów hi-fi: słupki rosną od dołu, opadające szczyty wciąż się żarzą, a kolory tęczy wędrują po ścianie."
       },
       "minAppVersion": 261209,
       "file": "scenes/led_wall/led_wall-v1.ddsx",
-      "size": 13484,
-      "sha256": "5191a024f3453ae163687fcfb2b49814f3fbd6ab0952ca2c877018182822e55f",
+      "size": 13784,
+      "sha256": "3175a838d98b8fb12eb3dfdf7f7a7446fcce1f3b48d9cdbe7a3484017a810fb2",
       "thumb": "scenes/led_wall/led_wall-v1-thumb.webp?h=d54fb7a64dd4",
       "preview": "scenes/led_wall/led_wall-v1-preview.webp?h=4eacc20200f0",
       "added": "2026-12-18T23:02:19Z",
@@ -726,21 +749,22 @@
         "cs": "Comic Fire",
         "fr": "Comic Fire",
         "it": "Comic Fire",
-        "no": "Comic Fire"
+        "no": "Comic Fire",
+        "pl": "Comic Fire"
       },
       "description": {
-        "pl": "Komiksowe płomienie w czterech kolumnach: basy, niższe średnie, wyższe średnie i tony wysokie podsycają każde swój ogień, narysowany płaskimi komiksowymi kolorami od głębokiej czerwieni po jasną żółć.",
         "en": "Cartoon flames in four columns: bass, low mids, high mids and treble each fan their own fire, drawn in flat comic colours from deep red to pale yellow.",
         "de": "Comic-Flammen in vier Säulen: Bass, untere Mitten, obere Mitten und Höhen fachen jeweils ihr eigenes Feuer an, gezeichnet in flächigen Comicfarben von tiefem Rot bis hellem Gelb.",
         "cs": "Komiksové plameny ve čtyřech sloupcích: basy, nižší středy, vyšší středy a výšky rozdmýchávají každé svůj oheň, nakreslený plochými komiksovými barvami od sytě červené po světle žlutou.",
         "fr": "Des flammes de bande dessinée en quatre colonnes : les basses, les bas-médiums, les hauts-médiums et les aigus attisent chacun leur propre feu, dessiné en aplats de couleurs du rouge profond au jaune pâle.",
         "it": "Fiamme da fumetto in quattro colonne: bassi, medio-bassi, medio-alti e acuti alimentano ciascuno il proprio fuoco, disegnato in colori piatti da fumetto dal rosso intenso al giallo chiaro.",
-        "no": "Tegneserieflammer i fire søyler: bass, lave mellomtoner, høye mellomtoner og diskant blåser hver liv i sin egen ild, tegnet i flate tegneseriefarger fra dyp rød til blek gul."
+        "no": "Tegneserieflammer i fire søyler: bass, lave mellomtoner, høye mellomtoner og diskant blåser hver liv i sin egen ild, tegnet i flate tegneseriefarger fra dyp rød til blek gul.",
+        "pl": "Komiksowe płomienie w czterech kolumnach: basy, niższe średnie, wyższe średnie i tony wysokie podsycają każde swój ogień, narysowany płaskimi komiksowymi kolorami od głębokiej czerwieni po jasną żółć."
       },
       "minAppVersion": 261209,
       "file": "scenes/comic_fire/comic_fire-v1.ddsx",
-      "size": 14808,
-      "sha256": "8ee88f75f923a4361f381e86218e3cade82bf74302a5c872ac0ce1c0f9945dbe",
+      "size": 15148,
+      "sha256": "80accebaef20caf5ce1c7a7af9515fa655c17b6893d9f1887a13db4d65b62e21",
       "thumb": "scenes/comic_fire/comic_fire-v1-thumb.webp?h=58bba2f79d33",
       "preview": "scenes/comic_fire/comic_fire-v1-preview.webp?h=2431170032fa",
       "added": "2026-12-19T20:48:03Z",
@@ -757,21 +781,22 @@
         "cs": "Desert Drive",
         "fr": "Desert Drive",
         "it": "Desert Drive",
-        "no": "Desert Drive"
+        "no": "Desert Drive",
+        "pl": "Desert Drive"
       },
       "description": {
-        "pl": "Pustynny wyścig w stylu retro na ekranie punktowym. Sportowy samochód ma kolor motywu z ustawień, podskakuje z basem i zapala tylne światła w rytm muzyki, a nad górami błyskają pioruny. W ciemnym motywie jedzie o zmierzchu z włączonymi reflektorami.",
         "en": "A retro desert race on a dot-matrix screen. The sports car wears the theme colour from the settings, bounces with the bass and lights up its tail lights on the beat, while lightning flashes over the mountains. In the dark theme it drives through the dusk with its headlights on.",
         "de": "Ein Retro-Wüstenrennen auf einem Punktmatrix-Display. Der Sportwagen trägt die Themenfarbe aus den Einstellungen, federt mit dem Bass und lässt die Rücklichter im Beat aufleuchten, während Blitze über den Bergen zucken. Im dunklen Design fährt er mit eingeschalteten Scheinwerfern durch die Dämmerung.",
         "cs": "Retro závod pouští na bodovém displeji. Sportovní vůz má barvu motivu z nastavení, pohupuje se s basy a v rytmu rozsvěcuje zadní světla, zatímco nad horami šlehají blesky. V tmavém motivu jede soumrakem s rozsvícenými světlomety.",
         "fr": "Une course rétro dans le désert sur un écran à matrice de points. La voiture de sport prend la couleur du thème choisie dans les réglages, rebondit avec les basses et allume ses feux arrière en rythme, tandis que des éclairs zèbrent le ciel des montagnes. En thème sombre, elle roule au crépuscule, phares allumés.",
         "it": "Una corsa rétro nel deserto su uno schermo a matrice di punti. L'auto sportiva ha il colore del tema scelto nelle impostazioni, sobbalza con i bassi e accende i fanali posteriori a ritmo, mentre i lampi illuminano le montagne. Nel tema scuro viaggia al crepuscolo con i fari accesi.",
-        "no": "Et retro ørkenløp på en punktmatriseskjerm. Sportsbilen har temafargen fra innstillingene, gynger med bassen og tenner baklysene i takt, mens lynene blinker over fjellene. I mørkt tema kjører den gjennom skumringen med frontlysene på."
+        "no": "Et retro ørkenløp på en punktmatriseskjerm. Sportsbilen har temafargen fra innstillingene, gynger med bassen og tenner baklysene i takt, mens lynene blinker over fjellene. I mørkt tema kjører den gjennom skumringen med frontlysene på.",
+        "pl": "Pustynny wyścig w stylu retro na ekranie punktowym. Sportowy samochód ma kolor motywu z ustawień, podskakuje z basem i zapala tylne światła w rytm muzyki, a nad górami błyskają pioruny. W ciemnym motywie jedzie o zmierzchu z włączonymi reflektorami."
       },
       "minAppVersion": 261224,
       "file": "scenes/desert_drive/desert_drive-v5.ddsx",
-      "size": 45656,
-      "sha256": "fa3ce30a83935a558eaef2e3d04e5216d015edbde31b01d865a9a8a60aab60fc",
+      "size": 46060,
+      "sha256": "772a3323e64711b59036b1c4630f51c2a2baed79c5b3bb1b39eedd76dcb8a33a",
       "thumb": "scenes/desert_drive/desert_drive-v5-thumb.webp?h=09784e4fbd47",
       "preview": "scenes/desert_drive/desert_drive-v5-preview.webp?h=357f92c3845d",
       "added": "2026-12-22T14:56:38Z",
@@ -788,21 +813,22 @@
         "cs": "Dolphin Sunset",
         "fr": "Dolphin Sunset",
         "it": "Dolphin Sunset",
-        "no": "Dolphin Sunset"
+        "no": "Dolphin Sunset",
+        "pl": "Dolphin Sunset"
       },
       "description": {
-        "pl": "Delfiny wyskakują z pikselowego morza na tle zachodu słońca w stylu retro na ekranie punktowym. Fale poruszają się zgodnie z widmem, słońce jaśnieje z basem, a gwiazdy migoczą z tonami wysokimi.",
         "en": "Dolphins leap out of a pixel-art sea in front of a retro sunset on a dot-matrix screen. The waves move with the spectrum, the sun glows with the bass and the stars twinkle with the treble.",
         "de": "Delfine springen vor einem Retro-Sonnenuntergang aus einem Pixel-Art-Meer auf einem Punktmatrix-Display. Die Wellen bewegen sich mit dem Spektrum, die Sonne glüht mit dem Bass und die Sterne funkeln mit den Höhen.",
         "cs": "Delfíni vyskakují z pixelartového moře před retro západem slunce na bodovém displeji. Vlny se pohybují se spektrem, slunce září s basy a hvězdy se třpytí s výškami.",
         "fr": "Des dauphins bondissent hors d'une mer en pixel art devant un coucher de soleil rétro, sur un écran à matrice de points. Les vagues suivent le spectre, le soleil rougeoie avec les basses et les étoiles scintillent avec les aigus.",
         "it": "Delfini che saltano da un mare in pixel art davanti a un tramonto rétro, su uno schermo a matrice di punti. Le onde si muovono con lo spettro, il sole brilla con i bassi e le stelle scintillano con gli acuti.",
-        "no": "Delfiner hopper opp av et pikselkunsthav foran en retro solnedgang på en punktmatriseskjerm. Bølgene beveger seg med spekteret, solen gløder med bassen og stjernene glitrer med diskanten."
+        "no": "Delfiner hopper opp av et pikselkunsthav foran en retro solnedgang på en punktmatriseskjerm. Bølgene beveger seg med spekteret, solen gløder med bassen og stjernene glitrer med diskanten.",
+        "pl": "Delfiny wyskakują z pikselowego morza na tle zachodu słońca w stylu retro na ekranie punktowym. Fale poruszają się zgodnie z widmem, słońce jaśnieje z basem, a gwiazdy migoczą z tonami wysokimi."
       },
       "minAppVersion": 261224,
       "file": "scenes/dolphin_sunset/dolphin_sunset-v2.ddsx",
-      "size": 26584,
-      "sha256": "391c194e9c826454e544ea380b524f8f800bd1a3f6dc185c164db3781318d88b",
+      "size": 26904,
+      "sha256": "e3d90b93e889b98ef279bc845d1ac60a0f9c624117f47cc2a1b30ebb19542fe3",
       "thumb": "scenes/dolphin_sunset/dolphin_sunset-v2-thumb.webp?h=b9fca62c44ef",
       "preview": "scenes/dolphin_sunset/dolphin_sunset-v2-preview.webp?h=29e3eda7e099",
       "added": "2026-12-23T16:15:08Z",
